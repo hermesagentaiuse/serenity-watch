@@ -1,50 +1,11 @@
 {
   "ticker": "LITE",
   "company": "Lumentum",
-  "total_mentions": 67,
-  "bullish": 20,
+  "total_mentions": 64,
+  "bullish": 17,
   "bearish": 15,
   "neutral": 32,
   "posts": [
-    {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "stance": "bullish",
-      "post_id": "2093988125144207710",
-      "text_preview": "Just my final recap on thoughts + fundamentals of $SIVE from ER: \n\nPluggables (1.6T Ramp) for 2027:\n\n- $JBL (1.6T LRO, confirmed) Orders H1 2027, Ramp H2 2027\n-> -> Likely multiple hyperscaler custome",
-      "created_at": "2026-08-30T09:04:08+00:00",
-      "likes": 905,
-      "retweets": 53,
-      "replies": 60,
-      "views": 234022,
-      "bookmarks": 245
-    },
-    {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "stance": "bullish",
-      "post_id": "2094027369648681284",
-      "text_preview": "Just some random ideas from Elon’s post:\n\n$AAON - Chillers / liquid cooling\n$NVT - Cooling\n$MOD - Chillers / Cooling\n$IESC - Wiring\n$MTRS - chillers\n$JCI - chillers\n$HPS.A - Transformers (disclosure I",
-      "created_at": "2026-08-30T11:40:04+00:00",
-      "likes": 2212,
-      "retweets": 250,
-      "replies": 127,
-      "views": 442072,
-      "bookmarks": 2579
-    },
-    {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "stance": "bullish",
-      "post_id": "2094298008955535500",
-      "text_preview": "$TSM Vice President of Advanced Packaging:\n\n\"Foundries can scale up the optical engine, but the real bottlenecks to large scale deployment lie elsewhere...\n\nIncluding lasers, optical fiber, fiber-opti",
-      "created_at": "2026-08-31T05:35:30+00:00",
-      "likes": 559,
-      "retweets": 37,
-      "replies": 52,
-      "views": 157857,
-      "bookmarks": 187
-    },
     {
       "ticker": "LITE",
       "company": "Lumentum",

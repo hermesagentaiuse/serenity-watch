@@ -1,24 +1,11 @@
 {
   "ticker": "AMZN",
   "company": "Amazon",
-  "total_mentions": 21,
-  "bullish": 10,
+  "total_mentions": 20,
+  "bullish": 9,
   "bearish": 5,
   "neutral": 6,
   "posts": [
-    {
-      "ticker": "AMZN",
-      "company": "Amazon",
-      "stance": "bullish",
-      "post_id": "2094306322812666156",
-      "text_preview": "$AAPL is now an important AI company apparently? \n\n-> \"OpenAI Hoarding Tens Of Thousands Of Apple Mac mini and Mac Studio\" for reinforcement learning\n\n-> Anthropic is renting Apple Mac mini units from",
-      "created_at": "2026-08-31T06:08:32+00:00",
-      "likes": 479,
-      "retweets": 15,
-      "replies": 71,
-      "views": 166979,
-      "bookmarks": 80
-    },
     {
       "ticker": "AMZN",
       "company": "Amazon",
