@@ -1,24 +1,11 @@
 {
   "ticker": "QCOM",
   "company": "Qualcomm",
-  "total_mentions": 4,
+  "total_mentions": 3,
   "bullish": 1,
   "bearish": 1,
-  "neutral": 2,
+  "neutral": 1,
   "posts": [
-    {
-      "ticker": "QCOM",
-      "company": "Qualcomm",
-      "stance": "neutral",
-      "post_id": "2094408196769423727",
-      "text_preview": "@balllvest With how the trends are going with $MRVL and Mediatek. My guess is Alchip (disclosure, I own this) or $QCOM might be next. \n\nI think the ASIC pie gets bigger for all of them though.",
-      "created_at": "2026-08-31T12:53:20+00:00",
-      "likes": 45,
-      "retweets": 4,
-      "replies": 4,
-      "views": 13212,
-      "bookmarks": 8
-    },
     {
       "ticker": "QCOM",
       "company": "Qualcomm",

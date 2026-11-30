@@ -1,37 +1,11 @@
 {
   "ticker": "GOOG",
   "company": "Alphabet (Google Class C)",
-  "total_mentions": 26,
+  "total_mentions": 24,
   "bullish": 3,
-  "bearish": 8,
-  "neutral": 15,
+  "bearish": 7,
+  "neutral": 14,
   "posts": [
-    {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
-      "stance": "bearish",
-      "post_id": "2094365307876040857",
-      "text_preview": "“Memory is a bubble.”Explain this then, KOSPI bears:\n\nSamsung has reportedly reserved ~70% of its memory production capacity through 2031 via LTAs with $NVDA, $MSFT, and $GOOGL as main counterparties.",
-      "created_at": "2026-08-31T10:02:55+00:00",
-      "likes": 1452,
-      "retweets": 93,
-      "replies": 89,
-      "views": 235305,
-      "bookmarks": 215
-    },
-    {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
-      "stance": "neutral",
-      "post_id": "2094704372831920324",
-      "text_preview": "Just some TLDR news I found interesting:\n\n1. $GOOGL (missed this) also invested in Mediatek alongside $NVDA for their $3.9B raise. \n\nGoogle/Nvidia are goats with investments you look at $SPCX to Anthr",
-      "created_at": "2026-09-01T08:30:14+00:00",
-      "likes": 277,
-      "retweets": 18,
-      "replies": 51,
-      "views": 80815,
-      "bookmarks": 93
-    },
     {
       "ticker": "GOOG",
       "company": "Alphabet (Google Class C)",
