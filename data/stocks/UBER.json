@@ -1,10 +1,10 @@
 {
   "ticker": "UBER",
   "company": "Uber",
-  "total_mentions": 1,
+  "total_mentions": 3,
   "bullish": 0,
   "bearish": 0,
-  "neutral": 1,
+  "neutral": 3,
   "posts": [
     {
       "ticker": "UBER",
@@ -18,6 +18,32 @@
       "replies": 1,
       "views": 22817,
       "bookmarks": 10
+    },
+    {
+      "ticker": "UBER",
+      "company": "Uber",
+      "stance": "neutral",
+      "post_id": "2120866647930187882",
+      "text_preview": "Regarding $NBIS earnings results:\n\nTo show you how fast they're growing... from Q2 to Q3: \n\nRevenue: $582.3M -> $980.8M (+68% QoQ)\nAdjusted EBITDA: $236.2M -> $465.8M (+97% QoQ)\nAI cloud adj. EBITDA m",
+      "created_at": "2026-11-12T13:09:47Z",
+      "likes": 1924,
+      "retweets": 129,
+      "replies": 124,
+      "views": 309864,
+      "bookmarks": 436
+    },
+    {
+      "ticker": "UBER",
+      "company": "Uber",
+      "stance": "neutral",
+      "post_id": "2127512596471562497",
+      "text_preview": "Gathered my thoughts... $SIVE is cooking uber hard:\n\n- $1.5B to $2B in laser revenue capacity disclosure (off 100mW laser blend at full utilization)\n\n- WT imminent 100mW orders, with 2-3 more pluggabl",
+      "created_at": "2026-11-30T21:18:24Z",
+      "likes": 915,
+      "retweets": 60,
+      "replies": 57,
+      "views": 134472,
+      "bookmarks": 153
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
   "ticker": "SPY",
   "company": "S&P 500 ETF",
-  "total_mentions": 4,
+  "total_mentions": 5,
   "bullish": 1,
-  "bearish": 0,
+  "bearish": 1,
   "neutral": 3,
   "posts": [
     {
@@ -52,11 +52,24 @@
       "post_id": "2120792625477468583",
       "text_preview": "\"Chinese AI firms rush to secure $NVDA chip capacity as spy scandal stirs fear of US curbs\"\n\nWow, Jensen really took one for the team just to generate more GPU and Neocloud demand https://t.co/Y1rDNXx",
       "created_at": "2026-11-12T08:15:38+00:00",
-      "likes": 1025,
-      "retweets": 46,
-      "replies": 86,
-      "views": 276788,
+      "likes": 1020,
+      "retweets": 45,
+      "replies": 83,
+      "views": 280987,
       "bookmarks": 0
+    },
+    {
+      "ticker": "SPY",
+      "company": "S&P 500 ETF",
+      "stance": "bearish",
+      "post_id": "2121300436011590104",
+      "text_preview": "Be Jensen:\n\n> Asian American Dishwasher at Dennys\n> Founded $NVDA and pioneered GPU computing\n> Took an extraordinary gamble in CUDA, despite the company close to bankruptcy risk. \n> Bet paid off heav",
+      "created_at": "2026-11-13T17:53:30Z",
+      "likes": 2767,
+      "retweets": 180,
+      "replies": 165,
+      "views": 175407,
+      "bookmarks": 235
     }
   ]
 }

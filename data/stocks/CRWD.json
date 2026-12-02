@@ -1,9 +1,9 @@
 {
   "ticker": "CRWD",
   "company": "CrowdStrike",
-  "total_mentions": 4,
-  "bullish": 1,
-  "bearish": 0,
+  "total_mentions": 6,
+  "bullish": 2,
+  "bearish": 1,
   "neutral": 3,
   "posts": [
     {
@@ -35,6 +35,19 @@
     {
       "ticker": "CRWD",
       "company": "CrowdStrike",
+      "stance": "bearish",
+      "post_id": "2117220957622255727",
+      "text_preview": "We've finally made it to November... holy crap October was brutal. \n\nPer Morgan Stanley data, the recent hedge fund de-grossing was the highest in the past 10 years. \n\nExceeding the:  \n- 2016 Chinese ",
+      "created_at": "2026-11-02T11:43:07Z",
+      "likes": 1456,
+      "retweets": 97,
+      "replies": 134,
+      "views": 259230,
+      "bookmarks": 368
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike",
       "stance": "neutral",
       "post_id": "2118015527440515458",
       "text_preview": "[](https://x.com/aleabitoreddit) Little rant, but to show you how rampant deleveraging has become: - $CIFR is worth 44% LESS than when they announced their initial $GOOGL / $AMZN colo deals. - $AAOI i",
@@ -57,6 +70,19 @@
       "replies": null,
       "views": null,
       "bookmarks": null
+    },
+    {
+      "ticker": "CRWD",
+      "company": "CrowdStrike",
+      "stance": "bullish",
+      "post_id": "2126406828980686901",
+      "text_preview": "Nature Magazine: \"AI agents have already begun to wreak havoc by hacking into servers around the world\"\n\nFrom timelines in the past 2 months: \n\n- $MSFT in October: \"large-scale nation-state campaign u",
+      "created_at": "2026-11-27T20:04:29Z",
+      "likes": 228,
+      "retweets": 18,
+      "replies": 36,
+      "views": 73586,
+      "bookmarks": 51
     }
   ]
 }

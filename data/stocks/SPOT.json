@@ -1,24 +1,11 @@
 {
   "ticker": "SPOT",
   "company": "Spotify",
-  "total_mentions": 5,
-  "bullish": 2,
-  "bearish": 1,
-  "neutral": 2,
+  "total_mentions": 8,
+  "bullish": 1,
+  "bearish": 3,
+  "neutral": 4,
   "posts": [
-    {
-      "ticker": "SPOT",
-      "company": "Spotify",
-      "stance": "bullish",
-      "post_id": "2094828832977305981",
-      "text_preview": "@Matrix_B0SS @SiversSemicond I don’t want to be on any board or be an activist investor, pls stop recommending me lol!\n\nI’m just putting out my thoughts on how I see them become a $LITE type company, ",
-      "created_at": "2026-09-01T16:44:48+00:00",
-      "likes": 211,
-      "retweets": 4,
-      "replies": 16,
-      "views": 27661,
-      "bookmarks": 12
-    },
     {
       "ticker": "SPOT",
       "company": "Spotify",
@@ -29,7 +16,7 @@
       "likes": 1549,
       "retweets": 75,
       "replies": 119,
-      "views": 381155,
+      "views": 386703,
       "bookmarks": 0
     },
     {
@@ -70,6 +57,58 @@
       "replies": 5,
       "views": 11330,
       "bookmarks": 5
+    },
+    {
+      "ticker": "SPOT",
+      "company": "Spotify",
+      "stance": "bearish",
+      "post_id": "2125591613426848145",
+      "text_preview": "$HPE CEO: \"We expect supply of memory, NAND, and many other critical components to remain constrained to at least H2 2028.\"\n\n$DELL Vice Chairman: \"there’s nothing that suggests that we're going to see",
+      "created_at": "2026-11-25T14:05:06Z",
+      "likes": 858,
+      "retweets": 81,
+      "replies": 83,
+      "views": 267103,
+      "bookmarks": 203
+    },
+    {
+      "ticker": "SPOT",
+      "company": "Spotify",
+      "stance": "neutral",
+      "post_id": "2126172075841012010",
+      "text_preview": "@soulbiri1 Of course! uhh two things: \n\n1. Asian neoclouds (eg. Malaysia/Thailand) had their deals cancelled with Bytedance, Tencent etc. due to US export controls. \n\nSo they'll reroute spare capacity",
+      "created_at": "2026-11-27T04:31:39Z",
+      "likes": 59,
+      "retweets": 3,
+      "replies": 4,
+      "views": 11149,
+      "bookmarks": 13
+    },
+    {
+      "ticker": "SPOT",
+      "company": "Spotify",
+      "stance": "neutral",
+      "post_id": "2126606281662439684",
+      "text_preview": "@pumpin69 Saying someone's ideas are not worth looking at because of drawdown from peak is not the right way to look at things IMO. \n\nBut if we go from that reasoning, being up 477.6% in 2 years manag",
+      "created_at": "2026-11-28T09:17:02Z",
+      "likes": 184,
+      "retweets": 3,
+      "replies": 7,
+      "views": 18469,
+      "bookmarks": 18
+    },
+    {
+      "ticker": "SPOT",
+      "company": "Spotify",
+      "stance": "bearish",
+      "post_id": "2126973178006347908",
+      "text_preview": "It's disappointing to see so much rage-bait and AI negative sentiment recently... that it's actually making me defend $IREN. \n\nI was an Iren / $CRWV bear for the longest period, but I will defend Iren",
+      "created_at": "2026-11-29T09:34:57Z",
+      "likes": 1590,
+      "retweets": 97,
+      "replies": 120,
+      "views": 358829,
+      "bookmarks": 331
     }
   ]
 }

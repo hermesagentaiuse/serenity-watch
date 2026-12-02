@@ -1,10 +1,10 @@
 {
   "ticker": "GOOG",
   "company": "Alphabet (Google Class C)",
-  "total_mentions": 24,
-  "bullish": 3,
-  "bearish": 7,
-  "neutral": 14,
+  "total_mentions": 28,
+  "bullish": 5,
+  "bearish": 8,
+  "neutral": 15,
   "posts": [
     {
       "ticker": "GOOG",
@@ -31,19 +31,6 @@
       "replies": null,
       "views": null,
       "bookmarks": null
-    },
-    {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
-      "stance": "neutral",
-      "post_id": "2098306366167535766",
-      "text_preview": "Yep, I'm personally high conviction on the AI trade (especially photonics/memory) despite macro.\n\n- $NVDA gave forecasts for $1.3T hyperscaler capex ($100B+ above BofA analyst expectations)\n\n- $SPCX W",
-      "created_at": "2026-09-11T07:03:16+00:00",
-      "likes": 1329,
-      "retweets": 97,
-      "replies": 96,
-      "views": 451181,
-      "bookmarks": 0
     },
     {
       "ticker": "GOOG",
@@ -256,6 +243,32 @@
     {
       "ticker": "GOOG",
       "company": "Alphabet (Google Class C)",
+      "stance": "bearish",
+      "post_id": "2119077473107472729",
+      "text_preview": "I'm going to give a contrarian take on Neoclouds like $NBIS and say the theme looks compelling after the valuation crash. \n\nSince there's a reason why Elon's $SPCX is heavily focused on this market fu",
+      "created_at": "2026-11-07T14:40:14Z",
+      "likes": 1473,
+      "retweets": 77,
+      "replies": 116,
+      "views": 214778,
+      "bookmarks": 471
+    },
+    {
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
+      "stance": "bullish",
+      "post_id": "2121265837000782035",
+      "text_preview": "My personal opinion is that Kress leadership is negative for $NVDA centric ecosystems and its financing.\n\nCompanies like $COHR that supply everyone, with long term visibility are more isolated.\n\nAs fo",
+      "created_at": "2026-11-13T15:36:01Z",
+      "likes": 596,
+      "retweets": 29,
+      "replies": 69,
+      "views": 169758,
+      "bookmarks": 91
+    },
+    {
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
       "stance": "bullish",
       "post_id": "2122519172664209692",
       "text_preview": "$GOOGL Threat Intelligence Group: “The era of autonomous attacks has arrived”.\n\n- Fully autonomous vulnerability exploitation is now happening\n\n- Adversaries transitioned beyond manual prompting to de",
@@ -317,6 +330,45 @@
       "replies": 44,
       "views": 98370,
       "bookmarks": 61
+    },
+    {
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
+      "stance": "neutral",
+      "post_id": "2125689970660905382",
+      "text_preview": "@shai_machnes You have bigger problems in the market if $GOOGL, $AMZN, $MSFT, and $NVDA end up defaulting $SNDK LTAs.",
+      "created_at": "2026-11-25T20:35:57Z",
+      "likes": 25,
+      "retweets": 0,
+      "replies": 1,
+      "views": 5187,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
+      "stance": "neutral",
+      "post_id": "2125986790872121356",
+      "text_preview": "@4intheflames This was another interesting Goldman Sachs commentary about hyperscalers vs. market view pricing in the short term.\n\nAnd how $META, $GOOGL and others have longer duration views.  \n\nI don",
+      "created_at": "2026-11-26T16:15:24Z",
+      "likes": 82,
+      "retweets": 5,
+      "replies": 5,
+      "views": 19731,
+      "bookmarks": 26
+    },
+    {
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
+      "stance": "bullish",
+      "post_id": "2126406828980686901",
+      "text_preview": "Nature Magazine: \"AI agents have already begun to wreak havoc by hacking into servers around the world\"\n\nFrom timelines in the past 2 months: \n\n- $MSFT in October: \"large-scale nation-state campaign u",
+      "created_at": "2026-11-27T20:04:29Z",
+      "likes": 228,
+      "retweets": 18,
+      "replies": 36,
+      "views": 73586,
+      "bookmarks": 51
     }
   ]
 }

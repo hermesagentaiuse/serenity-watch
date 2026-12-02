@@ -1,23 +1,23 @@
 {
   "ticker": "NET",
   "company": "Cloudflare",
-  "total_mentions": 19,
+  "total_mentions": 23,
   "bullish": 6,
-  "bearish": 2,
-  "neutral": 11,
+  "bearish": 3,
+  "neutral": 14,
   "posts": [
     {
       "ticker": "NET",
       "company": "Cloudflare",
-      "stance": "bullish",
-      "post_id": "2097348486635368686",
-      "text_preview": "Okay I know this is US time and this is a Taiwan stock...\n\nBut I really am starting to think $ESMT (3006) can cook like $SNDK. And I’m excited.\n\nSo hopefully in a few months, people can something say ",
-      "created_at": "2026-09-08T15:37:00+00:00",
-      "likes": 1014,
-      "retweets": 68,
-      "replies": 49,
-      "views": 515577,
-      "bookmarks": 0
+      "stance": "bearish",
+      "post_id": "2095580088620449880",
+      "text_preview": "Just an update to my DDR2/DDR3 memory idea with ESMT.  They reported August revenue (Taiwan sometimes does monthly reporting): \n\nJune revenue: ~$153M\nJuly: ~$214M\nAugust (new): ~$249M vs. $35.3m (last",
+      "created_at": "2026-09-03T18:30:01+00:00",
+      "likes": 335,
+      "retweets": 10,
+      "replies": 29,
+      "views": 195610,
+      "bookmarks": 80
     },
     {
       "ticker": "NET",
@@ -165,6 +165,19 @@
     {
       "ticker": "NET",
       "company": "Cloudflare",
+      "stance": "bullish",
+      "post_id": "2118954148398080283",
+      "text_preview": "@SiversSemicond @VickramVathulya @sallywf @eetimes I found the technical discussion helpful, but investor messaging to be way too conservative.\n\nIf you look at how $NVDA CEO describes CPO, Jensen stat",
+      "created_at": "2026-11-07T06:30:11Z",
+      "likes": 436,
+      "retweets": 16,
+      "replies": 45,
+      "views": 37916,
+      "bookmarks": 52
+    },
+    {
+      "ticker": "NET",
+      "company": "Cloudflare",
       "stance": "neutral",
       "post_id": "2119031172705771860",
       "text_preview": "@soulernauts I think we've reached extreme market dislocation territory. \n\n$POET as one example traded close to -$98M under their net cash on Thursday, giving a very negative value to their actual bus",
@@ -173,6 +186,32 @@
       "retweets": 2,
       "replies": 4,
       "views": 9333,
+      "bookmarks": 7
+    },
+    {
+      "ticker": "NET",
+      "company": "Cloudflare",
+      "stance": "neutral",
+      "post_id": "2119060297168421251",
+      "text_preview": "@Mathieuber61726 @Highonstocks_ Higher power lasers for CPO/NPO generate much higher pricing premiums and associated gross margins\n\ncompared to lower range CW lasers (that's still in a bottleneck). \n\n",
+      "created_at": "2026-11-07T13:31:59Z",
+      "likes": 75,
+      "retweets": 2,
+      "replies": 5,
+      "views": 9970,
+      "bookmarks": 12
+    },
+    {
+      "ticker": "NET",
+      "company": "Cloudflare",
+      "stance": "neutral",
+      "post_id": "2119080107319206219",
+      "text_preview": "@100puhcent Even with current narratives like biotech eg. $TWST, there's 100%+ Y/Y growth from their AI testing segment with Anthropic. \n\nBut if you look at company overall revenue projections, they'r",
+      "created_at": "2026-11-07T14:50:42Z",
+      "likes": 50,
+      "retweets": 0,
+      "replies": 2,
+      "views": 11646,
       "bookmarks": 7
     },
     {
@@ -198,7 +237,7 @@
       "likes": 1549,
       "retweets": 75,
       "replies": 119,
-      "views": 381155,
+      "views": 386703,
       "bookmarks": 0
     },
     {
@@ -206,7 +245,7 @@
       "company": "Cloudflare",
       "stance": "neutral",
       "post_id": "2120866647930187882",
-      "text_preview": "Regarding $NBIS earnings results:\n\nTo show you how fast they're growing... from Q2 to Q3: \n\nRevenue: $582.3M -&gt; $980.8M (+68% QoQ)\nAdjusted EBITDA: $236.2M -&gt; $465.8M (+97% QoQ)\nAI cloud adj. EB",
+      "text_preview": "Regarding $NBIS earnings results:\n\nTo show you how fast they're growing... from Q2 to Q3: \n\nRevenue: $582.3M -> $980.8M (+68% QoQ)\nAdjusted EBITDA: $236.2M -> $465.8M (+97% QoQ)\nAI cloud adj. EBITDA m",
       "created_at": "2026-11-12T13:09:47Z",
       "likes": 1924,
       "retweets": 129,
@@ -252,6 +291,19 @@
       "replies": 39,
       "views": 150395,
       "bookmarks": 92
+    },
+    {
+      "ticker": "NET",
+      "company": "Cloudflare",
+      "stance": "neutral",
+      "post_id": "2126907956880941430",
+      "text_preview": "Ahead of $SIVE earnings in 2 days, I'll voice my concerns, changes to my original thesis, and what they still have moving forward:\n\nMy original thesis was around CPO; with US NASDAQ for faster capital",
+      "created_at": "2026-11-29T05:15:47Z",
+      "likes": 1061,
+      "retweets": 56,
+      "replies": 123,
+      "views": 281324,
+      "bookmarks": 396
     }
   ]
 }

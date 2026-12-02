@@ -1,24 +1,11 @@
 {
   "ticker": "AMZN",
   "company": "Amazon",
-  "total_mentions": 19,
+  "total_mentions": 25,
   "bullish": 9,
-  "bearish": 5,
-  "neutral": 5,
+  "bearish": 7,
+  "neutral": 9,
   "posts": [
-    {
-      "ticker": "AMZN",
-      "company": "Amazon",
-      "stance": "bullish",
-      "post_id": "2097321349555306512",
-      "text_preview": "$AMZN signs a new deal with $QCOM, giving Amazon the right to buy a ~$4B stake of Qualcomm through warrants.\n\nAt this rate.. Amazon will be more of a semi ETF than $NVDA?\n\nGiven their existing equity/",
-      "created_at": "2026-09-08T13:49:10+00:00",
-      "likes": 802,
-      "retweets": 41,
-      "replies": 53,
-      "views": 210978,
-      "bookmarks": 0
-    },
     {
       "ticker": "AMZN",
       "company": "Amazon",
@@ -165,6 +152,19 @@
     {
       "ticker": "AMZN",
       "company": "Amazon",
+      "stance": "bearish",
+      "post_id": "2117220957622255727",
+      "text_preview": "We've finally made it to November... holy crap October was brutal. \n\nPer Morgan Stanley data, the recent hedge fund de-grossing was the highest in the past 10 years. \n\nExceeding the:  \n- 2016 Chinese ",
+      "created_at": "2026-11-02T11:43:07Z",
+      "likes": 1456,
+      "retweets": 97,
+      "replies": 134,
+      "views": 259230,
+      "bookmarks": 368
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
       "stance": "bullish",
       "post_id": "2117634458778247210",
       "text_preview": "Agility Robotics merger is now approved!\n\n$AGLT is expected to begin trading November 5th, following the November 4 closing... As the first US pure-play humanoid company!\n\nThe company is backed by $NV",
@@ -217,6 +217,19 @@
     {
       "ticker": "AMZN",
       "company": "Amazon",
+      "stance": "bearish",
+      "post_id": "2119077473107472729",
+      "text_preview": "I'm going to give a contrarian take on Neoclouds like $NBIS and say the theme looks compelling after the valuation crash. \n\nSince there's a reason why Elon's $SPCX is heavily focused on this market fu",
+      "created_at": "2026-11-07T14:40:14Z",
+      "likes": 1473,
+      "retweets": 77,
+      "replies": 116,
+      "views": 214778,
+      "bookmarks": 471
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
       "stance": "bullish",
       "post_id": "2122519172664209692",
       "text_preview": "$GOOGL Threat Intelligence Group: “The era of autonomous attacks has arrived”.\n\n- Fully autonomous vulnerability exploitation is now happening\n\n- Adversaries transitioned beyond manual prompting to de",
@@ -252,6 +265,71 @@
       "replies": 31,
       "views": 95411,
       "bookmarks": 68
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "stance": "neutral",
+      "post_id": "2125689970660905382",
+      "text_preview": "@shai_machnes You have bigger problems in the market if $GOOGL, $AMZN, $MSFT, and $NVDA end up defaulting $SNDK LTAs.",
+      "created_at": "2026-11-25T20:35:57Z",
+      "likes": 25,
+      "retweets": 0,
+      "replies": 1,
+      "views": 5187,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "stance": "bullish",
+      "post_id": "2126406828980686901",
+      "text_preview": "Nature Magazine: \"AI agents have already begun to wreak havoc by hacking into servers around the world\"\n\nFrom timelines in the past 2 months: \n\n- $MSFT in October: \"large-scale nation-state campaign u",
+      "created_at": "2026-11-27T20:04:29Z",
+      "likes": 228,
+      "retweets": 18,
+      "replies": 36,
+      "views": 73586,
+      "bookmarks": 51
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "stance": "neutral",
+      "post_id": "2127489460300648661",
+      "text_preview": "@Radderz3 I think $SIVE disclosure was $AMZN LEO. \n\nRegarding descriptions from constellations + custom IC development. https://t.co/xa3ZqV29vy",
+      "created_at": "2026-11-30T19:46:28Z",
+      "likes": 151,
+      "retweets": 10,
+      "replies": 9,
+      "views": 14543,
+      "bookmarks": 13
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "stance": "neutral",
+      "post_id": "2127495192005800278",
+      "text_preview": "Okay if $SIVE does high volume custom IC work for $AMZN LEO or SpaceX (likely the former)\n\nAs their new Space Customer (\"massive scale\", \"brand name\", \"space constellation provider\")\n\nI probably under",
+      "created_at": "2026-11-30T20:09:15Z",
+      "likes": 701,
+      "retweets": 53,
+      "replies": 41,
+      "views": 135710,
+      "bookmarks": 101
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "stance": "neutral",
+      "post_id": "2127512596471562497",
+      "text_preview": "Gathered my thoughts... $SIVE is cooking uber hard:\n\n- $1.5B to $2B in laser revenue capacity disclosure (off 100mW laser blend at full utilization)\n\n- WT imminent 100mW orders, with 2-3 more pluggabl",
+      "created_at": "2026-11-30T21:18:24Z",
+      "likes": 915,
+      "retweets": 60,
+      "replies": 57,
+      "views": 134472,
+      "bookmarks": 153
     }
   ]
 }

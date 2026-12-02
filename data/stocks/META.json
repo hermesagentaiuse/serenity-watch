@@ -1,10 +1,10 @@
 {
   "ticker": "META",
   "company": "Meta (Facebook)",
-  "total_mentions": 11,
+  "total_mentions": 14,
   "bullish": 1,
-  "bearish": 4,
-  "neutral": 6,
+  "bearish": 6,
+  "neutral": 7,
   "posts": [
     {
       "ticker": "META",
@@ -18,19 +18,6 @@
       "replies": null,
       "views": null,
       "bookmarks": null
-    },
-    {
-      "ticker": "META",
-      "company": "Meta (Facebook)",
-      "stance": "neutral",
-      "post_id": "2098306366167535766",
-      "text_preview": "Yep, I'm personally high conviction on the AI trade (especially photonics/memory) despite macro.\n\n- $NVDA gave forecasts for $1.3T hyperscaler capex ($100B+ above BofA analyst expectations)\n\n- $SPCX W",
-      "created_at": "2026-09-11T07:03:16+00:00",
-      "likes": 1329,
-      "retweets": 97,
-      "replies": 96,
-      "views": 451181,
-      "bookmarks": 0
     },
     {
       "ticker": "META",
@@ -114,6 +101,19 @@
       "ticker": "META",
       "company": "Meta (Facebook)",
       "stance": "bearish",
+      "post_id": "2119077473107472729",
+      "text_preview": "I'm going to give a contrarian take on Neoclouds like $NBIS and say the theme looks compelling after the valuation crash. \n\nSince there's a reason why Elon's $SPCX is heavily focused on this market fu",
+      "created_at": "2026-11-07T14:40:14Z",
+      "likes": 1473,
+      "retweets": 77,
+      "replies": 116,
+      "views": 214778,
+      "bookmarks": 471
+    },
+    {
+      "ticker": "META",
+      "company": "Meta (Facebook)",
+      "stance": "bearish",
       "post_id": "2119458038260318634",
       "text_preview": "Various commentary from Qualcomm, Arm, to Meta executives this week during the AI selloff: \n\n$LITE CEO: \"You had a comment from the CEO of $IREN and I'd second that. There's a massive disconnect in wh",
       "created_at": "2026-11-08T15:52:28Z",
@@ -122,6 +122,19 @@
       "replies": 99,
       "views": 293922,
       "bookmarks": 383
+    },
+    {
+      "ticker": "META",
+      "company": "Meta (Facebook)",
+      "stance": "bearish",
+      "post_id": "2121300436011590104",
+      "text_preview": "Be Jensen:\n\n> Asian American Dishwasher at Dennys\n> Founded $NVDA and pioneered GPU computing\n> Took an extraordinary gamble in CUDA, despite the company close to bankruptcy risk. \n> Bet paid off heav",
+      "created_at": "2026-11-13T17:53:30Z",
+      "likes": 2767,
+      "retweets": 180,
+      "replies": 165,
+      "views": 175407,
+      "bookmarks": 235
     },
     {
       "ticker": "META",
@@ -148,6 +161,32 @@
       "replies": 85,
       "views": 169358,
       "bookmarks": 63
+    },
+    {
+      "ticker": "META",
+      "company": "Meta (Facebook)",
+      "stance": "neutral",
+      "post_id": "2125715518154019298",
+      "text_preview": "$CRWV bankers are preparing a $4.5B loan sale, secured by GPUs for its $META contract. \n\nInitial pricing discussions are at 7%-7.5% with demand already matching offering size. \n\nIt looks like appetite",
+      "created_at": "2026-11-25T22:17:28Z",
+      "likes": 895,
+      "retweets": 52,
+      "replies": 78,
+      "views": 212195,
+      "bookmarks": 147
+    },
+    {
+      "ticker": "META",
+      "company": "Meta (Facebook)",
+      "stance": "neutral",
+      "post_id": "2125986790872121356",
+      "text_preview": "@4intheflames This was another interesting Goldman Sachs commentary about hyperscalers vs. market view pricing in the short term.\n\nAnd how $META, $GOOGL and others have longer duration views.  \n\nI don",
+      "created_at": "2026-11-26T16:15:24Z",
+      "likes": 82,
+      "retweets": 5,
+      "replies": 5,
+      "views": 19731,
+      "bookmarks": 26
     }
   ]
 }

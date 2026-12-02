@@ -1,10 +1,10 @@
 {
   "ticker": "AAPL",
   "company": "Apple",
-  "total_mentions": 6,
+  "total_mentions": 9,
   "bullish": 1,
-  "bearish": 1,
-  "neutral": 4,
+  "bearish": 2,
+  "neutral": 6,
   "posts": [
     {
       "ticker": "AAPL",
@@ -83,6 +83,45 @@
       "replies": 1,
       "views": 8839,
       "bookmarks": 3
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple",
+      "stance": "bearish",
+      "post_id": "2126470123901088164",
+      "text_preview": "Normally don’t amplify this type of stuff but very credible $AAPL vulnerability.\n\nSince source is Telegram’s founder:\n\n“ all your data is at risk. Just opening a website can be enough to get you hacke",
+      "created_at": "2026-11-28T00:16:00Z",
+      "likes": 497,
+      "retweets": 13,
+      "replies": 41,
+      "views": 177633,
+      "bookmarks": 99
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple",
+      "stance": "neutral",
+      "post_id": "2126907956880941430",
+      "text_preview": "Ahead of $SIVE earnings in 2 days, I'll voice my concerns, changes to my original thesis, and what they still have moving forward:\n\nMy original thesis was around CPO; with US NASDAQ for faster capital",
+      "created_at": "2026-11-29T05:15:47Z",
+      "likes": 1061,
+      "retweets": 56,
+      "replies": 123,
+      "views": 281324,
+      "bookmarks": 396
+    },
+    {
+      "ticker": "AAPL",
+      "company": "Apple",
+      "stance": "neutral",
+      "post_id": "2127542619102413010",
+      "text_preview": "Bottlenecks go brrr: \n\n- For the first time in history, $AAPL has been reportedly turned down by Samsung Electro-Mechanics for MLCCs supply over pricing (WallstreetCN)\n\n\"Otherwise, it is unwilling to ",
+      "created_at": "2026-11-30T23:17:42Z",
+      "likes": 252,
+      "retweets": 17,
+      "replies": 20,
+      "views": 53723,
+      "bookmarks": 46
     }
   ]
 }

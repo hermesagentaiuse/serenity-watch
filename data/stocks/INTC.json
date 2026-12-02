@@ -3,22 +3,9 @@
   "company": "Intel",
   "total_mentions": 13,
   "bullish": 4,
-  "bearish": 1,
-  "neutral": 8,
+  "bearish": 2,
+  "neutral": 7,
   "posts": [
-    {
-      "ticker": "INTC",
-      "company": "Intel",
-      "stance": "neutral",
-      "post_id": "2097232588796780856",
-      "text_preview": "So $INTC is raising PC CPU prices by 10% apparently in October per Digitimes, which I think markets might appreciate.\n\nThe legacy memory trade also just going brrr from August revenues:\n\n-> ESMT reven",
-      "created_at": "2026-09-08T07:56:28+00:00",
-      "likes": 718,
-      "retweets": 24,
-      "replies": 56,
-      "views": 228043,
-      "bookmarks": 0
-    },
     {
       "ticker": "INTC",
       "company": "Intel",
@@ -148,6 +135,19 @@
       "replies": 94,
       "views": 288996,
       "bookmarks": 319
+    },
+    {
+      "ticker": "INTC",
+      "company": "Intel",
+      "stance": "bearish",
+      "post_id": "2117220957622255727",
+      "text_preview": "We've finally made it to November... holy crap October was brutal. \n\nPer Morgan Stanley data, the recent hedge fund de-grossing was the highest in the past 10 years. \n\nExceeding the:  \n- 2016 Chinese ",
+      "created_at": "2026-11-02T11:43:07Z",
+      "likes": 1456,
+      "retweets": 97,
+      "replies": 134,
+      "views": 259230,
+      "bookmarks": 368
     },
     {
       "ticker": "INTC",

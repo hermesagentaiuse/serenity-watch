@@ -1,10 +1,10 @@
 {
   "ticker": "U",
   "company": "Unity Software",
-  "total_mentions": 1,
+  "total_mentions": 2,
   "bullish": 1,
   "bearish": 0,
-  "neutral": 0,
+  "neutral": 1,
   "posts": [
     {
       "ticker": "U",
@@ -18,6 +18,19 @@
       "replies": 70,
       "views": 264740,
       "bookmarks": 201
+    },
+    {
+      "ticker": "U",
+      "company": "Unity Software",
+      "stance": "neutral",
+      "post_id": "2120866647930187882",
+      "text_preview": "Regarding $NBIS earnings results:\n\nTo show you how fast they're growing... from Q2 to Q3: \n\nRevenue: $582.3M -> $980.8M (+68% QoQ)\nAdjusted EBITDA: $236.2M -> $465.8M (+97% QoQ)\nAI cloud adj. EBITDA m",
+      "created_at": "2026-11-12T13:09:47Z",
+      "likes": 1924,
+      "retweets": 129,
+      "replies": 124,
+      "views": 309864,
+      "bookmarks": 436
     }
   ]
 }

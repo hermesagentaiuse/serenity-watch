@@ -1,10 +1,10 @@
 {
   "ticker": "MSFT",
   "company": "Microsoft",
-  "total_mentions": 10,
-  "bullish": 4,
-  "bearish": 1,
-  "neutral": 5,
+  "total_mentions": 16,
+  "bullish": 5,
+  "bearish": 3,
+  "neutral": 8,
   "posts": [
     {
       "ticker": "MSFT",
@@ -113,6 +113,32 @@
     {
       "ticker": "MSFT",
       "company": "Microsoft",
+      "stance": "bearish",
+      "post_id": "2117220957622255727",
+      "text_preview": "We've finally made it to November... holy crap October was brutal. \n\nPer Morgan Stanley data, the recent hedge fund de-grossing was the highest in the past 10 years. \n\nExceeding the:  \n- 2016 Chinese ",
+      "created_at": "2026-11-02T11:43:07Z",
+      "likes": 1456,
+      "retweets": 97,
+      "replies": 134,
+      "views": 259230,
+      "bookmarks": 368
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft",
+      "stance": "bearish",
+      "post_id": "2119077473107472729",
+      "text_preview": "I'm going to give a contrarian take on Neoclouds like $NBIS and say the theme looks compelling after the valuation crash. \n\nSince there's a reason why Elon's $SPCX is heavily focused on this market fu",
+      "created_at": "2026-11-07T14:40:14Z",
+      "likes": 1473,
+      "retweets": 77,
+      "replies": 116,
+      "views": 214778,
+      "bookmarks": 471
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft",
       "stance": "neutral",
       "post_id": "2119087830907666759",
       "text_preview": "@invest4introver $MSFT an old 2023 contract to support AI-powered Bing ended, and Microsoft declined to renew. \n\nOlder generation GPUs did not fit this specific customers use case, that doesn't mean t",
@@ -126,6 +152,19 @@
     {
       "ticker": "MSFT",
       "company": "Microsoft",
+      "stance": "neutral",
+      "post_id": "2120866647930187882",
+      "text_preview": "Regarding $NBIS earnings results:\n\nTo show you how fast they're growing... from Q2 to Q3: \n\nRevenue: $582.3M -> $980.8M (+68% QoQ)\nAdjusted EBITDA: $236.2M -> $465.8M (+97% QoQ)\nAI cloud adj. EBITDA m",
+      "created_at": "2026-11-12T13:09:47Z",
+      "likes": 1924,
+      "retweets": 129,
+      "replies": 124,
+      "views": 309864,
+      "bookmarks": 436
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft",
       "stance": "bullish",
       "post_id": "2120875484905091274",
       "text_preview": "@CryptoVandelay So there's the positive fundamental long term outlook that I've interpreted. \n\nOn the other hand, there's near term headwinds that I highlighted above, which markets are pricing in. \n\n",
@@ -135,6 +174,45 @@
       "replies": 5,
       "views": 20174,
       "bookmarks": 17
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft",
+      "stance": "neutral",
+      "post_id": "2125689970660905382",
+      "text_preview": "@shai_machnes You have bigger problems in the market if $GOOGL, $AMZN, $MSFT, and $NVDA end up defaulting $SNDK LTAs.",
+      "created_at": "2026-11-25T20:35:57Z",
+      "likes": 25,
+      "retweets": 0,
+      "replies": 1,
+      "views": 5187,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft",
+      "stance": "neutral",
+      "post_id": "2125976593076252865",
+      "text_preview": "Mustafa Suleyman, CEO of $MSFT AI: \n\n“For all those people who keep predicting we're overbuilding chips / we aren't seeing jevon's paradox etc. \n\nThings are just getting started.” https://t.co/ijwdXn8",
+      "created_at": "2026-11-26T15:34:53Z",
+      "likes": 2138,
+      "retweets": 127,
+      "replies": 106,
+      "views": 206561,
+      "bookmarks": 294
+    },
+    {
+      "ticker": "MSFT",
+      "company": "Microsoft",
+      "stance": "bullish",
+      "post_id": "2126406828980686901",
+      "text_preview": "Nature Magazine: \"AI agents have already begun to wreak havoc by hacking into servers around the world\"\n\nFrom timelines in the past 2 months: \n\n- $MSFT in October: \"large-scale nation-state campaign u",
+      "created_at": "2026-11-27T20:04:29Z",
+      "likes": 228,
+      "retweets": 18,
+      "replies": 36,
+      "views": 73586,
+      "bookmarks": 51
     }
   ]
 }

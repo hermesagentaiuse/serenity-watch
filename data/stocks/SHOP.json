@@ -2,9 +2,9 @@
   "ticker": "SHOP",
   "company": "Shopify",
   "total_mentions": 2,
-  "bullish": 0,
+  "bullish": 1,
   "bearish": 0,
-  "neutral": 2,
+  "neutral": 1,
   "posts": [
     {
       "ticker": "SHOP",
@@ -22,7 +22,7 @@
     {
       "ticker": "SHOP",
       "company": "Shopify",
-      "stance": "neutral",
+      "stance": "bullish",
       "post_id": "2121203324167037436",
       "text_preview": "Just to state the nuances of my opinion: Jensen is irreplaceable to $NVDA.\n\nNo other CEO can visit a chicken shop in Korea, noodle shop in Japan\n\nAnd rally hundred of billions of capital and supply ch",
       "created_at": "2026-11-13T11:27:37Z",

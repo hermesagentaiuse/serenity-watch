@@ -1,24 +1,11 @@
 {
   "ticker": "STM",
   "company": "STMicroelectronics",
-  "total_mentions": 2,
+  "total_mentions": 1,
   "bullish": 0,
   "bearish": 0,
-  "neutral": 2,
+  "neutral": 1,
   "posts": [
-    {
-      "ticker": "STM",
-      "company": "STMicroelectronics",
-      "stance": "neutral",
-      "post_id": "2095087925822190023",
-      "text_preview": "Just taking a look at Leopold's Situational Awareness Q2 13F latest holdings as of June 30th:\n\n1. $SNDK - $5.674B \n2. $MU - $5.574B \n3. $BE -  $1.899B\n4. $TSM - $1.265B\n5. $NBIS - $1.232B\n6. $CRWV - $",
-      "created_at": "2026-09-02T09:54:21+00:00",
-      "likes": 1248,
-      "retweets": 113,
-      "replies": 71,
-      "views": 314123,
-      "bookmarks": 679
-    },
     {
       "ticker": "STM",
       "company": "STMicroelectronics",
