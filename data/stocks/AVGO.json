@@ -1,37 +1,11 @@
 {
   "ticker": "AVGO",
   "company": "Broadcom",
-  "total_mentions": 20,
-  "bullish": 5,
+  "total_mentions": 18,
+  "bullish": 4,
   "bearish": 3,
-  "neutral": 12,
+  "neutral": 11,
   "posts": [
-    {
-      "ticker": "AVGO",
-      "company": "Broadcom",
-      "stance": "neutral",
-      "post_id": "2095453263613341938",
-      "text_preview": "$SIVE announced today that it is expanding InP manufacturing in Glasgow.  \n\nThe new capacity target is:\n\n~100 million CW DFB laser annual production.\n\nUsing Sivers’ historical $50-$100 per 8-laser arr",
-      "created_at": "2026-09-03T10:06:04+00:00",
-      "likes": 1369,
-      "retweets": 90,
-      "replies": 110,
-      "views": 265307,
-      "bookmarks": 170
-    },
-    {
-      "ticker": "AVGO",
-      "company": "Broadcom",
-      "stance": "bullish",
-      "post_id": "2095546138510459218",
-      "text_preview": "This is the correct response when looking at $SIVE >100m CW DFB extraordinary capacity disclosure.\n\nTo give some context, Trendforce July data cites global CW/EML capacity is roughly 608.4M/year (~50.",
-      "created_at": "2026-09-03T16:15:07+00:00",
-      "likes": 1085,
-      "retweets": 61,
-      "replies": 72,
-      "views": 316598,
-      "bookmarks": 172
-    },
     {
       "ticker": "AVGO",
       "company": "Broadcom",

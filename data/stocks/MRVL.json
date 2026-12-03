@@ -1,24 +1,11 @@
 {
   "ticker": "MRVL",
   "company": "Marvell",
-  "total_mentions": 25,
-  "bullish": 6,
+  "total_mentions": 24,
+  "bullish": 5,
   "bearish": 4,
   "neutral": 15,
   "posts": [
-    {
-      "ticker": "MRVL",
-      "company": "Marvell",
-      "stance": "bullish",
-      "post_id": "2095546138510459218",
-      "text_preview": "This is the correct response when looking at $SIVE >100m CW DFB extraordinary capacity disclosure.\n\nTo give some context, Trendforce July data cites global CW/EML capacity is roughly 608.4M/year (~50.",
-      "created_at": "2026-09-03T16:15:07+00:00",
-      "likes": 1085,
-      "retweets": 61,
-      "replies": 72,
-      "views": 316598,
-      "bookmarks": 172
-    },
     {
       "ticker": "MRVL",
       "company": "Marvell",

@@ -1,24 +1,11 @@
 {
   "ticker": "MU",
   "company": "Micron",
-  "total_mentions": 30,
+  "total_mentions": 29,
   "bullish": 3,
-  "bearish": 11,
+  "bearish": 10,
   "neutral": 16,
   "posts": [
-    {
-      "ticker": "MU",
-      "company": "Micron",
-      "stance": "bearish",
-      "post_id": "2095580088620449880",
-      "text_preview": "Just an update to my DDR2/DDR3 memory idea with ESMT.  They reported August revenue (Taiwan sometimes does monthly reporting): \n\nJune revenue: ~$153M\nJuly: ~$214M\nAugust (new): ~$249M vs. $35.3m (last",
-      "created_at": "2026-09-03T18:30:01+00:00",
-      "likes": 335,
-      "retweets": 10,
-      "replies": 29,
-      "views": 195610,
-      "bookmarks": 80
-    },
     {
       "ticker": "MU",
       "company": "Micron",
