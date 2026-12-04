@@ -1,24 +1,11 @@
 {
   "ticker": "GOOG",
   "company": "Alphabet (Google Class C)",
-  "total_mentions": 28,
+  "total_mentions": 27,
   "bullish": 5,
   "bearish": 8,
-  "neutral": 15,
+  "neutral": 14,
   "posts": [
-    {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
-      "stance": "neutral",
-      "post_id": "2095882424932766163",
-      "text_preview": "Let me get this straight chat… you have:\n\n$NVDA 70% supply constrained revenue growth projections (would be 100%+)\n\n$AVGO AI revenue growing 100%+ Y/Y for next 2 years from mid ~$50B -&gt; $230B\n\nOpen",
-      "created_at": "2026-09-04T14:31:24+00:00",
-      "likes": 1656,
-      "retweets": 108,
-      "replies": 122,
-      "views": 294463,
-      "bookmarks": 347
-    },
     {
       "ticker": "GOOG",
       "company": "Alphabet (Google Class C)",

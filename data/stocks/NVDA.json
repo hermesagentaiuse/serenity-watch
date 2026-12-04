@@ -1,37 +1,11 @@
 {
   "ticker": "NVDA",
   "company": "NVIDIA",
-  "total_mentions": 102,
-  "bullish": 21,
+  "total_mentions": 100,
+  "bullish": 20,
   "bearish": 21,
-  "neutral": 60,
+  "neutral": 59,
   "posts": [
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "stance": "bullish",
-      "post_id": "2095823005595439615",
-      "text_preview": "So... here's my take on US / China tensions: \n\nYou have European monopolies like:\n- $ASML (EUV)\n- $SOI (Photonics-SOI)\n- Zeiss SMT (ASML EUV supplier), Trumpf (ASML EUV laser supplier)\n\nJapan has many",
-      "created_at": "2026-09-04T10:35:17+00:00",
-      "likes": 667,
-      "retweets": 54,
-      "replies": 64,
-      "views": 261405,
-      "bookmarks": 287
-    },
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "stance": "neutral",
-      "post_id": "2095882424932766163",
-      "text_preview": "Let me get this straight chat… you have:\n\n$NVDA 70% supply constrained revenue growth projections (would be 100%+)\n\n$AVGO AI revenue growing 100%+ Y/Y for next 2 years from mid ~$50B -&gt; $230B\n\nOpen",
-      "created_at": "2026-09-04T14:31:24+00:00",
-      "likes": 1656,
-      "retweets": 108,
-      "replies": 122,
-      "views": 294463,
-      "bookmarks": 347
-    },
     {
       "ticker": "NVDA",
       "company": "NVIDIA",

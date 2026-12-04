@@ -1,24 +1,11 @@
 {
   "ticker": "LITE",
   "company": "Lumentum",
-  "total_mentions": 68,
-  "bullish": 20,
+  "total_mentions": 67,
+  "bullish": 19,
   "bearish": 16,
   "neutral": 32,
   "posts": [
-    {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "stance": "bullish",
-      "post_id": "2095802636876619928",
-      "text_preview": "China reportedly halts some rare earth shipments to US.\n\nNot a new blanket ban, or any mention of specific rare earths. \n\nBut… if I had to guess, Japan is usually a decent indicator of what’s actively",
-      "created_at": "2026-09-04T09:14:21+00:00",
-      "likes": 690,
-      "retweets": 62,
-      "replies": 60,
-      "views": 483735,
-      "bookmarks": 185
-    },
     {
       "ticker": "LITE",
       "company": "Lumentum",
