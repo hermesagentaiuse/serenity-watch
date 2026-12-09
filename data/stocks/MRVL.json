@@ -1,10 +1,10 @@
 {
   "ticker": "MRVL",
   "company": "Marvell",
-  "total_mentions": 24,
+  "total_mentions": 25,
   "bullish": 5,
   "bearish": 4,
-  "neutral": 15,
+  "neutral": 16,
   "posts": [
     {
       "ticker": "MRVL",
@@ -286,10 +286,10 @@
       "post_id": "2120798356205093139",
       "text_preview": "I disagree, Jensen Huang is practically irreplaceable from $NVDA.\n\nAnd it's like if you took out Elon from $TSLA, the valuation and confidence in the company would collapse. \n\nThe foresight to bet on ",
       "created_at": "2026-11-12T08:38:25+00:00",
-      "likes": 4970,
-      "retweets": 388,
+      "likes": 4964,
+      "retweets": 386,
       "replies": 298,
-      "views": 622987,
+      "views": 623614,
       "bookmarks": 0
     },
     {
@@ -317,6 +317,19 @@
       "replies": 111,
       "views": 223582,
       "bookmarks": 451
+    },
+    {
+      "ticker": "MRVL",
+      "company": "Marvell",
+      "stance": "neutral",
+      "post_id": "2128064270047035672",
+      "text_preview": "Little late on $MRVL note but industry read through:\n\n- Assumes hyperscaler capex growth moderates to approximately 15–20% from 2028 onward\n\nThis is probably going to get interpreted negatively by eve",
+      "created_at": "2026-12-02T09:50:34+00:00",
+      "likes": 822,
+      "retweets": 44,
+      "replies": 73,
+      "views": 258294,
+      "bookmarks": 0
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "ticker": "AMD",
   "company": "AMD",
-  "total_mentions": 23,
-  "bullish": 7,
+  "total_mentions": 24,
+  "bullish": 8,
   "bearish": 6,
   "neutral": 10,
   "posts": [
@@ -221,10 +221,10 @@
       "post_id": "2120658071274013137",
       "text_preview": "All I’m going to say is that I hope board of $NVDA stands by Jensen, despite media and political pressures.\n\nThe same way $TSLA and SpaceX stood up for Elon Musk around similar allegations.\n\nThe AI tr",
       "created_at": "2026-11-11T23:20:58+00:00",
-      "likes": 4504,
+      "likes": 4497,
       "retweets": 217,
       "replies": 371,
-      "views": 541790,
+      "views": 542209,
       "bookmarks": 0
     },
     {
@@ -273,10 +273,10 @@
       "post_id": "2122306534772519308",
       "text_preview": "I think AI is one of the few industries where investors celebrate deteriorating supply conditions.\n\nMLCC lead times are extending per new Trendforce data… now “very tight” at 40W.\n\nContent per system ",
       "created_at": "2026-11-16T12:31:23+00:00",
-      "likes": 966,
+      "likes": 964,
       "retweets": 56,
       "replies": 93,
-      "views": 248499,
+      "views": 249012,
       "bookmarks": 0
     },
     {
@@ -304,6 +304,19 @@
       "replies": 4,
       "views": 9305,
       "bookmarks": 7
+    },
+    {
+      "ticker": "AMD",
+      "company": "AMD",
+      "stance": "bullish",
+      "post_id": "2129943157307793810",
+      "text_preview": "I'll just make a fun game theory prediction with GaAs substrates like I did with $AXTI + InP back in 2025. \n\nA hyperscaler like $GOOGL could troll the optical industry and just buy out majority of the",
+      "created_at": "2026-12-07T14:16:35+00:00",
+      "likes": 413,
+      "retweets": 20,
+      "replies": 55,
+      "views": 139829,
+      "bookmarks": 0
     }
   ]
 }

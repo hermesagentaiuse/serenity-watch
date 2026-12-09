@@ -1,10 +1,10 @@
 {
   "ticker": "TSLA",
   "company": "Tesla",
-  "total_mentions": 10,
+  "total_mentions": 11,
   "bullish": 2,
   "bearish": 0,
-  "neutral": 8,
+  "neutral": 9,
   "posts": [
     {
       "ticker": "TSLA",
@@ -117,10 +117,10 @@
       "post_id": "2120658071274013137",
       "text_preview": "All I’m going to say is that I hope board of $NVDA stands by Jensen, despite media and political pressures.\n\nThe same way $TSLA and SpaceX stood up for Elon Musk around similar allegations.\n\nThe AI tr",
       "created_at": "2026-11-11T23:20:58+00:00",
-      "likes": 4504,
+      "likes": 4497,
       "retweets": 217,
       "replies": 371,
-      "views": 541790,
+      "views": 542209,
       "bookmarks": 0
     },
     {
@@ -130,10 +130,23 @@
       "post_id": "2120798356205093139",
       "text_preview": "I disagree, Jensen Huang is practically irreplaceable from $NVDA.\n\nAnd it's like if you took out Elon from $TSLA, the valuation and confidence in the company would collapse. \n\nThe foresight to bet on ",
       "created_at": "2026-11-12T08:38:25+00:00",
-      "likes": 4970,
-      "retweets": 388,
+      "likes": 4964,
+      "retweets": 386,
       "replies": 298,
-      "views": 622987,
+      "views": 623614,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "TSLA",
+      "company": "Tesla",
+      "stance": "neutral",
+      "post_id": "2128711898699059205",
+      "text_preview": "真的很期待 2028 年人形机器人的供应链瓶颈开始显现(现在才 2026 年, 我们还是稍微早了点）\n\n在今天的 $TSLA 问答环节，马斯克谈到了将 Optimus 产量扩大到百万台级别的目标：\"弗里蒙特工厂的 Optimus 产线已经完成安装和调试（年产能 100 万台）。得州年产能 1,000 万台的工厂也在推进中\"\n\n马斯克还赞同了这样一条评论：\"100 万台机器人需要大约 1,400 万",
+      "created_at": "2026-12-04T04:44:00+00:00",
+      "likes": 1354,
+      "retweets": 137,
+      "replies": 102,
+      "views": 287636,
       "bookmarks": 0
     }
   ]

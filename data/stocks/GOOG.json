@@ -1,23 +1,23 @@
 {
   "ticker": "GOOG",
   "company": "Alphabet (Google Class C)",
-  "total_mentions": 27,
-  "bullish": 5,
-  "bearish": 8,
-  "neutral": 14,
+  "total_mentions": 29,
+  "bullish": 6,
+  "bearish": 7,
+  "neutral": 16,
   "posts": [
     {
       "ticker": "GOOG",
       "company": "Alphabet (Google Class C)",
-      "stance": "bearish",
-      "post_id": "2097815176838017066",
-      "text_preview": "Anthropic's Economic Scenario publication was a pretty interesting read: 1. Anthropic's \"extreme\" scenario has GDP growth reaching 15.4% in 2030 So around 7.3x current rates (~2.1% Y/Y), which is cons",
-      "created_at": "2026-09-09T22:31:28Z",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "bookmarks": null
+      "stance": "neutral",
+      "post_id": "2098306366167535766",
+      "text_preview": "Yep, I'm personally high conviction on the AI trade (especially photonics/memory) despite macro.\n\n- $NVDA gave forecasts for $1.3T hyperscaler capex ($100B+ above BofA analyst expectations)\n\n- $SPCX W",
+      "created_at": "2026-09-11T07:03:16+00:00",
+      "likes": 1325,
+      "retweets": 95,
+      "replies": 96,
+      "views": 451487,
+      "bookmarks": 0
     },
     {
       "ticker": "GOOG",
@@ -356,6 +356,32 @@
       "replies": 36,
       "views": 73586,
       "bookmarks": 51
+    },
+    {
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
+      "stance": "neutral",
+      "post_id": "2129209352020275701",
+      "text_preview": "$GOOGL taking lessons from Nvidia and creating bottlenecks for others.\n\nChannel checks state that Google locked up ~20 million optical DSP capacity to assign to module partners.\n\nHilariously $AAOI fac",
+      "created_at": "2026-12-05T13:40:42+00:00",
+      "likes": 801,
+      "retweets": 37,
+      "replies": 62,
+      "views": 213996,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
+      "stance": "bullish",
+      "post_id": "2129943157307793810",
+      "text_preview": "I'll just make a fun game theory prediction with GaAs substrates like I did with $AXTI + InP back in 2025. \n\nA hyperscaler like $GOOGL could troll the optical industry and just buy out majority of the",
+      "created_at": "2026-12-07T14:16:35+00:00",
+      "likes": 413,
+      "retweets": 20,
+      "replies": 55,
+      "views": 139829,
+      "bookmarks": 0
     }
   ]
 }

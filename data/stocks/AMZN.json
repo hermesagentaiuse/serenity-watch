@@ -1,24 +1,11 @@
 {
   "ticker": "AMZN",
   "company": "Amazon",
-  "total_mentions": 25,
+  "total_mentions": 24,
   "bullish": 9,
-  "bearish": 7,
+  "bearish": 6,
   "neutral": 9,
   "posts": [
-    {
-      "ticker": "AMZN",
-      "company": "Amazon",
-      "stance": "bearish",
-      "post_id": "2097815176838017066",
-      "text_preview": "Anthropic's Economic Scenario publication was a pretty interesting read: 1. Anthropic's \"extreme\" scenario has GDP growth reaching 15.4% in 2030 So around 7.3x current rates (~2.1% Y/Y), which is cons",
-      "created_at": "2026-09-09T22:31:28Z",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "bookmarks": null
-    },
     {
       "ticker": "AMZN",
       "company": "Amazon",

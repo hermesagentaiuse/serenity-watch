@@ -1,10 +1,10 @@
 {
   "ticker": "NET",
   "company": "Cloudflare",
-  "total_mentions": 22,
+  "total_mentions": 23,
   "bullish": 6,
   "bearish": 2,
-  "neutral": 14,
+  "neutral": 15,
   "posts": [
     {
       "ticker": "NET",
@@ -221,10 +221,10 @@
       "post_id": "2120391635737649423",
       "text_preview": "$CRWV ER and read through for $NBIS and other Neoclouds:\n\n“We have 10x as much qualified demand as available capacity”.\n\n- interest in 2028 capacity already amounts to several times what CoreWeave has",
       "created_at": "2026-11-11T05:42:15+00:00",
-      "likes": 1549,
-      "retweets": 75,
+      "likes": 1548,
+      "retweets": 74,
       "replies": 119,
-      "views": 386703,
+      "views": 387155,
       "bookmarks": 0
     },
     {
@@ -291,6 +291,19 @@
       "replies": 123,
       "views": 281324,
       "bookmarks": 396
+    },
+    {
+      "ticker": "NET",
+      "company": "Cloudflare",
+      "stance": "neutral",
+      "post_id": "2128775673544401304",
+      "text_preview": "Vickram, the CEO of $SIVE, just disclosed the acquisition of 463,930 Sivers shares in a new filing!\n\nYou have a ~$420M company expanding to:\n\n- ~$1.5B-$2B annual laser capacity revenue est. during a b",
+      "created_at": "2026-12-04T08:57:25+00:00",
+      "likes": 1230,
+      "retweets": 80,
+      "replies": 77,
+      "views": 219826,
+      "bookmarks": 0
     }
   ]
 }

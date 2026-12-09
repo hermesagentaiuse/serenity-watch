@@ -1,23 +1,23 @@
 {
   "ticker": "NVDA",
   "company": "NVIDIA",
-  "total_mentions": 100,
-  "bullish": 20,
+  "total_mentions": 106,
+  "bullish": 21,
   "bearish": 21,
-  "neutral": 59,
+  "neutral": 64,
   "posts": [
     {
       "ticker": "NVDA",
       "company": "NVIDIA",
-      "stance": "bullish",
-      "post_id": "2097365614402969638",
-      "text_preview": "Goldman Sachs in their recent note upgraded their global optical module market forecast to: - $67.7 billion (+33% revision) for 2026 - $131.4 billion (+81% revision) for 2027 - $148.5 billion (+115% r",
-      "created_at": "2026-09-08T16:45:04Z",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "bookmarks": null
+      "stance": "neutral",
+      "post_id": "2098306366167535766",
+      "text_preview": "Yep, I'm personally high conviction on the AI trade (especially photonics/memory) despite macro.\n\n- $NVDA gave forecasts for $1.3T hyperscaler capex ($100B+ above BofA analyst expectations)\n\n- $SPCX W",
+      "created_at": "2026-09-11T07:03:16+00:00",
+      "likes": 1325,
+      "retweets": 95,
+      "replies": 96,
+      "views": 451487,
+      "bookmarks": 0
     },
     {
       "ticker": "NVDA",
@@ -442,10 +442,10 @@
       "post_id": "2117835682702110999",
       "text_preview": "The rhetoric on X and from Elon leans overwhelmingly apocalyptic on Democrats winning.\n\nIt's a mini bubble here, but I think people forget AI is bipartisan national security priority, and that $NVDA's",
       "created_at": "2026-11-04T04:25:48+00:00",
-      "likes": 1718,
+      "likes": 1717,
       "retweets": 106,
-      "replies": 125,
-      "views": 373577,
+      "replies": 124,
+      "views": 373758,
       "bookmarks": 0
     },
     {
@@ -585,10 +585,10 @@
       "post_id": "2120648172192378945",
       "text_preview": "Holy crap, why does $NVDA nonstop TMZ scandals keep getting “leaked” left and right.\n\nThe cluster of news coming out about Jensen feel extremely bizarre. https://t.co/ezi7NRN14U",
       "created_at": "2026-11-11T22:41:38+00:00",
-      "likes": 1921,
+      "likes": 1917,
       "retweets": 53,
-      "replies": 292,
-      "views": 519098,
+      "replies": 291,
+      "views": 519621,
       "bookmarks": 0
     },
     {
@@ -598,10 +598,10 @@
       "post_id": "2120658071274013137",
       "text_preview": "All I’m going to say is that I hope board of $NVDA stands by Jensen, despite media and political pressures.\n\nThe same way $TSLA and SpaceX stood up for Elon Musk around similar allegations.\n\nThe AI tr",
       "created_at": "2026-11-11T23:20:58+00:00",
-      "likes": 4504,
+      "likes": 4497,
       "retweets": 217,
       "replies": 371,
-      "views": 541790,
+      "views": 542209,
       "bookmarks": 0
     },
     {
@@ -614,7 +614,7 @@
       "likes": 1020,
       "retweets": 45,
       "replies": 83,
-      "views": 280987,
+      "views": 281199,
       "bookmarks": 0
     },
     {
@@ -624,10 +624,10 @@
       "post_id": "2120798356205093139",
       "text_preview": "I disagree, Jensen Huang is practically irreplaceable from $NVDA.\n\nAnd it's like if you took out Elon from $TSLA, the valuation and confidence in the company would collapse. \n\nThe foresight to bet on ",
       "created_at": "2026-11-12T08:38:25+00:00",
-      "likes": 4970,
-      "retweets": 388,
+      "likes": 4964,
+      "retweets": 386,
       "replies": 298,
-      "views": 622987,
+      "views": 623614,
       "bookmarks": 0
     },
     {
@@ -923,10 +923,10 @@
       "post_id": "2122404712800723209",
       "text_preview": "I don't know what it takes to convince the Taco Bell board member or Washington at this point? \n\n$NVDA is not the same thing as Apple or McDonalds. \n\nYou also cannot replace Jensen with ARM CEO or Pal",
       "created_at": "2026-11-16T19:01:30+00:00",
-      "likes": 2054,
+      "likes": 2052,
       "retweets": 94,
       "replies": 176,
-      "views": 260754,
+      "views": 261102,
       "bookmarks": 0
     },
     {
@@ -939,7 +939,7 @@
       "likes": 750,
       "retweets": 40,
       "replies": 70,
-      "views": 248923,
+      "views": 249313,
       "bookmarks": 0
     },
     {
@@ -1305,6 +1305,84 @@
       "replies": 2,
       "views": 9958,
       "bookmarks": 9
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "bullish",
+      "post_id": "2127766265729294597",
+      "text_preview": "$NVDA unloaded an unholy amount of news today too:\n\n- Announces multi-year collaboration with $CBRS\n\n- Announces orbital computing platform with SpaceX\n\n- Names Aigen, Agility, Boston Dynamics, Rovex ",
+      "created_at": "2026-12-01T14:06:24+00:00",
+      "likes": 930,
+      "retweets": 75,
+      "replies": 50,
+      "views": 351469,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "neutral",
+      "post_id": "2127769183853355407",
+      "text_preview": "$NVDA CEO Jensen Huang’s opening statement to congress today. https://t.co/RJRHBJyMsq",
+      "created_at": "2026-12-01T14:18:00+00:00",
+      "likes": 943,
+      "retweets": 60,
+      "replies": 42,
+      "views": 245115,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "neutral",
+      "post_id": "2128578292068602118",
+      "text_preview": "Jensen Huang makes a compelling argument around $NVDA and geopolitical policy.\n\nThe same logic behind America's dependence on China for rare earths applies in reverse:\n\n\"It is advantageous for the Uni",
+      "created_at": "2026-12-03T19:53:06+00:00",
+      "likes": 2545,
+      "retweets": 166,
+      "replies": 143,
+      "views": 1265285,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "neutral",
+      "post_id": "2128703735862059305",
+      "text_preview": "OpenAI causing more fear in the AI market from ARR numbers aside... \n\nCambridge seems to be panic buying lower range CW laser capacity coming online for 2027-2028; reminiscent of the $NVDA cornering E",
+      "created_at": "2026-12-04T04:11:34+00:00",
+      "likes": 541,
+      "retweets": 39,
+      "replies": 35,
+      "views": 419342,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "neutral",
+      "post_id": "2129209352020275701",
+      "text_preview": "$GOOGL taking lessons from Nvidia and creating bottlenecks for others.\n\nChannel checks state that Google locked up ~20 million optical DSP capacity to assign to module partners.\n\nHilariously $AAOI fac",
+      "created_at": "2026-12-05T13:40:42+00:00",
+      "likes": 801,
+      "retweets": 37,
+      "replies": 62,
+      "views": 213996,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "bullish",
+      "post_id": "2129943157307793810",
+      "text_preview": "I'll just make a fun game theory prediction with GaAs substrates like I did with $AXTI + InP back in 2025. \n\nA hyperscaler like $GOOGL could troll the optical industry and just buy out majority of the",
+      "created_at": "2026-12-07T14:16:35+00:00",
+      "likes": 413,
+      "retweets": 20,
+      "replies": 55,
+      "views": 139829,
+      "bookmarks": 0
     }
   ]
 }

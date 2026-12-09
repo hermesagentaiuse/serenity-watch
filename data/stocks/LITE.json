@@ -1,23 +1,23 @@
 {
   "ticker": "LITE",
   "company": "Lumentum",
-  "total_mentions": 67,
-  "bullish": 19,
-  "bearish": 16,
-  "neutral": 32,
+  "total_mentions": 73,
+  "bullish": 21,
+  "bearish": 17,
+  "neutral": 35,
   "posts": [
     {
       "ticker": "LITE",
       "company": "Lumentum",
-      "stance": "bullish",
-      "post_id": "2097660318369697875",
-      "text_preview": "Citibank TMT: \"lasers and optical fibers are being positioned as the \"next HBM.\" I've been talking about lasers like $LITE / $AAOI since 2025... and architectural shifts toward CW, ahead of the curren",
-      "created_at": "2026-09-09T12:16:07Z",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "bookmarks": null
+      "stance": "neutral",
+      "post_id": "2098306366167535766",
+      "text_preview": "Yep, I'm personally high conviction on the AI trade (especially photonics/memory) despite macro.\n\n- $NVDA gave forecasts for $1.3T hyperscaler capex ($100B+ above BofA analyst expectations)\n\n- $SPCX W",
+      "created_at": "2026-09-11T07:03:16+00:00",
+      "likes": 1325,
+      "retweets": 95,
+      "replies": 96,
+      "views": 451487,
+      "bookmarks": 0
     },
     {
       "ticker": "LITE",
@@ -757,7 +757,7 @@
       "likes": 750,
       "retweets": 40,
       "replies": 70,
-      "views": 248923,
+      "views": 249313,
       "bookmarks": 0
     },
     {
@@ -876,6 +876,84 @@
       "replies": 2,
       "views": 9958,
       "bookmarks": 9
+    },
+    {
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "stance": "bullish",
+      "post_id": "2127766265729294597",
+      "text_preview": "$NVDA unloaded an unholy amount of news today too:\n\n- Announces multi-year collaboration with $CBRS\n\n- Announces orbital computing platform with SpaceX\n\n- Names Aigen, Agility, Boston Dynamics, Rovex ",
+      "created_at": "2026-12-01T14:06:24+00:00",
+      "likes": 930,
+      "retweets": 75,
+      "replies": 50,
+      "views": 351469,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "stance": "bullish",
+      "post_id": "2128008107796451554",
+      "text_preview": "Had a similar observation following the market downturn!\n\nI've had growing numbers of hedge funds, VCs, and institutions reach out to me recently, despite growing retail pessimism around AI following ",
+      "created_at": "2026-12-02T06:07:24+00:00",
+      "likes": 1909,
+      "retweets": 54,
+      "replies": 138,
+      "views": 335542,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "stance": "neutral",
+      "post_id": "2128064270047035672",
+      "text_preview": "Little late on $MRVL note but industry read through:\n\n- Assumes hyperscaler capex growth moderates to approximately 15–20% from 2028 onward\n\nThis is probably going to get interpreted negatively by eve",
+      "created_at": "2026-12-02T09:50:34+00:00",
+      "likes": 822,
+      "retweets": 44,
+      "replies": 73,
+      "views": 258294,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "stance": "neutral",
+      "post_id": "2128703735862059305",
+      "text_preview": "OpenAI causing more fear in the AI market from ARR numbers aside... \n\nCambridge seems to be panic buying lower range CW laser capacity coming online for 2027-2028; reminiscent of the $NVDA cornering E",
+      "created_at": "2026-12-04T04:11:34+00:00",
+      "likes": 541,
+      "retweets": 39,
+      "replies": 35,
+      "views": 419342,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "stance": "bullish",
+      "post_id": "2128829756334621065",
+      "text_preview": "Just as I mentioned Cambridge (Chinese optical module maker) buying up merchant CW laser capacity... \n\nCIG also announced an expanded agreement with Casela today, a Chinese private laser supplier (who",
+      "created_at": "2026-12-04T12:32:20+00:00",
+      "likes": 453,
+      "retweets": 38,
+      "replies": 53,
+      "views": 277056,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "stance": "bearish",
+      "post_id": "2129570968603656671",
+      "text_preview": "Citing industry dynamics from $LITE, $COHR, and others:\n\nDigitimes - “Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027.\n\nWith supply unlikely to ease sig",
+      "created_at": "2026-12-06T13:37:39+00:00",
+      "likes": 550,
+      "retweets": 40,
+      "replies": 69,
+      "views": 181362,
+      "bookmarks": 0
     }
   ]
 }
