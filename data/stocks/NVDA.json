@@ -1,24 +1,11 @@
 {
   "ticker": "NVDA",
   "company": "NVIDIA",
-  "total_mentions": 105,
+  "total_mentions": 104,
   "bullish": 21,
   "bearish": 21,
-  "neutral": 63,
+  "neutral": 62,
   "posts": [
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "stance": "neutral",
-      "post_id": "2099048356345696391",
-      "text_preview": "It’s the weekend but surprised I missed this from $ORCL earnings.\n\nImplications for $NBIS to $IREN are pretty positive since:\n\nOracle said all GPU capacity for renewal were resold +20% premium above p",
-      "created_at": "2026-09-13T08:11:41Z",
-      "likes": 1461,
-      "retweets": 120,
-      "replies": 81,
-      "views": 279121,
-      "bookmarks": 212
-    },
     {
       "ticker": "NVDA",
       "company": "NVIDIA",
