@@ -1,24 +1,11 @@
 {
   "ticker": "META",
   "company": "Meta (Facebook)",
-  "total_mentions": 13,
+  "total_mentions": 12,
   "bullish": 1,
-  "bearish": 5,
+  "bearish": 4,
   "neutral": 7,
   "posts": [
-    {
-      "ticker": "META",
-      "company": "Meta (Facebook)",
-      "stance": "bearish",
-      "post_id": "2099229447304122410",
-      "text_preview": "I assign essentially 0% probability that Anthropic or OpenAI will slow down frontier development in any meaningful way. \n\nAnd that majority of the \"regulation\" they try making is regulatory capture to",
-      "created_at": "2026-09-13T20:11:16Z",
-      "likes": 2297,
-      "retweets": 194,
-      "replies": 145,
-      "views": 308352,
-      "bookmarks": 345
-    },
     {
       "ticker": "META",
       "company": "Meta (Facebook)",

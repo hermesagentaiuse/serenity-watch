@@ -1,24 +1,11 @@
 {
   "ticker": "MU",
   "company": "Micron",
-  "total_mentions": 30,
+  "total_mentions": 29,
   "bullish": 3,
-  "bearish": 11,
+  "bearish": 10,
   "neutral": 16,
   "posts": [
-    {
-      "ticker": "MU",
-      "company": "Micron",
-      "stance": "bearish",
-      "post_id": "2099229447304122410",
-      "text_preview": "I assign essentially 0% probability that Anthropic or OpenAI will slow down frontier development in any meaningful way. \n\nAnd that majority of the \"regulation\" they try making is regulatory capture to",
-      "created_at": "2026-09-13T20:11:16Z",
-      "likes": 2297,
-      "retweets": 194,
-      "replies": 145,
-      "views": 308352,
-      "bookmarks": 345
-    },
     {
       "ticker": "MU",
       "company": "Micron",

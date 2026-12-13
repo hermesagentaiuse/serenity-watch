@@ -1,24 +1,11 @@
 {
   "ticker": "GOOG",
   "company": "Alphabet (Google Class C)",
-  "total_mentions": 28,
+  "total_mentions": 27,
   "bullish": 6,
   "bearish": 7,
-  "neutral": 15,
+  "neutral": 14,
   "posts": [
-    {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
-      "stance": "neutral",
-      "post_id": "2099126746390139042",
-      "text_preview": "Tech people in real life: I have shares in “ $TSLA, $GOOGL, $SPCX. “\n\nPeople on my X feed/comments:\n\n- Leveraged Micron, Sk Hynix calls all the way from $1M to $28M down to $4M\n\n- calls on short dated",
-      "created_at": "2026-09-13T13:23:10Z",
-      "likes": 1287,
-      "retweets": 50,
-      "replies": 93,
-      "views": 351702,
-      "bookmarks": 278
-    },
     {
       "ticker": "GOOG",
       "company": "Alphabet (Google Class C)",
