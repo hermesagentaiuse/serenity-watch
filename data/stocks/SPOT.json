@@ -1,9 +1,9 @@
 {
   "ticker": "SPOT",
   "company": "Spotify",
-  "total_mentions": 8,
+  "total_mentions": 9,
   "bullish": 1,
-  "bearish": 3,
+  "bearish": 4,
   "neutral": 4,
   "posts": [
     {
@@ -13,10 +13,10 @@
       "post_id": "2120391635737649423",
       "text_preview": "$CRWV ER and read through for $NBIS and other Neoclouds:\n\n“We have 10x as much qualified demand as available capacity”.\n\n- interest in 2028 capacity already amounts to several times what CoreWeave has",
       "created_at": "2026-11-11T05:42:15+00:00",
-      "likes": 1548,
+      "likes": 1546,
       "retweets": 74,
-      "replies": 119,
-      "views": 387155,
+      "replies": 118,
+      "views": 387497,
       "bookmarks": 0
     },
     {
@@ -109,6 +109,19 @@
       "replies": 120,
       "views": 358829,
       "bookmarks": 331
+    },
+    {
+      "ticker": "SPOT",
+      "company": "Spotify",
+      "stance": "bearish",
+      "post_id": "2130085192387940411",
+      "text_preview": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (",
+      "created_at": "2026-12-07T23:40:59+00:00",
+      "likes": 779,
+      "retweets": 68,
+      "replies": 69,
+      "views": 229584,
+      "bookmarks": 0
     }
   ]
 }

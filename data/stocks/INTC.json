@@ -1,9 +1,9 @@
 {
   "ticker": "INTC",
   "company": "Intel",
-  "total_mentions": 12,
+  "total_mentions": 13,
   "bullish": 3,
-  "bearish": 2,
+  "bearish": 3,
   "neutral": 7,
   "posts": [
     {
@@ -161,6 +161,19 @@
       "replies": 219,
       "views": 414392,
       "bookmarks": 1151
+    },
+    {
+      "ticker": "INTC",
+      "company": "Intel",
+      "stance": "bearish",
+      "post_id": "2130085192387940411",
+      "text_preview": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (",
+      "created_at": "2026-12-07T23:40:59+00:00",
+      "likes": 779,
+      "retweets": 68,
+      "replies": 69,
+      "views": 229584,
+      "bookmarks": 0
     }
   ]
 }

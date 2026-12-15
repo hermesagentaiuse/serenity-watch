@@ -1,10 +1,10 @@
 {
   "ticker": "GOOG",
   "company": "Alphabet (Google Class C)",
-  "total_mentions": 26,
+  "total_mentions": 27,
   "bullish": 6,
   "bearish": 6,
-  "neutral": 14,
+  "neutral": 15,
   "posts": [
     {
       "ticker": "GOOG",
@@ -325,10 +325,10 @@
       "post_id": "2129209352020275701",
       "text_preview": "$GOOGL taking lessons from Nvidia and creating bottlenecks for others.\n\nChannel checks state that Google locked up ~20 million optical DSP capacity to assign to module partners.\n\nHilariously $AAOI fac",
       "created_at": "2026-12-05T13:40:42+00:00",
-      "likes": 801,
-      "retweets": 37,
+      "likes": 817,
+      "retweets": 38,
       "replies": 62,
-      "views": 213996,
+      "views": 228402,
       "bookmarks": 0
     },
     {
@@ -338,10 +338,23 @@
       "post_id": "2129943157307793810",
       "text_preview": "I'll just make a fun game theory prediction with GaAs substrates like I did with $AXTI + InP back in 2025. \n\nA hyperscaler like $GOOGL could troll the optical industry and just buy out majority of the",
       "created_at": "2026-12-07T14:16:35+00:00",
-      "likes": 413,
-      "retweets": 20,
-      "replies": 55,
-      "views": 139829,
+      "likes": 561,
+      "retweets": 31,
+      "replies": 60,
+      "views": 222392,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
+      "stance": "neutral",
+      "post_id": "2131707875428831390",
+      "text_preview": "Elon Musk has now stated that the probability of Artificial Superintelligence by 2028 is ~100%.\n\nUS hyperscalers from $GOOGL to $AMZN likely see a similar vision (maybe different timeframe) as well: \n",
+      "created_at": "2026-12-12T11:08:57+00:00",
+      "likes": 1338,
+      "retweets": 83,
+      "replies": 107,
+      "views": 283345,
       "bookmarks": 0
     }
   ]

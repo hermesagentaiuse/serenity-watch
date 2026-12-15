@@ -1,10 +1,10 @@
 {
   "ticker": "AMZN",
   "company": "Amazon",
-  "total_mentions": 24,
+  "total_mentions": 25,
   "bullish": 9,
   "bearish": 6,
-  "neutral": 9,
+  "neutral": 10,
   "posts": [
     {
       "ticker": "AMZN",
@@ -317,6 +317,19 @@
       "replies": 57,
       "views": 134472,
       "bookmarks": 153
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "stance": "neutral",
+      "post_id": "2131707875428831390",
+      "text_preview": "Elon Musk has now stated that the probability of Artificial Superintelligence by 2028 is ~100%.\n\nUS hyperscalers from $GOOGL to $AMZN likely see a similar vision (maybe different timeframe) as well: \n",
+      "created_at": "2026-12-12T11:08:57+00:00",
+      "likes": 1338,
+      "retweets": 83,
+      "replies": 107,
+      "views": 283345,
+      "bookmarks": 0
     }
   ]
 }
