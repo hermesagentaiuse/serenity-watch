@@ -1,24 +1,11 @@
 {
   "ticker": "QCOM",
   "company": "Qualcomm",
-  "total_mentions": 3,
+  "total_mentions": 2,
   "bullish": 0,
-  "bearish": 2,
+  "bearish": 1,
   "neutral": 1,
   "posts": [
-    {
-      "ticker": "QCOM",
-      "company": "Qualcomm",
-      "stance": "bearish",
-      "post_id": "2100735673561174047",
-      "text_preview": "TLDRs of things I found interesting this week: \n\n- $INTC CEO says some memory prices have risen 5-7× and warns the shortage will worsen in 2027. \n\n$SNDK / $MU / Samsung bros will be happy to hear this",
-      "created_at": "2026-09-17T23:56:29Z",
-      "likes": 374,
-      "retweets": 22,
-      "replies": 34,
-      "views": 63383,
-      "bookmarks": 116
-    },
     {
       "ticker": "QCOM",
       "company": "Qualcomm",

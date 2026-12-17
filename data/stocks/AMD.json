@@ -1,24 +1,11 @@
 {
   "ticker": "AMD",
   "company": "AMD",
-  "total_mentions": 23,
+  "total_mentions": 22,
   "bullish": 7,
-  "bearish": 7,
+  "bearish": 6,
   "neutral": 9,
   "posts": [
-    {
-      "ticker": "AMD",
-      "company": "AMD",
-      "stance": "bearish",
-      "post_id": "2100735673561174047",
-      "text_preview": "TLDRs of things I found interesting this week: \n\n- $INTC CEO says some memory prices have risen 5-7× and warns the shortage will worsen in 2027. \n\n$SNDK / $MU / Samsung bros will be happy to hear this",
-      "created_at": "2026-09-17T23:56:29Z",
-      "likes": 374,
-      "retweets": 22,
-      "replies": 34,
-      "views": 63383,
-      "bookmarks": 116
-    },
     {
       "ticker": "AMD",
       "company": "AMD",
