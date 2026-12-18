@@ -1,24 +1,11 @@
 {
   "ticker": "NVDA",
   "company": "NVIDIA",
-  "total_mentions": 100,
+  "total_mentions": 99,
   "bullish": 22,
-  "bearish": 18,
+  "bearish": 17,
   "neutral": 60,
   "posts": [
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "stance": "bearish",
-      "post_id": "2100938001077674262",
-      "text_preview": "So on optical vs. photonics... Memory like $MU / $SKHY is in it's current supercycle.  \n\n-> RBC channel checks for example projects 80-100% HBM ASP hikes for 2027.\n\n-> Per $NVDA ER, Hyperscaler capex ",
-      "created_at": "2026-09-18T13:20:27Z",
-      "likes": 1155,
-      "retweets": 106,
-      "replies": 73,
-      "views": 540679,
-      "bookmarks": 408
-    },
     {
       "ticker": "NVDA",
       "company": "NVIDIA",
