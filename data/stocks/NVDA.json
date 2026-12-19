@@ -1,24 +1,11 @@
 {
   "ticker": "NVDA",
   "company": "NVIDIA",
-  "total_mentions": 99,
+  "total_mentions": 98,
   "bullish": 22,
   "bearish": 17,
-  "neutral": 60,
+  "neutral": 59,
   "posts": [
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "stance": "neutral",
-      "post_id": "2101402656845808007",
-      "text_preview": "Just floating out an idea to $AVGO:\n\nIf you lock up $SIVE laser supply for next few years since you need “more laser capacity”.\n\nYou could unintentionally cause bottlenecks across your main ASIC compe",
-      "created_at": "2026-09-19T20:06:50Z",
-      "likes": 1233,
-      "retweets": 59,
-      "replies": 69,
-      "views": 378253,
-      "bookmarks": 240
-    },
     {
       "ticker": "NVDA",
       "company": "NVIDIA",
