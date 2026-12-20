@@ -1,24 +1,11 @@
 {
   "ticker": "INTC",
   "company": "Intel",
-  "total_mentions": 12,
+  "total_mentions": 11,
   "bullish": 3,
   "bearish": 2,
-  "neutral": 7,
+  "neutral": 6,
   "posts": [
-    {
-      "ticker": "INTC",
-      "company": "Intel",
-      "stance": "neutral",
-      "post_id": "2101737329270665523",
-      "text_preview": "@Temptemo95 Thanks for following all this time! Entire training arc from $RDDT to 1M followers on X has been quite a rollercoaster.\n\nGuess like I need to start drawing anime and league characters on t",
-      "created_at": "2026-09-20T18:16:42Z",
-      "likes": 65,
-      "retweets": 1,
-      "replies": 6,
-      "views": 22423,
-      "bookmarks": 2
-    },
     {
       "ticker": "INTC",
       "company": "Intel",

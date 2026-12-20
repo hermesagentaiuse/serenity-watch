@@ -1,24 +1,11 @@
 {
   "ticker": "MRVL",
   "company": "Marvell",
-  "total_mentions": 24,
+  "total_mentions": 23,
   "bullish": 5,
   "bearish": 4,
-  "neutral": 15,
+  "neutral": 14,
   "posts": [
-    {
-      "ticker": "MRVL",
-      "company": "Marvell",
-      "stance": "neutral",
-      "post_id": "2101730902615486643",
-      "text_preview": "While everyone is focused on Bessent/He Lifeng talks today. Or $LITE / $MRVL / $SIVE at ECOC optical conference...\n\nI'm just curious why my followers can leave 2K+ comments if I post in Chinese... \n\nB",
-      "created_at": "2026-09-20T17:51:10Z",
-      "likes": 1065,
-      "retweets": 16,
-      "replies": 282,
-      "views": 447840,
-      "bookmarks": 87
-    },
     {
       "ticker": "MRVL",
       "company": "Marvell",

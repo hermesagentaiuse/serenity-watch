@@ -1,24 +1,11 @@
 {
   "ticker": "MU",
   "company": "Micron",
-  "total_mentions": 29,
+  "total_mentions": 28,
   "bullish": 4,
   "bearish": 8,
-  "neutral": 17,
+  "neutral": 16,
   "posts": [
-    {
-      "ticker": "MU",
-      "company": "Micron",
-      "stance": "neutral",
-      "post_id": "2101906175046635887",
-      "text_preview": "The main duo $SKHY and Samsung are having a fun day. \n\nI'm still long memory (eg. $EWY / $DRAM ) since if capacity agreements extend 3-5 years... and your analysts model 2.8-3.3x 2027E. Risk/reward is",
-      "created_at": "2026-09-21T05:27:38Z",
-      "likes": 1045,
-      "retweets": 36,
-      "replies": 93,
-      "views": 791567,
-      "bookmarks": 238
-    },
     {
       "ticker": "MU",
       "company": "Micron",
