@@ -1,24 +1,11 @@
 {
   "ticker": "MU",
   "company": "Micron",
-  "total_mentions": 28,
+  "total_mentions": 27,
   "bullish": 4,
   "bearish": 8,
-  "neutral": 16,
+  "neutral": 15,
   "posts": [
-    {
-      "ticker": "MU",
-      "company": "Micron",
-      "stance": "neutral",
-      "post_id": "2102062423499047004",
-      "text_preview": "I'm not having a fun day since I got sick today. But the bottlenecks are having a good time: \n\n$AMD +9.13% | $INTC +14.16% | $ARM +14.33%\n\nCPUs go brrr\n\n$SIVE +10.32% | $AAOI +3.39% | AMS OSRAM +24.61",
-      "created_at": "2026-09-21T15:48:30Z",
-      "likes": 1698,
-      "retweets": 79,
-      "replies": 168,
-      "views": 548997,
-      "bookmarks": 334
-    },
     {
       "ticker": "MU",
       "company": "Micron",

@@ -1,50 +1,11 @@
 {
   "ticker": "INTC",
   "company": "Intel",
-  "total_mentions": 11,
-  "bullish": 3,
+  "total_mentions": 8,
+  "bullish": 2,
   "bearish": 2,
-  "neutral": 6,
+  "neutral": 4,
   "posts": [
-    {
-      "ticker": "INTC",
-      "company": "Intel",
-      "stance": "neutral",
-      "post_id": "2102062423499047004",
-      "text_preview": "I'm not having a fun day since I got sick today. But the bottlenecks are having a good time: \n\n$AMD +9.13% | $INTC +14.16% | $ARM +14.33%\n\nCPUs go brrr\n\n$SIVE +10.32% | $AAOI +3.39% | AMS OSRAM +24.61",
-      "created_at": "2026-09-21T15:48:30Z",
-      "likes": 1698,
-      "retweets": 79,
-      "replies": 168,
-      "views": 548997,
-      "bookmarks": 334
-    },
-    {
-      "ticker": "INTC",
-      "company": "Intel",
-      "stance": "neutral",
-      "post_id": "2102067535915123156",
-      "text_preview": "@wannabepanacea $SIVE and $AAOI, yes for a 2027 timeframe. That's the nuance. \n\nSivers you're coming on with 100M CW DFB laser capacity + 2 external foundries (maybe 300M in total), and all my supply ",
-      "created_at": "2026-09-21T16:08:49Z",
-      "likes": 180,
-      "retweets": 11,
-      "replies": 2,
-      "views": 27627,
-      "bookmarks": 63
-    },
-    {
-      "ticker": "INTC",
-      "company": "Intel",
-      "stance": "bullish",
-      "post_id": "2102247915251224980",
-      "text_preview": "All right $META Muse is cooking. \n\nI can hear all the $AMD, $INTC, and $ARM CPUs vrrrring in the background.\n\nAlong with the memory + components (NICs, SSDs, DRAM) needed for all the browsers/VMs\n\nWhe",
-      "created_at": "2026-09-22T04:05:35Z",
-      "likes": 1460,
-      "retweets": 58,
-      "replies": 84,
-      "views": 319883,
-      "bookmarks": 264
-    },
     {
       "ticker": "INTC",
       "company": "Intel",
