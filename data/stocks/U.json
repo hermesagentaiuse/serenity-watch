@@ -1,24 +1,11 @@
 {
   "ticker": "U",
   "company": "Unity Software",
-  "total_mentions": 2,
-  "bullish": 1,
+  "total_mentions": 1,
+  "bullish": 0,
   "bearish": 0,
   "neutral": 1,
   "posts": [
-    {
-      "ticker": "U",
-      "company": "Unity Software",
-      "stance": "bullish",
-      "post_id": "2102391630515110126",
-      "text_preview": "I feel like traditional \"value investing\" went into hibernation.\n\nBefore it was finding a 10x -12x P/E company like $UPWK or $PYPL, Dominoes, Pepsi. Or even a cheap Japanese company below book value.\n",
-      "created_at": "2026-09-22T13:36:39Z",
-      "likes": 797,
-      "retweets": 36,
-      "replies": 70,
-      "views": 264740,
-      "bookmarks": 201
-    },
     {
       "ticker": "U",
       "company": "Unity Software",
