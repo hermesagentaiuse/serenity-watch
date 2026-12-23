@@ -1,73 +1,8 @@
 {
-  "generated_at": "2026-12-22T09:01:01.963886",
-  "total_mentions": 434,
+  "generated_at": "2026-12-23T09:00:49.695704",
+  "total_mentions": 429,
   "total_stocks": 30,
   "mentions": [
-    {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "stance": "bearish",
-      "post_id": "2102763548715753927",
-      "text_preview": "So update from $LITE + Win Semi ( $SIVE ) foundry:  \n\nLumentum in a meeting with Stifel at ECOC 2026 stated:\n\n- $NVDA Spectrum-6 CPO UHP demands increased materially. \n- NPO as larger than CPO, with m",
-      "created_at": "2026-09-23T14:14:32Z",
-      "likes": 891,
-      "retweets": 63,
-      "replies": 73,
-      "views": 298336,
-      "bookmarks": 170
-    },
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "stance": "bearish",
-      "post_id": "2102763548715753927",
-      "text_preview": "So update from $LITE + Win Semi ( $SIVE ) foundry:  \n\nLumentum in a meeting with Stifel at ECOC 2026 stated:\n\n- $NVDA Spectrum-6 CPO UHP demands increased materially. \n- NPO as larger than CPO, with m",
-      "created_at": "2026-09-23T14:14:32Z",
-      "likes": 891,
-      "retweets": 63,
-      "replies": 73,
-      "views": 298336,
-      "bookmarks": 170
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron",
-      "stance": "neutral",
-      "post_id": "2102790422007550083",
-      "text_preview": "I’ve actually entered positions in many tiny Korean companies recently…\n\nThat actively supply memory, test, machines, etc. to $MU, $SKHY, Samsung, and others like $SMTC + US companies.\n\nIt’s pretty in",
-      "created_at": "2026-09-23T16:01:19Z",
-      "likes": 1080,
-      "retweets": 49,
-      "replies": 88,
-      "views": 494143,
-      "bookmarks": 372
-    },
-    {
-      "ticker": "INTC",
-      "company": "Intel",
-      "stance": "neutral",
-      "post_id": "2102793298561970218",
-      "text_preview": "@degenlurker_ It’s mainly thesis tracking mode now since I layed out most of my ideas H1 from $INTC, $ARM to $MU. Or $SIVE to $AAOI or $AXTI or $NBIS\n\nOnly two recent ones were $ESMT for legacy memory",
-      "created_at": "2026-09-23T16:12:45Z",
-      "likes": 159,
-      "retweets": 10,
-      "replies": 5,
-      "views": 42377,
-      "bookmarks": 63
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron",
-      "stance": "neutral",
-      "post_id": "2102793298561970218",
-      "text_preview": "@degenlurker_ It’s mainly thesis tracking mode now since I layed out most of my ideas H1 from $INTC, $ARM to $MU. Or $SIVE to $AAOI or $AXTI or $NBIS\n\nOnly two recent ones were $ESMT for legacy memory",
-      "created_at": "2026-09-23T16:12:45Z",
-      "likes": 159,
-      "retweets": 10,
-      "replies": 5,
-      "views": 42377,
-      "bookmarks": 63
-    },
     {
       "ticker": "NVDA",
       "company": "NVIDIA",
@@ -82,8 +17,8 @@
       "bookmarks": 321
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "neutral",
       "post_id": "2103156967053394241",
       "text_preview": "@ANoelGC I mean $LITE / $COHR did have $NVDA funding $2B for their buildout. \n\nBut Lumentum seems primarily self-funded from operating cash flow. So I'd expect $AAOI to follow suit once they start ram",
@@ -95,8 +30,8 @@
       "bookmarks": 9
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "LITE",
+      "company": "Lumentum",
       "stance": "neutral",
       "post_id": "2103156967053394241",
       "text_preview": "@ANoelGC I mean $LITE / $COHR did have $NVDA funding $2B for their buildout. \n\nBut Lumentum seems primarily self-funded from operating cash flow. So I'd expect $AAOI to follow suit once they start ram",
@@ -225,6 +160,19 @@
       "bookmarks": 239
     },
     {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "neutral",
+      "post_id": "2104698369591706069",
+      "text_preview": "Everyone is asking \"Where is Serenity\" or \"Who is Serenity\". But nobody is asking...\n\n\"How is Serenity\"?  \n\nI do read things from $AMD $8.2B acquisition of World Labs... but feeling pretty sick right ",
+      "created_at": "2026-09-28T22:22:49Z",
+      "likes": 1692,
+      "retweets": 44,
+      "replies": 237,
+      "views": 457207,
+      "bookmarks": 239
+    },
+    {
       "ticker": "AAPL",
       "company": "Apple",
       "stance": "neutral",
@@ -264,47 +212,8 @@
       "bookmarks": 239
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "stance": "neutral",
-      "post_id": "2104698369591706069",
-      "text_preview": "Everyone is asking \"Where is Serenity\" or \"Who is Serenity\". But nobody is asking...\n\n\"How is Serenity\"?  \n\nI do read things from $AMD $8.2B acquisition of World Labs... but feeling pretty sick right ",
-      "created_at": "2026-09-28T22:22:49Z",
-      "likes": 1692,
-      "retweets": 44,
-      "replies": 237,
-      "views": 457207,
-      "bookmarks": 239
-    },
-    {
-      "ticker": "QCOM",
-      "company": "Qualcomm",
-      "stance": "neutral",
-      "post_id": "2105151002760679706",
-      "text_preview": "Bro, $AMZN semi ETF portfolio is probably going to end up more compelling than what $NVDA owns... \n\nToday Amazon signed a $49.8M private placement into PCB maker Gold Circuit Electronics (2368). So no",
-      "created_at": "2026-09-30T04:21:25Z",
-      "likes": 1671,
-      "retweets": 146,
-      "replies": 103,
-      "views": 467729,
-      "bookmarks": 778
-    },
-    {
       "ticker": "AMZN",
       "company": "Amazon",
-      "stance": "neutral",
-      "post_id": "2105151002760679706",
-      "text_preview": "Bro, $AMZN semi ETF portfolio is probably going to end up more compelling than what $NVDA owns... \n\nToday Amazon signed a $49.8M private placement into PCB maker Gold Circuit Electronics (2368). So no",
-      "created_at": "2026-09-30T04:21:25Z",
-      "likes": 1671,
-      "retweets": 146,
-      "replies": 103,
-      "views": 467729,
-      "bookmarks": 778
-    },
-    {
-      "ticker": "MRVL",
-      "company": "Marvell",
       "stance": "neutral",
       "post_id": "2105151002760679706",
       "text_preview": "Bro, $AMZN semi ETF portfolio is probably going to end up more compelling than what $NVDA owns... \n\nToday Amazon signed a $49.8M private placement into PCB maker Gold Circuit Electronics (2368). So no",
@@ -329,8 +238,34 @@
       "bookmarks": 778
     },
     {
+      "ticker": "QCOM",
+      "company": "Qualcomm",
+      "stance": "neutral",
+      "post_id": "2105151002760679706",
+      "text_preview": "Bro, $AMZN semi ETF portfolio is probably going to end up more compelling than what $NVDA owns... \n\nToday Amazon signed a $49.8M private placement into PCB maker Gold Circuit Electronics (2368). So no",
+      "created_at": "2026-09-30T04:21:25Z",
+      "likes": 1671,
+      "retweets": 146,
+      "replies": 103,
+      "views": 467729,
+      "bookmarks": 778
+    },
+    {
       "ticker": "NVDA",
       "company": "NVIDIA",
+      "stance": "neutral",
+      "post_id": "2105151002760679706",
+      "text_preview": "Bro, $AMZN semi ETF portfolio is probably going to end up more compelling than what $NVDA owns... \n\nToday Amazon signed a $49.8M private placement into PCB maker Gold Circuit Electronics (2368). So no",
+      "created_at": "2026-09-30T04:21:25Z",
+      "likes": 1671,
+      "retweets": 146,
+      "replies": 103,
+      "views": 467729,
+      "bookmarks": 778
+    },
+    {
+      "ticker": "MRVL",
+      "company": "Marvell",
       "stance": "neutral",
       "post_id": "2105151002760679706",
       "text_preview": "Bro, $AMZN semi ETF portfolio is probably going to end up more compelling than what $NVDA owns... \n\nToday Amazon signed a $49.8M private placement into PCB maker Gold Circuit Electronics (2368). So no",
@@ -511,8 +446,8 @@
       "bookmarks": 473
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "bullish",
       "post_id": "2108416144428421459",
       "text_preview": "@wosa42 Markets often miss second order implications until it shows up in direct statements. \n\n- If $LITE is completely sold out... (largely due to $NVDA bottlenecking everyone else, eg. securing Gree",
@@ -537,8 +472,8 @@
       "bookmarks": 75
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "LITE",
+      "company": "Lumentum",
       "stance": "bullish",
       "post_id": "2108416144428421459",
       "text_preview": "@wosa42 Markets often miss second order implications until it shows up in direct statements. \n\n- If $LITE is completely sold out... (largely due to $NVDA bottlenecking everyone else, eg. securing Gree",
@@ -641,8 +576,34 @@
       "bookmarks": 159
     },
     {
+      "ticker": "INTC",
+      "company": "Intel",
+      "stance": "neutral",
+      "post_id": "2109789664622322081",
+      "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
+      "created_at": "2026-10-12T23:33:48Z",
+      "likes": 436,
+      "retweets": 39,
+      "replies": 95,
+      "views": 94591,
+      "bookmarks": 159
+    },
+    {
       "ticker": "LITE",
       "company": "Lumentum",
+      "stance": "neutral",
+      "post_id": "2109789664622322081",
+      "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
+      "created_at": "2026-10-12T23:33:48Z",
+      "likes": 436,
+      "retweets": 39,
+      "replies": 95,
+      "views": 94591,
+      "bookmarks": 159
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "neutral",
       "post_id": "2109789664622322081",
       "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
@@ -667,47 +628,21 @@
       "bookmarks": 159
     },
     {
-      "ticker": "META",
-      "company": "Meta (Facebook)",
-      "stance": "neutral",
-      "post_id": "2109789664622322081",
-      "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
-      "created_at": "2026-10-12T23:33:48Z",
-      "likes": 436,
-      "retweets": 39,
-      "replies": 95,
-      "views": 94591,
-      "bookmarks": 159
-    },
-    {
-      "ticker": "INTC",
-      "company": "Intel",
-      "stance": "neutral",
-      "post_id": "2109789664622322081",
-      "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
-      "created_at": "2026-10-12T23:33:48Z",
-      "likes": 436,
-      "retweets": 39,
-      "replies": 95,
-      "views": 94591,
-      "bookmarks": 159
-    },
-    {
-      "ticker": "PLTR",
-      "company": "Palantir",
-      "stance": "neutral",
-      "post_id": "2109789664622322081",
-      "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
-      "created_at": "2026-10-12T23:33:48Z",
-      "likes": 436,
-      "retweets": 39,
-      "replies": 95,
-      "views": 94591,
-      "bookmarks": 159
-    },
-    {
       "ticker": "MRVL",
       "company": "Marvell",
+      "stance": "neutral",
+      "post_id": "2109789664622322081",
+      "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
+      "created_at": "2026-10-12T23:33:48Z",
+      "likes": 436,
+      "retweets": 39,
+      "replies": 95,
+      "views": 94591,
+      "bookmarks": 159
+    },
+    {
+      "ticker": "META",
+      "company": "Meta (Facebook)",
       "stance": "neutral",
       "post_id": "2109789664622322081",
       "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
@@ -732,8 +667,8 @@
       "bookmarks": 159
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "PLTR",
+      "company": "Palantir",
       "stance": "neutral",
       "post_id": "2109789664622322081",
       "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
@@ -797,6 +732,19 @@
       "bookmarks": 319
     },
     {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "bearish",
+      "post_id": "2109906912989028547",
+      "text_preview": "@SidkMena Samsung has LTAs covering 70% of memory capacity spanning until 2031. \n\n$LITE is completely sold out into 2029 and with customers starting to lock in orders for 2030. \n\nThere's the actual de",
+      "created_at": "2026-10-13T07:19:42Z",
+      "likes": 129,
+      "retweets": 10,
+      "replies": 4,
+      "views": 13629,
+      "bookmarks": 6
+    },
+    {
       "ticker": "LITE",
       "company": "Lumentum",
       "stance": "bearish",
@@ -812,19 +760,6 @@
     {
       "ticker": "NVDA",
       "company": "NVIDIA",
-      "stance": "bearish",
-      "post_id": "2109906912989028547",
-      "text_preview": "@SidkMena Samsung has LTAs covering 70% of memory capacity spanning until 2031. \n\n$LITE is completely sold out into 2029 and with customers starting to lock in orders for 2030. \n\nThere's the actual de",
-      "created_at": "2026-10-13T07:19:42Z",
-      "likes": 129,
-      "retweets": 10,
-      "replies": 4,
-      "views": 13629,
-      "bookmarks": 6
-    },
-    {
-      "ticker": "TSLA",
-      "company": "Tesla",
       "stance": "bullish",
       "post_id": "2109937773440577755",
       "text_preview": "Physical AI + Humanoids are the next progression of AI.\n\n$NVDA CES 2025 projections and Elon's prediction on $TSLA + 1 Billion humanoids in the next decade, seems to be speeding up. \n\nNew statement fr",
@@ -836,8 +771,8 @@
       "bookmarks": 218
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "TSLA",
+      "company": "Tesla",
       "stance": "bullish",
       "post_id": "2109937773440577755",
       "text_preview": "Physical AI + Humanoids are the next progression of AI.\n\n$NVDA CES 2025 projections and Elon's prediction on $TSLA + 1 Billion humanoids in the next decade, seems to be speeding up. \n\nNew statement fr",
@@ -914,8 +849,8 @@
       "bookmarks": 19
     },
     {
-      "ticker": "SPY",
-      "company": "S&P 500 ETF",
+      "ticker": "AMZN",
+      "company": "Amazon",
       "stance": "bullish",
       "post_id": "2110621448272577019",
       "text_preview": "@HenilPatel20864 Clearly a macro related drop after CPI numbers came out today and further US rate hike anticipation. Since $KOSPI, $SPY, and Nikkei ended up plummeting. \n\nThere's too many potential s",
@@ -927,8 +862,8 @@
       "bookmarks": 19
     },
     {
-      "ticker": "AMZN",
-      "company": "Amazon",
+      "ticker": "SPY",
+      "company": "S&P 500 ETF",
       "stance": "bullish",
       "post_id": "2110621448272577019",
       "text_preview": "@HenilPatel20864 Clearly a macro related drop after CPI numbers came out today and further US rate hike anticipation. Since $KOSPI, $SPY, and Nikkei ended up plummeting. \n\nThere's too many potential s",
@@ -992,8 +927,8 @@
       "bookmarks": 137
     },
     {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "bullish",
       "post_id": "2110825405611671559",
       "text_preview": "@BullishWiener I'm happy $GOOGL is being more aggressive with supply procurement like $NVDA was.\n\nThey've been way too complacent and let others bottleneck their own supply chain. \n\nCSPs and hyperscal",
@@ -1005,8 +940,8 @@
       "bookmarks": 3
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
       "stance": "bullish",
       "post_id": "2110825405611671559",
       "text_preview": "@BullishWiener I'm happy $GOOGL is being more aggressive with supply procurement like $NVDA was.\n\nThey've been way too complacent and let others bottleneck their own supply chain. \n\nCSPs and hyperscal",
@@ -1135,19 +1070,6 @@
       "bookmarks": 139
     },
     {
-      "ticker": "AVGO",
-      "company": "Broadcom",
-      "stance": "bearish",
-      "post_id": "2112080246895976755",
-      "text_preview": "$LITE CEO interview on demand, counterparty + financing risk:  \n\n- \"CFO of $GOOGL came on and reported capex going up Y/Y, we expect hyperscalers for report an increase in capex in earnings. \n\nBased o",
-      "created_at": "2026-10-19T07:15:46Z",
-      "likes": 830,
-      "retweets": 66,
-      "replies": 73,
-      "views": 194966,
-      "bookmarks": 144
-    },
-    {
       "ticker": "GOOG",
       "company": "Alphabet (Google Class C)",
       "stance": "bearish",
@@ -1161,8 +1083,8 @@
       "bookmarks": 144
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
+      "ticker": "AVGO",
+      "company": "Broadcom",
       "stance": "bearish",
       "post_id": "2112080246895976755",
       "text_preview": "$LITE CEO interview on demand, counterparty + financing risk:  \n\n- \"CFO of $GOOGL came on and reported capex going up Y/Y, we expect hyperscalers for report an increase in capex in earnings. \n\nBased o",
@@ -1176,6 +1098,19 @@
     {
       "ticker": "GOOGL",
       "company": "Alphabet (Google)",
+      "stance": "bearish",
+      "post_id": "2112080246895976755",
+      "text_preview": "$LITE CEO interview on demand, counterparty + financing risk:  \n\n- \"CFO of $GOOGL came on and reported capex going up Y/Y, we expect hyperscalers for report an increase in capex in earnings. \n\nBased o",
+      "created_at": "2026-10-19T07:15:46Z",
+      "likes": 830,
+      "retweets": 66,
+      "replies": 73,
+      "views": 194966,
+      "bookmarks": 144
+    },
+    {
+      "ticker": "LITE",
+      "company": "Lumentum",
       "stance": "bearish",
       "post_id": "2112080246895976755",
       "text_preview": "$LITE CEO interview on demand, counterparty + financing risk:  \n\n- \"CFO of $GOOGL came on and reported capex going up Y/Y, we expect hyperscalers for report an increase in capex in earnings. \n\nBased o",
@@ -1330,8 +1265,8 @@
       "bookmarks": 29
     },
     {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "neutral",
       "post_id": "2113433338522546399",
       "text_preview": "$NVDA Jensen Huang: Surplus of memory supply is unlikely by 2029. \n\nThe CNBC question referenced a Korean newspaper opinion on $KOSPI / Samsung / SK Hynix that predicted \"new supply will leave the mem",
@@ -1343,8 +1278,8 @@
       "bookmarks": 142
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
       "stance": "neutral",
       "post_id": "2113433338522546399",
       "text_preview": "$NVDA Jensen Huang: Surplus of memory supply is unlikely by 2029. \n\nThe CNBC question referenced a Korean newspaper opinion on $KOSPI / Samsung / SK Hynix that predicted \"new supply will leave the mem",
@@ -1408,8 +1343,8 @@
       "bookmarks": 550
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
+      "ticker": "AAPL",
+      "company": "Apple",
       "stance": "bullish",
       "post_id": "2113950041207607453",
       "text_preview": "Yes, I like $SIVE. It's a fun company to cover, since there's a lot of supply chain alpha here. \n\nBut the company completely Tall Poppy Syndromed itself last earnings. \n\nAnd it's clearly shown in the ",
@@ -1421,8 +1356,8 @@
       "bookmarks": 550
     },
     {
-      "ticker": "AAPL",
-      "company": "Apple",
+      "ticker": "LITE",
+      "company": "Lumentum",
       "stance": "bullish",
       "post_id": "2113950041207607453",
       "text_preview": "Yes, I like $SIVE. It's a fun company to cover, since there's a lot of supply chain alpha here. \n\nBut the company completely Tall Poppy Syndromed itself last earnings. \n\nAnd it's clearly shown in the ",
@@ -1486,32 +1421,6 @@
       "bookmarks": 184
     },
     {
-      "ticker": "META",
-      "company": "Meta (Facebook)",
-      "stance": "bearish",
-      "post_id": "2114051018510287340",
-      "text_preview": "So back on your Neoclouds like $NBIS + memory read through... From $AMZN CEO + A16z interview. \n\nQ: On memory shortages (eg. $MU / SK Hynix / Samsung):\n\nA: \"There's only so much memory, and I don't th",
-      "created_at": "2026-10-24T17:46:54Z",
-      "likes": 825,
-      "retweets": 28,
-      "replies": 73,
-      "views": 134425,
-      "bookmarks": 224
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron",
-      "stance": "bearish",
-      "post_id": "2114051018510287340",
-      "text_preview": "So back on your Neoclouds like $NBIS + memory read through... From $AMZN CEO + A16z interview. \n\nQ: On memory shortages (eg. $MU / SK Hynix / Samsung):\n\nA: \"There's only so much memory, and I don't th",
-      "created_at": "2026-10-24T17:46:54Z",
-      "likes": 825,
-      "retweets": 28,
-      "replies": 73,
-      "views": 134425,
-      "bookmarks": 224
-    },
-    {
       "ticker": "AMZN",
       "company": "Amazon",
       "stance": "bearish",
@@ -1538,17 +1447,30 @@
       "bookmarks": 224
     },
     {
+      "ticker": "MU",
+      "company": "Micron",
+      "stance": "bearish",
+      "post_id": "2114051018510287340",
+      "text_preview": "So back on your Neoclouds like $NBIS + memory read through... From $AMZN CEO + A16z interview. \n\nQ: On memory shortages (eg. $MU / SK Hynix / Samsung):\n\nA: \"There's only so much memory, and I don't th",
+      "created_at": "2026-10-24T17:46:54Z",
+      "likes": 825,
+      "retweets": 28,
+      "replies": 73,
+      "views": 134425,
+      "bookmarks": 224
+    },
+    {
       "ticker": "META",
       "company": "Meta (Facebook)",
-      "stance": "neutral",
-      "post_id": "2114055113732182110",
-      "text_preview": "@siddhrts I used to spend a lot of time inside $AMZN offices... so I do understand the lack of food availability firsthand.\n\nDespite making so much money, they even limited coffee to once a day.\n\nBro ",
-      "created_at": "2026-10-24T18:03:11Z",
-      "likes": 59,
-      "retweets": 2,
-      "replies": 5,
-      "views": 8707,
-      "bookmarks": 4
+      "stance": "bearish",
+      "post_id": "2114051018510287340",
+      "text_preview": "So back on your Neoclouds like $NBIS + memory read through... From $AMZN CEO + A16z interview. \n\nQ: On memory shortages (eg. $MU / SK Hynix / Samsung):\n\nA: \"There's only so much memory, and I don't th",
+      "created_at": "2026-10-24T17:46:54Z",
+      "likes": 825,
+      "retweets": 28,
+      "replies": 73,
+      "views": 134425,
+      "bookmarks": 224
     },
     {
       "ticker": "AMZN",
@@ -1564,8 +1486,21 @@
       "bookmarks": 4
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
+      "ticker": "META",
+      "company": "Meta (Facebook)",
+      "stance": "neutral",
+      "post_id": "2114055113732182110",
+      "text_preview": "@siddhrts I used to spend a lot of time inside $AMZN offices... so I do understand the lack of food availability firsthand.\n\nDespite making so much money, they even limited coffee to once a day.\n\nBro ",
+      "created_at": "2026-10-24T18:03:11Z",
+      "likes": 59,
+      "retweets": 2,
+      "replies": 5,
+      "views": 8707,
+      "bookmarks": 4
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "bearish",
       "post_id": "2114213351060554010",
       "text_preview": "$NVDA Jensen Huang on photonics: adding scale-up to optical domain, “is going to be, well, 15x” to aggregate volume.\n\nRelating to $LITE, $COHR, and laser companies.. \n\n“I'm fairly certain the amount o",
@@ -1577,8 +1512,8 @@
       "bookmarks": 268
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "LITE",
+      "company": "Lumentum",
       "stance": "bearish",
       "post_id": "2114213351060554010",
       "text_preview": "$NVDA Jensen Huang on photonics: adding scale-up to optical domain, “is going to be, well, 15x” to aggregate volume.\n\nRelating to $LITE, $COHR, and laser companies.. \n\n“I'm fairly certain the amount o",
@@ -1642,8 +1577,8 @@
       "bookmarks": 26
     },
     {
-      "ticker": "AVGO",
-      "company": "Broadcom",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "neutral",
       "post_id": "2114477224208535600",
       "text_preview": "I've always defended X as the only platform to be on for financial discourse.\n\nBut it's getting harder to when the owner constantly amplifies narratives of collapse… of companies whose interests confl",
@@ -1655,8 +1590,8 @@
       "bookmarks": 111
     },
     {
-      "ticker": "META",
-      "company": "Meta (Facebook)",
+      "ticker": "AVGO",
+      "company": "Broadcom",
       "stance": "neutral",
       "post_id": "2114477224208535600",
       "text_preview": "I've always defended X as the only platform to be on for financial discourse.\n\nBut it's getting harder to when the owner constantly amplifies narratives of collapse… of companies whose interests confl",
@@ -1681,8 +1616,8 @@
       "bookmarks": 111
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "META",
+      "company": "Meta (Facebook)",
       "stance": "neutral",
       "post_id": "2114477224208535600",
       "text_preview": "I've always defended X as the only platform to be on for financial discourse.\n\nBut it's getting harder to when the owner constantly amplifies narratives of collapse… of companies whose interests confl",
@@ -1772,19 +1707,6 @@
       "bookmarks": 154
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "stance": "neutral",
-      "post_id": "2115060985396670793",
-      "text_preview": "@JohnnyXAngelo I'm seeing a pattern here with hyperscalers...\n\nThey act like VCs + Goldfish. \n\nJust requires one to go secure LTAs for memory or lasers with $LITE for the rest to pile in. Since they d",
-      "created_at": "2026-10-27T12:40:09Z",
-      "likes": 61,
-      "retweets": 2,
-      "replies": 5,
-      "views": 12540,
-      "bookmarks": 8
-    },
-    {
       "ticker": "NVDA",
       "company": "NVIDIA",
       "stance": "neutral",
@@ -1798,8 +1720,21 @@
       "bookmarks": 8
     },
     {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "stance": "neutral",
+      "post_id": "2115060985396670793",
+      "text_preview": "@JohnnyXAngelo I'm seeing a pattern here with hyperscalers...\n\nThey act like VCs + Goldfish. \n\nJust requires one to go secure LTAs for memory or lasers with $LITE for the rest to pile in. Since they d",
+      "created_at": "2026-10-27T12:40:09Z",
+      "likes": 61,
+      "retweets": 2,
+      "replies": 5,
+      "views": 12540,
+      "bookmarks": 8
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
       "stance": "bullish",
       "post_id": "2115097816779673903",
       "text_preview": "@soulbiri1 I quite like $CIFR at $8 since their primary counterparties are $AMZN, $GOOGL + and an AI Lab.\n\nThey need financing and I remember some projects ran slightly overbudged.\n\nBut it’s quite dif",
@@ -1811,8 +1746,8 @@
       "bookmarks": 30
     },
     {
-      "ticker": "AMZN",
-      "company": "Amazon",
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
       "stance": "bullish",
       "post_id": "2115097816779673903",
       "text_preview": "@soulbiri1 I quite like $CIFR at $8 since their primary counterparties are $AMZN, $GOOGL + and an AI Lab.\n\nThey need financing and I remember some projects ran slightly overbudged.\n\nBut it’s quite dif",
@@ -1889,8 +1824,8 @@
       "bookmarks": 368
     },
     {
-      "ticker": "CRWD",
-      "company": "CrowdStrike",
+      "ticker": "AMZN",
+      "company": "Amazon",
       "stance": "bearish",
       "post_id": "2117220957622255727",
       "text_preview": "We've finally made it to November... holy crap October was brutal. \n\nPer Morgan Stanley data, the recent hedge fund de-grossing was the highest in the past 10 years. \n\nExceeding the:  \n- 2016 Chinese ",
@@ -1902,8 +1837,8 @@
       "bookmarks": 368
     },
     {
-      "ticker": "AMZN",
-      "company": "Amazon",
+      "ticker": "CRWD",
+      "company": "CrowdStrike",
       "stance": "bearish",
       "post_id": "2117220957622255727",
       "text_preview": "We've finally made it to November... holy crap October was brutal. \n\nPer Morgan Stanley data, the recent hedge fund de-grossing was the highest in the past 10 years. \n\nExceeding the:  \n- 2016 Chinese ",
@@ -2071,6 +2006,19 @@
       "bookmarks": 9
     },
     {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "neutral",
+      "post_id": "2117296667108278605",
+      "text_preview": "$LITE standalone would likely be up on earnings after their new $5B CPO/NPO announcement (separate from $NVDA).\n\nThe margins on that are likely 60%+… which shows how profitable laser players would be ",
+      "created_at": "2026-11-02T16:43:57Z",
+      "likes": 507,
+      "retweets": 21,
+      "replies": 51,
+      "views": 143744,
+      "bookmarks": 109
+    },
+    {
       "ticker": "MRVL",
       "company": "Marvell",
       "stance": "neutral",
@@ -2086,19 +2034,6 @@
     {
       "ticker": "LITE",
       "company": "Lumentum",
-      "stance": "neutral",
-      "post_id": "2117296667108278605",
-      "text_preview": "$LITE standalone would likely be up on earnings after their new $5B CPO/NPO announcement (separate from $NVDA).\n\nThe margins on that are likely 60%+… which shows how profitable laser players would be ",
-      "created_at": "2026-11-02T16:43:57Z",
-      "likes": 507,
-      "retweets": 21,
-      "replies": 51,
-      "views": 143744,
-      "bookmarks": 109
-    },
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
       "stance": "neutral",
       "post_id": "2117296667108278605",
       "text_preview": "$LITE standalone would likely be up on earnings after their new $5B CPO/NPO announcement (separate from $NVDA).\n\nThe margins on that are likely 60%+… which shows how profitable laser players would be ",
@@ -2279,47 +2214,8 @@
       "bookmarks": null
     },
     {
-      "ticker": "NET",
-      "company": "Cloudflare",
-      "stance": "neutral",
-      "post_id": "2118015527440515458",
-      "text_preview": "[](https://x.com/aleabitoreddit) Little rant, but to show you how rampant deleveraging has become: - $CIFR is worth 44% LESS than when they announced their initial $GOOGL / $AMZN colo deals. - $AAOI i",
-      "created_at": "2026-11-04T16:20:27Z",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "bookmarks": null
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron",
-      "stance": "neutral",
-      "post_id": "2118015527440515458",
-      "text_preview": "[](https://x.com/aleabitoreddit) Little rant, but to show you how rampant deleveraging has become: - $CIFR is worth 44% LESS than when they announced their initial $GOOGL / $AMZN colo deals. - $AAOI i",
-      "created_at": "2026-11-04T16:20:27Z",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "bookmarks": null
-    },
-    {
       "ticker": "AMZN",
       "company": "Amazon",
-      "stance": "neutral",
-      "post_id": "2118015527440515458",
-      "text_preview": "[](https://x.com/aleabitoreddit) Little rant, but to show you how rampant deleveraging has become: - $CIFR is worth 44% LESS than when they announced their initial $GOOGL / $AMZN colo deals. - $AAOI i",
-      "created_at": "2026-11-04T16:20:27Z",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "bookmarks": null
-    },
-    {
-      "ticker": "TSLA",
-      "company": "Tesla",
       "stance": "neutral",
       "post_id": "2118015527440515458",
       "text_preview": "[](https://x.com/aleabitoreddit) Little rant, but to show you how rampant deleveraging has become: - $CIFR is worth 44% LESS than when they announced their initial $GOOGL / $AMZN colo deals. - $AAOI i",
@@ -2344,8 +2240,34 @@
       "bookmarks": null
     },
     {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
+      "ticker": "MU",
+      "company": "Micron",
+      "stance": "neutral",
+      "post_id": "2118015527440515458",
+      "text_preview": "[](https://x.com/aleabitoreddit) Little rant, but to show you how rampant deleveraging has become: - $CIFR is worth 44% LESS than when they announced their initial $GOOGL / $AMZN colo deals. - $AAOI i",
+      "created_at": "2026-11-04T16:20:27Z",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "bookmarks": null
+    },
+    {
+      "ticker": "TSLA",
+      "company": "Tesla",
+      "stance": "neutral",
+      "post_id": "2118015527440515458",
+      "text_preview": "[](https://x.com/aleabitoreddit) Little rant, but to show you how rampant deleveraging has become: - $CIFR is worth 44% LESS than when they announced their initial $GOOGL / $AMZN colo deals. - $AAOI i",
+      "created_at": "2026-11-04T16:20:27Z",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "bookmarks": null
+    },
+    {
+      "ticker": "NET",
+      "company": "Cloudflare",
       "stance": "neutral",
       "post_id": "2118015527440515458",
       "text_preview": "[](https://x.com/aleabitoreddit) Little rant, but to show you how rampant deleveraging has become: - $CIFR is worth 44% LESS than when they announced their initial $GOOGL / $AMZN colo deals. - $AAOI i",
@@ -2370,8 +2292,21 @@
       "bookmarks": null
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
+      "stance": "neutral",
+      "post_id": "2118015527440515458",
+      "text_preview": "[](https://x.com/aleabitoreddit) Little rant, but to show you how rampant deleveraging has become: - $CIFR is worth 44% LESS than when they announced their initial $GOOGL / $AMZN colo deals. - $AAOI i",
+      "created_at": "2026-11-04T16:20:27Z",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "bookmarks": null
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "bearish",
       "post_id": "2118035778253283768",
       "text_preview": "[](https://x.com/aleabitoreddit) For companies like $SIVE / $AAOI, the demand imbalance for lasers are so severe That even a 20-30% overall demand reduction from a hypothetical DC slowdown would likel",
@@ -2396,12 +2331,25 @@
       "bookmarks": null
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "LITE",
+      "company": "Lumentum",
       "stance": "bearish",
       "post_id": "2118035778253283768",
       "text_preview": "[](https://x.com/aleabitoreddit) For companies like $SIVE / $AAOI, the demand imbalance for lasers are so severe That even a 20-30% overall demand reduction from a hypothetical DC slowdown would likel",
       "created_at": "2026-11-04T17:40:55Z",
+      "likes": null,
+      "retweets": null,
+      "replies": null,
+      "views": null,
+      "bookmarks": null
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "stance": "neutral",
+      "post_id": "2118044688829845703",
+      "text_preview": "## Post ## Serenity on X: \"Cyberoffense/defense is probably going to eat up a TON of compute and end up a continuous compute-intensive arms race. Even $AMZN CEO thinks cybersecurity would take up 20% ",
+      "created_at": "2026-11-04T18:16:19Z",
       "likes": null,
       "retweets": null,
       "replies": null,
@@ -2424,19 +2372,6 @@
     {
       "ticker": "CRWD",
       "company": "CrowdStrike",
-      "stance": "neutral",
-      "post_id": "2118044688829845703",
-      "text_preview": "## Post ## Serenity on X: \"Cyberoffense/defense is probably going to eat up a TON of compute and end up a continuous compute-intensive arms race. Even $AMZN CEO thinks cybersecurity would take up 20% ",
-      "created_at": "2026-11-04T18:16:19Z",
-      "likes": null,
-      "retweets": null,
-      "replies": null,
-      "views": null,
-      "bookmarks": null
-    },
-    {
-      "ticker": "AMZN",
-      "company": "Amazon",
       "stance": "neutral",
       "post_id": "2118044688829845703",
       "text_preview": "## Post ## Serenity on X: \"Cyberoffense/defense is probably going to eat up a TON of compute and end up a continuous compute-intensive arms race. Even $AMZN CEO thinks cybersecurity would take up 20% ",
@@ -2578,8 +2513,8 @@
       "bookmarks": 320
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "bullish",
       "post_id": "2118605467459199016",
       "text_preview": "Everyone’s a long term investor for 2027, 2028, or 2029 onward\n\nUntil their portfolio experiences volatility months in. I still think:\n\n- $RKLB could end up the next $SPCX\n\n- $NBIS has the potential t",
@@ -2617,8 +2552,8 @@
       "bookmarks": 1151
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "LITE",
+      "company": "Lumentum",
       "stance": "bullish",
       "post_id": "2118605467459199016",
       "text_preview": "Everyone’s a long term investor for 2027, 2028, or 2029 onward\n\nUntil their portfolio experiences volatility months in. I still think:\n\n- $RKLB could end up the next $SPCX\n\n- $NBIS has the potential t",
@@ -2628,6 +2563,19 @@
       "replies": 219,
       "views": 414392,
       "bookmarks": 1151
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "bullish",
+      "post_id": "2118954148398080283",
+      "text_preview": "@SiversSemicond @VickramVathulya @sallywf @eetimes I found the technical discussion helpful, but investor messaging to be way too conservative.\n\nIf you look at how $NVDA CEO describes CPO, Jensen stat",
+      "created_at": "2026-11-07T06:30:11Z",
+      "likes": 436,
+      "retweets": 16,
+      "replies": 45,
+      "views": 37916,
+      "bookmarks": 52
     },
     {
       "ticker": "NET",
@@ -2656,19 +2604,6 @@
       "bookmarks": 52
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "stance": "bullish",
-      "post_id": "2118954148398080283",
-      "text_preview": "@SiversSemicond @VickramVathulya @sallywf @eetimes I found the technical discussion helpful, but investor messaging to be way too conservative.\n\nIf you look at how $NVDA CEO describes CPO, Jensen stat",
-      "created_at": "2026-11-07T06:30:11Z",
-      "likes": 436,
-      "retweets": 16,
-      "replies": 45,
-      "views": 37916,
-      "bookmarks": 52
-    },
-    {
       "ticker": "MU",
       "company": "Micron",
       "stance": "neutral",
@@ -2680,6 +2615,19 @@
       "replies": 62,
       "views": 141753,
       "bookmarks": 136
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "stance": "neutral",
+      "post_id": "2119025765308350564",
+      "text_preview": "@PatrikBatCrypto I know this is an AI reply but just to piggyback, I agree counterparty analysis is really important.\n\nIf we look at memory LTAs, in general they're primarily coming from $NVDA, $GOOGL",
+      "created_at": "2026-11-07T11:14:46Z",
+      "likes": 46,
+      "retweets": 0,
+      "replies": 2,
+      "views": 9051,
+      "bookmarks": 5
     },
     {
       "ticker": "GOOG",
@@ -2697,19 +2645,6 @@
     {
       "ticker": "NVDA",
       "company": "NVIDIA",
-      "stance": "neutral",
-      "post_id": "2119025765308350564",
-      "text_preview": "@PatrikBatCrypto I know this is an AI reply but just to piggyback, I agree counterparty analysis is really important.\n\nIf we look at memory LTAs, in general they're primarily coming from $NVDA, $GOOGL",
-      "created_at": "2026-11-07T11:14:46Z",
-      "likes": 46,
-      "retweets": 0,
-      "replies": 2,
-      "views": 9051,
-      "bookmarks": 5
-    },
-    {
-      "ticker": "AMZN",
-      "company": "Amazon",
       "stance": "neutral",
       "post_id": "2119025765308350564",
       "text_preview": "@PatrikBatCrypto I know this is an AI reply but just to piggyback, I agree counterparty analysis is really important.\n\nIf we look at memory LTAs, in general they're primarily coming from $NVDA, $GOOGL",
@@ -2812,19 +2747,6 @@
       "bookmarks": 471
     },
     {
-      "ticker": "META",
-      "company": "Meta (Facebook)",
-      "stance": "bearish",
-      "post_id": "2119077473107472729",
-      "text_preview": "I'm going to give a contrarian take on Neoclouds like $NBIS and say the theme looks compelling after the valuation crash. \n\nSince there's a reason why Elon's $SPCX is heavily focused on this market fu",
-      "created_at": "2026-11-07T14:40:14Z",
-      "likes": 1473,
-      "retweets": 77,
-      "replies": 116,
-      "views": 214778,
-      "bookmarks": 471
-    },
-    {
       "ticker": "GOOGL",
       "company": "Alphabet (Google)",
       "stance": "bearish",
@@ -2838,8 +2760,8 @@
       "bookmarks": 471
     },
     {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "bearish",
       "post_id": "2119077473107472729",
       "text_preview": "I'm going to give a contrarian take on Neoclouds like $NBIS and say the theme looks compelling after the valuation crash. \n\nSince there's a reason why Elon's $SPCX is heavily focused on this market fu",
@@ -2851,8 +2773,21 @@
       "bookmarks": 471
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "META",
+      "company": "Meta (Facebook)",
+      "stance": "bearish",
+      "post_id": "2119077473107472729",
+      "text_preview": "I'm going to give a contrarian take on Neoclouds like $NBIS and say the theme looks compelling after the valuation crash. \n\nSince there's a reason why Elon's $SPCX is heavily focused on this market fu",
+      "created_at": "2026-11-07T14:40:14Z",
+      "likes": 1473,
+      "retweets": 77,
+      "replies": 116,
+      "views": 214778,
+      "bookmarks": 471
+    },
+    {
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
       "stance": "bearish",
       "post_id": "2119077473107472729",
       "text_preview": "I'm going to give a contrarian take on Neoclouds like $NBIS and say the theme looks compelling after the valuation crash. \n\nSince there's a reason why Elon's $SPCX is heavily focused on this market fu",
@@ -2890,8 +2825,8 @@
       "bookmarks": 2
     },
     {
-      "ticker": "MU",
-      "company": "Micron",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "neutral",
       "post_id": "2119097842363211968",
       "text_preview": "A $TSM Spokesperson has reportedly denied exploring 3D DRAM per Tom's Hardware. \n\nAfter a report yesterday from The Information stated TSMC's production plans were from $NVDA's request. \n\nThe implicat",
@@ -2903,8 +2838,8 @@
       "bookmarks": 67
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "MU",
+      "company": "Micron",
       "stance": "neutral",
       "post_id": "2119097842363211968",
       "text_preview": "A $TSM Spokesperson has reportedly denied exploring 3D DRAM per Tom's Hardware. \n\nAfter a report yesterday from The Information stated TSMC's production plans were from $NVDA's request. \n\nThe implicat",
@@ -2968,8 +2903,21 @@
       "bookmarks": null
     },
     {
-      "ticker": "QCOM",
-      "company": "Qualcomm",
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "stance": "bearish",
+      "post_id": "2119458038260318634",
+      "text_preview": "Various commentary from Qualcomm, Arm, to Meta executives this week during the AI selloff: \n\n$LITE CEO: \"You had a comment from the CEO of $IREN and I'd second that. There's a massive disconnect in wh",
+      "created_at": "2026-11-08T15:52:28Z",
+      "likes": 1358,
+      "retweets": 107,
+      "replies": 99,
+      "views": 293922,
+      "bookmarks": 383
+    },
+    {
+      "ticker": "AMD",
+      "company": "AMD",
       "stance": "bearish",
       "post_id": "2119458038260318634",
       "text_preview": "Various commentary from Qualcomm, Arm, to Meta executives this week during the AI selloff: \n\n$LITE CEO: \"You had a comment from the CEO of $IREN and I'd second that. There's a massive disconnect in wh",
@@ -2994,21 +2942,8 @@
       "bookmarks": 383
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "stance": "bearish",
-      "post_id": "2119458038260318634",
-      "text_preview": "Various commentary from Qualcomm, Arm, to Meta executives this week during the AI selloff: \n\n$LITE CEO: \"You had a comment from the CEO of $IREN and I'd second that. There's a massive disconnect in wh",
-      "created_at": "2026-11-08T15:52:28Z",
-      "likes": 1358,
-      "retweets": 107,
-      "replies": 99,
-      "views": 293922,
-      "bookmarks": 383
-    },
-    {
-      "ticker": "AMD",
-      "company": "AMD",
+      "ticker": "QCOM",
+      "company": "Qualcomm",
       "stance": "bearish",
       "post_id": "2119458038260318634",
       "text_preview": "Various commentary from Qualcomm, Arm, to Meta executives this week during the AI selloff: \n\n$LITE CEO: \"You had a comment from the CEO of $IREN and I'd second that. There's a massive disconnect in wh",
@@ -3098,8 +3033,8 @@
       "bookmarks": 115
     },
     {
-      "ticker": "SPOT",
-      "company": "Spotify",
+      "ticker": "NET",
+      "company": "Cloudflare",
       "stance": "neutral",
       "post_id": "2120391635737649423",
       "text_preview": "$CRWV ER and read through for $NBIS and other Neoclouds:\n\n“We have 10x as much qualified demand as available capacity”.\n\n- interest in 2028 capacity already amounts to several times what CoreWeave has",
@@ -3111,8 +3046,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "NET",
-      "company": "Cloudflare",
+      "ticker": "SPOT",
+      "company": "Spotify",
       "stance": "neutral",
       "post_id": "2120391635737649423",
       "text_preview": "$CRWV ER and read through for $NBIS and other Neoclouds:\n\n“We have 10x as much qualified demand as available capacity”.\n\n- interest in 2028 capacity already amounts to several times what CoreWeave has",
@@ -3150,8 +3085,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "AMD",
-      "company": "AMD",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "neutral",
       "post_id": "2120658071274013137",
       "text_preview": "All I’m going to say is that I hope board of $NVDA stands by Jensen, despite media and political pressures.\n\nThe same way $TSLA and SpaceX stood up for Elon Musk around similar allegations.\n\nThe AI tr",
@@ -3176,8 +3111,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "AMD",
+      "company": "AMD",
       "stance": "neutral",
       "post_id": "2120658071274013137",
       "text_preview": "All I’m going to say is that I hope board of $NVDA stands by Jensen, despite media and political pressures.\n\nThe same way $TSLA and SpaceX stood up for Elon Musk around similar allegations.\n\nThe AI tr",
@@ -3186,6 +3121,19 @@
       "retweets": 215,
       "replies": 371,
       "views": 542500,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "neutral",
+      "post_id": "2120792625477468583",
+      "text_preview": "\"Chinese AI firms rush to secure $NVDA chip capacity as spy scandal stirs fear of US curbs\"\n\nWow, Jensen really took one for the team just to generate more GPU and Neocloud demand https://t.co/Y1rDNXx",
+      "created_at": "2026-11-12T08:15:38+00:00",
+      "likes": 1020,
+      "retweets": 45,
+      "replies": 82,
+      "views": 281394,
       "bookmarks": 0
     },
     {
@@ -3205,19 +3153,6 @@
       "ticker": "NVDA",
       "company": "NVIDIA",
       "stance": "neutral",
-      "post_id": "2120792625477468583",
-      "text_preview": "\"Chinese AI firms rush to secure $NVDA chip capacity as spy scandal stirs fear of US curbs\"\n\nWow, Jensen really took one for the team just to generate more GPU and Neocloud demand https://t.co/Y1rDNXx",
-      "created_at": "2026-11-12T08:15:38+00:00",
-      "likes": 1020,
-      "retweets": 45,
-      "replies": 82,
-      "views": 281394,
-      "bookmarks": 0
-    },
-    {
-      "ticker": "AVGO",
-      "company": "Broadcom",
-      "stance": "neutral",
       "post_id": "2120798356205093139",
       "text_preview": "I disagree, Jensen Huang is practically irreplaceable from $NVDA.\n\nAnd it's like if you took out Elon from $TSLA, the valuation and confidence in the company would collapse. \n\nThe foresight to bet on ",
       "created_at": "2026-11-12T08:38:25+00:00",
@@ -3228,8 +3163,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "MRVL",
-      "company": "Marvell",
+      "ticker": "AVGO",
+      "company": "Broadcom",
       "stance": "neutral",
       "post_id": "2120798356205093139",
       "text_preview": "I disagree, Jensen Huang is practically irreplaceable from $NVDA.\n\nAnd it's like if you took out Elon from $TSLA, the valuation and confidence in the company would collapse. \n\nThe foresight to bet on ",
@@ -3254,8 +3189,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "MRVL",
+      "company": "Marvell",
       "stance": "neutral",
       "post_id": "2120798356205093139",
       "text_preview": "I disagree, Jensen Huang is practically irreplaceable from $NVDA.\n\nAnd it's like if you took out Elon from $TSLA, the valuation and confidence in the company would collapse. \n\nThe foresight to bet on ",
@@ -3306,8 +3241,8 @@
       "bookmarks": 436
     },
     {
-      "ticker": "UBER",
-      "company": "Uber",
+      "ticker": "U",
+      "company": "Unity Software",
       "stance": "neutral",
       "post_id": "2120866647930187882",
       "text_preview": "Regarding $NBIS earnings results:\n\nTo show you how fast they're growing... from Q2 to Q3: \n\nRevenue: $582.3M -> $980.8M (+68% QoQ)\nAdjusted EBITDA: $236.2M -> $465.8M (+97% QoQ)\nAI cloud adj. EBITDA m",
@@ -3319,8 +3254,8 @@
       "bookmarks": 436
     },
     {
-      "ticker": "U",
-      "company": "Unity Software",
+      "ticker": "UBER",
+      "company": "Uber",
       "stance": "neutral",
       "post_id": "2120866647930187882",
       "text_preview": "Regarding $NBIS earnings results:\n\nTo show you how fast they're growing... from Q2 to Q3: \n\nRevenue: $582.3M -> $980.8M (+68% QoQ)\nAdjusted EBITDA: $236.2M -> $465.8M (+97% QoQ)\nAI cloud adj. EBITDA m",
@@ -3358,8 +3293,8 @@
       "bookmarks": 172
     },
     {
-      "ticker": "AMD",
-      "company": "AMD",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "bullish",
       "post_id": "2120943109505008055",
       "text_preview": "I have no confidence in the future of $NVDA after Jensen’s resignation.\n\nBeyond the next couple years of existing revenue + roadmaps.\n\nWithout Jensen’s visionary leadership that previously set them ah",
@@ -3371,8 +3306,8 @@
       "bookmarks": 227
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "AMD",
+      "company": "AMD",
       "stance": "bullish",
       "post_id": "2120943109505008055",
       "text_preview": "I have no confidence in the future of $NVDA after Jensen’s resignation.\n\nBeyond the next couple years of existing revenue + roadmaps.\n\nWithout Jensen’s visionary leadership that previously set them ah",
@@ -3449,8 +3384,8 @@
       "bookmarks": 89
     },
     {
-      "ticker": "SHOP",
-      "company": "Shopify",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "neutral",
       "post_id": "2121182068558446730",
       "text_preview": "$SHOP CEO: 今天，真正的 $NVDA 就此终结。\n\n取而代之的，不过是一个披着英伟达外衣、徒有其形的仿冒品。\n\n未来掌舵的，将不再是开创者，而只是一群守成的看管者。他们会竭力守护黄仁勋亲手点燃的那团火焰，却终究无法让它延续下去。 https://t.co/pwmAJx1gdv",
@@ -3462,8 +3397,8 @@
       "bookmarks": 144
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "SHOP",
+      "company": "Shopify",
       "stance": "neutral",
       "post_id": "2121182068558446730",
       "text_preview": "$SHOP CEO: 今天，真正的 $NVDA 就此终结。\n\n取而代之的，不过是一个披着英伟达外衣、徒有其形的仿冒品。\n\n未来掌舵的，将不再是开创者，而只是一群守成的看管者。他们会竭力守护黄仁勋亲手点燃的那团火焰，却终究无法让它延续下去。 https://t.co/pwmAJx1gdv",
@@ -3499,6 +3434,19 @@
       "replies": 5,
       "views": 12521,
       "bookmarks": 7
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "bullish",
+      "post_id": "2121203324167037436",
+      "text_preview": "Just to state the nuances of my opinion: Jensen is irreplaceable to $NVDA.\n\nNo other CEO can visit a chicken shop in Korea, noodle shop in Japan\n\nAnd rally hundred of billions of capital and supply ch",
+      "created_at": "2026-11-13T11:27:37Z",
+      "likes": 2156,
+      "retweets": 115,
+      "replies": 134,
+      "views": 287090,
+      "bookmarks": 248
     },
     {
       "ticker": "AVGO",
@@ -3540,19 +3488,6 @@
       "bookmarks": 248
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "stance": "bullish",
-      "post_id": "2121203324167037436",
-      "text_preview": "Just to state the nuances of my opinion: Jensen is irreplaceable to $NVDA.\n\nNo other CEO can visit a chicken shop in Korea, noodle shop in Japan\n\nAnd rally hundred of billions of capital and supply ch",
-      "created_at": "2026-11-13T11:27:37Z",
-      "likes": 2156,
-      "retweets": 115,
-      "replies": 134,
-      "views": 287090,
-      "bookmarks": 248
-    },
-    {
       "ticker": "MRVL",
       "company": "Marvell",
       "stance": "bullish",
@@ -3579,6 +3514,19 @@
       "bookmarks": 84
     },
     {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "neutral",
+      "post_id": "2121232045947134093",
+      "text_preview": "@MNurkhoiriH I personally love $AXTI here, even after I watched my position round trip $13 -> $140 -> $45.\n\n$100m->$500m in near term backlog driven by ordinary near term orders\n\nAnnualized P/E compre",
+      "created_at": "2026-11-13T13:21:44Z",
+      "likes": 80,
+      "retweets": 2,
+      "replies": 6,
+      "views": 10872,
+      "bookmarks": 19
+    },
+    {
       "ticker": "LITE",
       "company": "Lumentum",
       "stance": "neutral",
@@ -3594,19 +3542,6 @@
     {
       "ticker": "NVDA",
       "company": "NVIDIA",
-      "stance": "neutral",
-      "post_id": "2121232045947134093",
-      "text_preview": "@MNurkhoiriH I personally love $AXTI here, even after I watched my position round trip $13 -> $140 -> $45.\n\n$100m->$500m in near term backlog driven by ordinary near term orders\n\nAnnualized P/E compre",
-      "created_at": "2026-11-13T13:21:44Z",
-      "likes": 80,
-      "retweets": 2,
-      "replies": 6,
-      "views": 10872,
-      "bookmarks": 19
-    },
-    {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
       "stance": "bullish",
       "post_id": "2121265837000782035",
       "text_preview": "My personal opinion is that Kress leadership is negative for $NVDA centric ecosystems and its financing.\n\nCompanies like $COHR that supply everyone, with long term visibility are more isolated.\n\nAs fo",
@@ -3618,8 +3553,8 @@
       "bookmarks": 91
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
       "stance": "bullish",
       "post_id": "2121265837000782035",
       "text_preview": "My personal opinion is that Kress leadership is negative for $NVDA centric ecosystems and its financing.\n\nCompanies like $COHR that supply everyone, with long term visibility are more isolated.\n\nAs fo",
@@ -3657,6 +3592,19 @@
       "bookmarks": 91
     },
     {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "bearish",
+      "post_id": "2121300436011590104",
+      "text_preview": "Be Jensen:\n\n> Asian American Dishwasher at Dennys\n> Founded $NVDA and pioneered GPU computing\n> Took an extraordinary gamble in CUDA, despite the company close to bankruptcy risk. \n> Bet paid off heav",
+      "created_at": "2026-11-13T17:53:30Z",
+      "likes": 2767,
+      "retweets": 180,
+      "replies": 165,
+      "views": 175407,
+      "bookmarks": 235
+    },
+    {
       "ticker": "META",
       "company": "Meta (Facebook)",
       "stance": "bearish",
@@ -3672,19 +3620,6 @@
     {
       "ticker": "SPY",
       "company": "S&P 500 ETF",
-      "stance": "bearish",
-      "post_id": "2121300436011590104",
-      "text_preview": "Be Jensen:\n\n> Asian American Dishwasher at Dennys\n> Founded $NVDA and pioneered GPU computing\n> Took an extraordinary gamble in CUDA, despite the company close to bankruptcy risk. \n> Bet paid off heav",
-      "created_at": "2026-11-13T17:53:30Z",
-      "likes": 2767,
-      "retweets": 180,
-      "replies": 165,
-      "views": 175407,
-      "bookmarks": 235
-    },
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
       "stance": "bearish",
       "post_id": "2121300436011590104",
       "text_preview": "Be Jensen:\n\n> Asian American Dishwasher at Dennys\n> Founded $NVDA and pioneered GPU computing\n> Took an extraordinary gamble in CUDA, despite the company close to bankruptcy risk. \n> Bet paid off heav",
@@ -3839,19 +3774,6 @@
       "bookmarks": 0
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "stance": "bearish",
-      "post_id": "2122428876748206564",
-      "text_preview": "Well, most of the time projections are noise and reactionary. \n\nLike right now, sky-high projections for $ANT $700-$800B ARR over next few years is stirring up hype that I'd argue gets revised down la",
-      "created_at": "2026-11-16T20:37:31+00:00",
-      "likes": 749,
-      "retweets": 40,
-      "replies": 70,
-      "views": 249597,
-      "bookmarks": 0
-    },
-    {
       "ticker": "NVDA",
       "company": "NVIDIA",
       "stance": "bearish",
@@ -3865,8 +3787,21 @@
       "bookmarks": 0
     },
     {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "stance": "bearish",
+      "post_id": "2122428876748206564",
+      "text_preview": "Well, most of the time projections are noise and reactionary. \n\nLike right now, sky-high projections for $ANT $700-$800B ARR over next few years is stirring up hype that I'd argue gets revised down la",
+      "created_at": "2026-11-16T20:37:31+00:00",
+      "likes": 749,
+      "retweets": 40,
+      "replies": 70,
+      "views": 249597,
+      "bookmarks": 0
+    },
+    {
+      "ticker": "AMZN",
+      "company": "Amazon",
       "stance": "bullish",
       "post_id": "2122519172664209692",
       "text_preview": "$GOOGL Threat Intelligence Group: “The era of autonomous attacks has arrived”.\n\n- Fully autonomous vulnerability exploitation is now happening\n\n- Adversaries transitioned beyond manual prompting to de",
@@ -3878,8 +3813,8 @@
       "bookmarks": 181
     },
     {
-      "ticker": "AMZN",
-      "company": "Amazon",
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
       "stance": "bullish",
       "post_id": "2122519172664209692",
       "text_preview": "$GOOGL Threat Intelligence Group: “The era of autonomous attacks has arrived”.\n\n- Fully autonomous vulnerability exploitation is now happening\n\n- Adversaries transitioned beyond manual prompting to de",
@@ -3943,8 +3878,8 @@
       "bookmarks": 57
     },
     {
-      "ticker": "MU",
-      "company": "Micron",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "bullish",
       "post_id": "2122835908596846950",
       "text_preview": "$NVDA earnings transcript + industry read through. To sum it up: \"Demand far exceeds supply\".  \n\n- Good news for the $MU / Samsung memory longs: \n\n\"Our supply commitments increased from $279B last qua",
@@ -3956,8 +3891,8 @@
       "bookmarks": 211
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "MU",
+      "company": "Micron",
       "stance": "bullish",
       "post_id": "2122835908596846950",
       "text_preview": "$NVDA earnings transcript + industry read through. To sum it up: \"Demand far exceeds supply\".  \n\n- Good news for the $MU / Samsung memory longs: \n\n\"Our supply commitments increased from $279B last qua",
@@ -3982,8 +3917,8 @@
       "bookmarks": 410
     },
     {
-      "ticker": "MU",
-      "company": "Micron",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "neutral",
       "post_id": "2123080934362845437",
       "text_preview": "Does anyone remember the days…\n\nWhen $NVDA disclosing an additional $111B+ in primarily memory procurement in a single quarter…\n\nwas good news for memory names like $MU and SK Hynix? https://t.co/oVZa",
@@ -3995,8 +3930,8 @@
       "bookmarks": 62
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "MU",
+      "company": "Micron",
       "stance": "neutral",
       "post_id": "2123080934362845437",
       "text_preview": "Does anyone remember the days…\n\nWhen $NVDA disclosing an additional $111B+ in primarily memory procurement in a single quarter…\n\nwas good news for memory names like $MU and SK Hynix? https://t.co/oVZa",
@@ -4151,19 +4086,6 @@
       "bookmarks": 38
     },
     {
-      "ticker": "META",
-      "company": "Meta (Facebook)",
-      "stance": "neutral",
-      "post_id": "2123543880780132572",
-      "text_preview": "$AAPL is now developing its own AI agent offerings to compete vs. $ANT, Meta Muse, Google Gemini, and OpenAI. \n\nGiven on-device inference isn't quite ready yet for complex workflows...\n\n+ Apple isn't ",
-      "created_at": "2026-11-19T22:28:09Z",
-      "likes": 583,
-      "retweets": 27,
-      "replies": 85,
-      "views": 169358,
-      "bookmarks": 63
-    },
-    {
       "ticker": "AAPL",
       "company": "Apple",
       "stance": "neutral",
@@ -4177,17 +4099,17 @@
       "bookmarks": 63
     },
     {
-      "ticker": "GOOGL",
-      "company": "Alphabet (Google)",
+      "ticker": "META",
+      "company": "Meta (Facebook)",
       "stance": "neutral",
-      "post_id": "2123546035217928409",
-      "text_preview": "@RalphSardor John Ternus is a lot proactive than Tim Cook, so we'll see how he does. \n\nApparently he's the one that pressured $AAPL software team to accelerate Apple's AI roadmap.\n\nEspecially since Ap",
-      "created_at": "2026-11-19T22:36:43Z",
-      "likes": 43,
-      "retweets": 1,
-      "replies": 1,
-      "views": 8839,
-      "bookmarks": 3
+      "post_id": "2123543880780132572",
+      "text_preview": "$AAPL is now developing its own AI agent offerings to compete vs. $ANT, Meta Muse, Google Gemini, and OpenAI. \n\nGiven on-device inference isn't quite ready yet for complex workflows...\n\n+ Apple isn't ",
+      "created_at": "2026-11-19T22:28:09Z",
+      "likes": 583,
+      "retweets": 27,
+      "replies": 85,
+      "views": 169358,
+      "bookmarks": 63
     },
     {
       "ticker": "GOOG",
@@ -4205,6 +4127,19 @@
     {
       "ticker": "AAPL",
       "company": "Apple",
+      "stance": "neutral",
+      "post_id": "2123546035217928409",
+      "text_preview": "@RalphSardor John Ternus is a lot proactive than Tim Cook, so we'll see how he does. \n\nApparently he's the one that pressured $AAPL software team to accelerate Apple's AI roadmap.\n\nEspecially since Ap",
+      "created_at": "2026-11-19T22:36:43Z",
+      "likes": 43,
+      "retweets": 1,
+      "replies": 1,
+      "views": 8839,
+      "bookmarks": 3
+    },
+    {
+      "ticker": "GOOGL",
+      "company": "Alphabet (Google)",
       "stance": "neutral",
       "post_id": "2123546035217928409",
       "text_preview": "@RalphSardor John Ternus is a lot proactive than Tim Cook, so we'll see how he does. \n\nApparently he's the one that pressured $AAPL software team to accelerate Apple's AI roadmap.\n\nEspecially since Ap",
@@ -4411,8 +4346,8 @@
       "bookmarks": 89
     },
     {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "neutral",
       "post_id": "2125058643154632845",
       "text_preview": "I'd personally revise AI capex estimates back up (beyond accelerators), after Jensen's return to $NVDA. \n\nA lot of revised forecasts where made off him leaving, but his return, can be a lot more confi",
@@ -4424,8 +4359,8 @@
       "bookmarks": 99
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
       "stance": "neutral",
       "post_id": "2125058643154632845",
       "text_preview": "I'd personally revise AI capex estimates back up (beyond accelerators), after Jensen's return to $NVDA. \n\nA lot of revised forecasts where made off him leaving, but his return, can be a lot more confi",
@@ -4448,6 +4383,19 @@
       "replies": 80,
       "views": 216638,
       "bookmarks": 99
+    },
+    {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "bearish",
+      "post_id": "2125071113470595535",
+      "text_preview": "@James_S2908 I heavily disagree with your other comment when you say Jensen doesn't solve anything. \n\nJensen doesn't change macro issues with interest rates, credit/cash tightening (aside from maybe s",
+      "created_at": "2026-11-24T03:36:50Z",
+      "likes": 44,
+      "retweets": 2,
+      "replies": 4,
+      "views": 9305,
+      "bookmarks": 7
     },
     {
       "ticker": "AMD",
@@ -4463,19 +4411,6 @@
       "bookmarks": 7
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "stance": "bearish",
-      "post_id": "2125071113470595535",
-      "text_preview": "@James_S2908 I heavily disagree with your other comment when you say Jensen doesn't solve anything. \n\nJensen doesn't change macro issues with interest rates, credit/cash tightening (aside from maybe s",
-      "created_at": "2026-11-24T03:36:50Z",
-      "likes": 44,
-      "retweets": 2,
-      "replies": 4,
-      "views": 9305,
-      "bookmarks": 7
-    },
-    {
       "ticker": "GOOG",
       "company": "Alphabet (Google Class C)",
       "stance": "bearish",
@@ -4502,8 +4437,8 @@
       "bookmarks": 61
     },
     {
-      "ticker": "SPOT",
-      "company": "Spotify",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "bearish",
       "post_id": "2125591613426848145",
       "text_preview": "$HPE CEO: \"We expect supply of memory, NAND, and many other critical components to remain constrained to at least H2 2028.\"\n\n$DELL Vice Chairman: \"there’s nothing that suggests that we're going to see",
@@ -4515,8 +4450,8 @@
       "bookmarks": 203
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "SPOT",
+      "company": "Spotify",
       "stance": "bearish",
       "post_id": "2125591613426848145",
       "text_preview": "$HPE CEO: \"We expect supply of memory, NAND, and many other critical components to remain constrained to at least H2 2028.\"\n\n$DELL Vice Chairman: \"there’s nothing that suggests that we're going to see",
@@ -4580,8 +4515,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "neutral",
       "post_id": "2125689970660905382",
       "text_preview": "@shai_machnes You have bigger problems in the market if $GOOGL, $AMZN, $MSFT, and $NVDA end up defaulting $SNDK LTAs.",
@@ -4593,8 +4528,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
       "stance": "neutral",
       "post_id": "2125689970660905382",
       "text_preview": "@shai_machnes You have bigger problems in the market if $GOOGL, $AMZN, $MSFT, and $NVDA end up defaulting $SNDK LTAs.",
@@ -4632,8 +4567,8 @@
       "bookmarks": 147
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "neutral",
       "post_id": "2125738646477455841",
       "text_preview": "Wow, $LITE's journey is incredible: \n\n&gt; Feb:  EML sold out through 2027  \n&gt; March: $NVDA $2B+ agreement + capacity lockup\n&gt; April: Expected 2028 capacity to be sold out soon\n&gt; June: Lument",
@@ -4645,8 +4580,8 @@
       "bookmarks": 15
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "LITE",
+      "company": "Lumentum",
       "stance": "neutral",
       "post_id": "2125738646477455841",
       "text_preview": "Wow, $LITE's journey is incredible: \n\n&gt; Feb:  EML sold out through 2027  \n&gt; March: $NVDA $2B+ agreement + capacity lockup\n&gt; April: Expected 2028 capacity to be sold out soon\n&gt; June: Lument",
@@ -4684,8 +4619,8 @@
       "bookmarks": 26
     },
     {
-      "ticker": "META",
-      "company": "Meta (Facebook)",
+      "ticker": "GOOGL",
+      "company": "Alphabet (Google)",
       "stance": "neutral",
       "post_id": "2125986790872121356",
       "text_preview": "@4intheflames This was another interesting Goldman Sachs commentary about hyperscalers vs. market view pricing in the short term.\n\nAnd how $META, $GOOGL and others have longer duration views.  \n\nI don",
@@ -4697,8 +4632,8 @@
       "bookmarks": 26
     },
     {
-      "ticker": "GOOGL",
-      "company": "Alphabet (Google)",
+      "ticker": "META",
+      "company": "Meta (Facebook)",
       "stance": "neutral",
       "post_id": "2125986790872121356",
       "text_preview": "@4intheflames This was another interesting Goldman Sachs commentary about hyperscalers vs. market view pricing in the short term.\n\nAnd how $META, $GOOGL and others have longer duration views.  \n\nI don",
@@ -4736,6 +4671,19 @@
       "bookmarks": 13
     },
     {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "neutral",
+      "post_id": "2126189347481538755",
+      "text_preview": "Industry channel check with Yuanjie Semiconductor: \n\n- The company is currently not supplying Eoptolink because its own CW laser capacity is insufficient to meet its demand. (positive for merchant las",
+      "created_at": "2026-11-27T05:40:17Z",
+      "likes": 424,
+      "retweets": 24,
+      "replies": 50,
+      "views": 277071,
+      "bookmarks": 100
+    },
+    {
       "ticker": "AI",
       "company": "AI 相關",
       "stance": "neutral",
@@ -4764,19 +4712,6 @@
     {
       "ticker": "NVDA",
       "company": "NVIDIA",
-      "stance": "neutral",
-      "post_id": "2126189347481538755",
-      "text_preview": "Industry channel check with Yuanjie Semiconductor: \n\n- The company is currently not supplying Eoptolink because its own CW laser capacity is insufficient to meet its demand. (positive for merchant las",
-      "created_at": "2026-11-27T05:40:17Z",
-      "likes": 424,
-      "retweets": 24,
-      "replies": 50,
-      "views": 277071,
-      "bookmarks": 100
-    },
-    {
-      "ticker": "MU",
-      "company": "Micron",
       "stance": "bearish",
       "post_id": "2126362821621690751",
       "text_preview": "Memory name buybacks + pricing projections:  \n\n- $SKHY doubled its daily buybacks from ~$290M -> $581M, after Korea relaxed its buyback rules, explicitly citing \"undervaluation\"\n- $MU Dec 9, 2026 mark",
@@ -4788,8 +4723,8 @@
       "bookmarks": 173
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "MU",
+      "company": "Micron",
       "stance": "bearish",
       "post_id": "2126362821621690751",
       "text_preview": "Memory name buybacks + pricing projections:  \n\n- $SKHY doubled its daily buybacks from ~$290M -> $581M, after Korea relaxed its buyback rules, explicitly citing \"undervaluation\"\n- $MU Dec 9, 2026 mark",
@@ -4840,8 +4775,8 @@
       "bookmarks": 51
     },
     {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
+      "ticker": "CRWD",
+      "company": "CrowdStrike",
       "stance": "bullish",
       "post_id": "2126406828980686901",
       "text_preview": "Nature Magazine: \"AI agents have already begun to wreak havoc by hacking into servers around the world\"\n\nFrom timelines in the past 2 months: \n\n- $MSFT in October: \"large-scale nation-state campaign u",
@@ -4853,8 +4788,8 @@
       "bookmarks": 51
     },
     {
-      "ticker": "CRWD",
-      "company": "CrowdStrike",
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
       "stance": "bullish",
       "post_id": "2126406828980686901",
       "text_preview": "Nature Magazine: \"AI agents have already begun to wreak havoc by hacking into servers around the world\"\n\nFrom timelines in the past 2 months: \n\n- $MSFT in October: \"large-scale nation-state campaign u",
@@ -4918,19 +4853,6 @@
       "bookmarks": 18
     },
     {
-      "ticker": "NET",
-      "company": "Cloudflare",
-      "stance": "neutral",
-      "post_id": "2126907956880941430",
-      "text_preview": "Ahead of $SIVE earnings in 2 days, I'll voice my concerns, changes to my original thesis, and what they still have moving forward:\n\nMy original thesis was around CPO; with US NASDAQ for faster capital",
-      "created_at": "2026-11-29T05:15:47Z",
-      "likes": 1061,
-      "retweets": 56,
-      "replies": 123,
-      "views": 281324,
-      "bookmarks": 396
-    },
-    {
       "ticker": "NVDA",
       "company": "NVIDIA",
       "stance": "neutral",
@@ -4944,8 +4866,8 @@
       "bookmarks": 396
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
+      "ticker": "NET",
+      "company": "Cloudflare",
       "stance": "neutral",
       "post_id": "2126907956880941430",
       "text_preview": "Ahead of $SIVE earnings in 2 days, I'll voice my concerns, changes to my original thesis, and what they still have moving forward:\n\nMy original thesis was around CPO; with US NASDAQ for faster capital",
@@ -4959,6 +4881,19 @@
     {
       "ticker": "AAPL",
       "company": "Apple",
+      "stance": "neutral",
+      "post_id": "2126907956880941430",
+      "text_preview": "Ahead of $SIVE earnings in 2 days, I'll voice my concerns, changes to my original thesis, and what they still have moving forward:\n\nMy original thesis was around CPO; with US NASDAQ for faster capital",
+      "created_at": "2026-11-29T05:15:47Z",
+      "likes": 1061,
+      "retweets": 56,
+      "replies": 123,
+      "views": 281324,
+      "bookmarks": 396
+    },
+    {
+      "ticker": "LITE",
+      "company": "Lumentum",
       "stance": "neutral",
       "post_id": "2126907956880941430",
       "text_preview": "Ahead of $SIVE earnings in 2 days, I'll voice my concerns, changes to my original thesis, and what they still have moving forward:\n\nMy original thesis was around CPO; with US NASDAQ for faster capital",
@@ -5009,6 +4944,19 @@
       "bookmarks": 52
     },
     {
+      "ticker": "NVDA",
+      "company": "NVIDIA",
+      "stance": "neutral",
+      "post_id": "2127481022694736237",
+      "text_preview": "$SIVE earnings:\n\n- \"Between Glasgow and our partners, we can support $1.5 to $2 billion of annual revenue\"\n\nUnholy economic disclosures, this is what I wanted to see. Thank you Sivers management for a",
+      "created_at": "2026-11-30T19:12:57Z",
+      "likes": 1074,
+      "retweets": 87,
+      "replies": 68,
+      "views": 243166,
+      "bookmarks": 210
+    },
+    {
       "ticker": "AVGO",
       "company": "Broadcom",
       "stance": "neutral",
@@ -5037,19 +4985,6 @@
     {
       "ticker": "NVDA",
       "company": "NVIDIA",
-      "stance": "neutral",
-      "post_id": "2127481022694736237",
-      "text_preview": "$SIVE earnings:\n\n- \"Between Glasgow and our partners, we can support $1.5 to $2 billion of annual revenue\"\n\nUnholy economic disclosures, this is what I wanted to see. Thank you Sivers management for a",
-      "created_at": "2026-11-30T19:12:57Z",
-      "likes": 1074,
-      "retweets": 87,
-      "replies": 68,
-      "views": 243166,
-      "bookmarks": 210
-    },
-    {
-      "ticker": "LITE",
-      "company": "Lumentum",
       "stance": "bullish",
       "post_id": "2127487043622281599",
       "text_preview": "@throw_away_9264 CPO (from $NVDA push) is strategically more valuable over the long run:\n\n- 400mW reportedly go for $45-$50+ and are much higher margin vs. $3-7 for (70mW/100mW)\n- Harder to do, so les",
@@ -5061,8 +4996,8 @@
       "bookmarks": 9
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "LITE",
+      "company": "Lumentum",
       "stance": "bullish",
       "post_id": "2127487043622281599",
       "text_preview": "@throw_away_9264 CPO (from $NVDA push) is strategically more valuable over the long run:\n\n- 400mW reportedly go for $45-$50+ and are much higher margin vs. $3-7 for (70mW/100mW)\n- Harder to do, so les",
@@ -5139,8 +5074,8 @@
       "bookmarks": 46
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "bullish",
       "post_id": "2127766265729294597",
       "text_preview": "$NVDA unloaded an unholy amount of news today too:\n\n- Announces multi-year collaboration with $CBRS\n\n- Announces orbital computing platform with SpaceX\n\n- Names Aigen, Agility, Boston Dynamics, Rovex ",
@@ -5152,8 +5087,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "TXN",
-      "company": "Texas Instruments",
+      "ticker": "LITE",
+      "company": "Lumentum",
       "stance": "bullish",
       "post_id": "2127766265729294597",
       "text_preview": "$NVDA unloaded an unholy amount of news today too:\n\n- Announces multi-year collaboration with $CBRS\n\n- Announces orbital computing platform with SpaceX\n\n- Names Aigen, Agility, Boston Dynamics, Rovex ",
@@ -5178,8 +5113,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "TXN",
+      "company": "Texas Instruments",
       "stance": "bullish",
       "post_id": "2127766265729294597",
       "text_preview": "$NVDA unloaded an unholy amount of news today too:\n\n- Announces multi-year collaboration with $CBRS\n\n- Announces orbital computing platform with SpaceX\n\n- Names Aigen, Agility, Boston Dynamics, Rovex ",
@@ -5256,8 +5191,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "neutral",
       "post_id": "2128703735862059305",
       "text_preview": "OpenAI causing more fear in the AI market from ARR numbers aside... \n\nCambridge seems to be panic buying lower range CW laser capacity coming online for 2027-2028; reminiscent of the $NVDA cornering E",
@@ -5269,8 +5204,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "LITE",
+      "company": "Lumentum",
       "stance": "neutral",
       "post_id": "2128703735862059305",
       "text_preview": "OpenAI causing more fear in the AI market from ARR numbers aside... \n\nCambridge seems to be panic buying lower range CW laser capacity coming online for 2027-2028; reminiscent of the $NVDA cornering E",
@@ -5321,8 +5256,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "neutral",
       "post_id": "2129209352020275701",
       "text_preview": "$GOOGL taking lessons from Nvidia and creating bottlenecks for others.\n\nChannel checks state that Google locked up ~20 million optical DSP capacity to assign to module partners.\n\nHilariously $AAOI fac",
@@ -5334,8 +5269,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
       "stance": "neutral",
       "post_id": "2129209352020275701",
       "text_preview": "$GOOGL taking lessons from Nvidia and creating bottlenecks for others.\n\nChannel checks state that Google locked up ~20 million optical DSP capacity to assign to module partners.\n\nHilariously $AAOI fac",
@@ -5373,8 +5308,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "bullish",
       "post_id": "2129943157307793810",
       "text_preview": "I'll just make a fun game theory prediction with GaAs substrates like I did with $AXTI + InP back in 2025. \n\nA hyperscaler like $GOOGL could troll the optical industry and just buy out majority of the",
@@ -5386,8 +5321,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
       "stance": "bullish",
       "post_id": "2129943157307793810",
       "text_preview": "I'll just make a fun game theory prediction with GaAs substrates like I did with $AXTI + InP back in 2025. \n\nA hyperscaler like $GOOGL could troll the optical industry and just buy out majority of the",
@@ -5438,8 +5373,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "2327",
-      "company": "華邦電",
+      "ticker": "INTC",
+      "company": "Intel",
       "stance": "bearish",
       "post_id": "2130085192387940411",
       "text_preview": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (",
@@ -5451,8 +5386,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "INTC",
-      "company": "Intel",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "bearish",
       "post_id": "2130085192387940411",
       "text_preview": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (",
@@ -5477,8 +5412,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "AMD",
-      "company": "AMD",
+      "ticker": "2327",
+      "company": "華邦電",
       "stance": "bearish",
       "post_id": "2130085192387940411",
       "text_preview": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (",
@@ -5503,8 +5438,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "AMD",
+      "company": "AMD",
       "stance": "bearish",
       "post_id": "2130085192387940411",
       "text_preview": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (",
@@ -5542,8 +5477,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
+      "ticker": "NVDA",
+      "company": "NVIDIA",
       "stance": "bullish",
       "post_id": "2130597445302366566",
       "text_preview": "This is just speculation, but I’m guessing hyperscalers are going to secure a lot more lower range lasers.\n\nGiven a lot of overlapping demand cycles over next few years.\n\nA newer example I’m seeing is",
@@ -5555,8 +5490,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
+      "ticker": "LITE",
+      "company": "Lumentum",
       "stance": "bullish",
       "post_id": "2130597445302366566",
       "text_preview": "This is just speculation, but I’m guessing hyperscalers are going to secure a lot more lower range lasers.\n\nGiven a lot of overlapping demand cycles over next few years.\n\nA newer example I’m seeing is",
@@ -5594,8 +5529,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "GOOG",
-      "company": "Alphabet (Google Class C)",
+      "ticker": "AMZN",
+      "company": "Amazon",
       "stance": "neutral",
       "post_id": "2131707875428831390",
       "text_preview": "Elon Musk has now stated that the probability of Artificial Superintelligence by 2028 is ~100%.\n\nUS hyperscalers from $GOOGL to $AMZN likely see a similar vision (maybe different timeframe) as well: \n",
@@ -5607,8 +5542,8 @@
       "bookmarks": 0
     },
     {
-      "ticker": "AMZN",
-      "company": "Amazon",
+      "ticker": "GOOG",
+      "company": "Alphabet (Google Class C)",
       "stance": "neutral",
       "post_id": "2131707875428831390",
       "text_preview": "Elon Musk has now stated that the probability of Artificial Superintelligence by 2028 is ~100%.\n\nUS hyperscalers from $GOOGL to $AMZN likely see a similar vision (maybe different timeframe) as well: \n",
@@ -5647,947 +5582,14 @@
     }
   ],
   "stocks": {
-    "LITE": {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "total_mentions": 70,
-      "bullish": 22,
-      "bearish": 16,
-      "neutral": 32,
-      "posts": [
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2102763548715753927",
-          "text_preview": "So update from $LITE + Win Semi ( $SIVE ) foundry:  \n\nLumentum in a meeting with Stifel at ECOC 2026 stated:\n\n- $NVDA Spectrum-6 CPO UHP demands increased materially. \n- NPO as larger than CPO, with m",
-          "created_at": "2026-09-23T14:14:32Z",
-          "likes": 891,
-          "retweets": 63,
-          "replies": 73,
-          "views": 298336,
-          "bookmarks": 170
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2103156967053394241",
-          "text_preview": "@ANoelGC I mean $LITE / $COHR did have $NVDA funding $2B for their buildout. \n\nBut Lumentum seems primarily self-funded from operating cash flow. So I'd expect $AAOI to follow suit once they start ram",
-          "created_at": "2026-09-24T16:17:50Z",
-          "likes": 105,
-          "retweets": 0,
-          "replies": 4,
-          "views": 33473,
-          "bookmarks": 9
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2104698369591706069",
-          "text_preview": "Everyone is asking \"Where is Serenity\" or \"Who is Serenity\". But nobody is asking...\n\n\"How is Serenity\"?  \n\nI do read things from $AMD $8.2B acquisition of World Labs... but feeling pretty sick right ",
-          "created_at": "2026-09-28T22:22:49Z",
-          "likes": 1692,
-          "retweets": 44,
-          "replies": 237,
-          "views": 457207,
-          "bookmarks": 239
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2105709782854435274",
-          "text_preview": "\"Potential FCC rules on optical transceivers more likely to come at 3.2T\" - $LITE, $AAOI, $COHR, $SIVE.\n\nMorgan Stanley met with Washington officials:\n\n- Restrictions would likely start at 3.2T module",
-          "created_at": "2026-10-01T17:21:49Z",
-          "likes": 1490,
-          "retweets": 110,
-          "replies": 115,
-          "views": 480947,
-          "bookmarks": 456
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2105943565918703696",
-          "text_preview": "$LITE CEO: \"Next year with the advent of CPO and NPO in 2027, our estimates are that we'll be undershipping demand...\n\nBy 70%. Literally 70%. So we can only supply 30%. \n\nAnd this has caught us by sup",
-          "created_at": "2026-10-02T08:50:47Z",
-          "likes": 1936,
-          "retweets": 149,
-          "replies": 139,
-          "views": 513268,
-          "bookmarks": 427
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2107143846027268373",
-          "text_preview": "$AAOI is... finally... done...\n\nWith their $600m ATM program, turns out it's ~$105.36 average. \n\nI do think AOI outperforms $LITE, as long as they stop filing these ATM programs. \n\nJust due to their s",
-          "created_at": "2026-10-05T16:20:16Z",
-          "likes": 2359,
-          "retweets": 140,
-          "replies": 179,
-          "views": 621899,
-          "bookmarks": 421
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2108412203514925165",
-          "text_preview": "Woooow... $LITE CEO went out on Bloomberg today and stated:\n\nLumentum is \"effectively sold out through nearly 2029\".\n\nFrom our perspective, \"Completely Sold Out, there's no end in sight\".  With demand",
-          "created_at": "2026-10-09T04:20:16Z",
-          "likes": 2113,
-          "retweets": 193,
-          "replies": 112,
-          "views": 353764,
-          "bookmarks": 473
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2108416144428421459",
-          "text_preview": "@wosa42 Markets often miss second order implications until it shows up in direct statements. \n\n- If $LITE is completely sold out... (largely due to $NVDA bottlenecking everyone else, eg. securing Gree",
-          "created_at": "2026-10-09T04:35:55Z",
-          "likes": 336,
-          "retweets": 30,
-          "replies": 8,
-          "views": 57039,
-          "bookmarks": 75
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2108900808956039390",
-          "text_preview": "@HimarsoClock Someone did ask “How is Serenity” this time around! So I’m happy.\n\nI’m just personally excited about $LITE selling out into 2029 and implications for optical peers like $AAOI.\n\nNot advic",
-          "created_at": "2026-10-10T12:41:48Z",
-          "likes": 147,
-          "retweets": 4,
-          "replies": 9,
-          "views": 17983,
-          "bookmarks": 21
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2108908962397786280",
-          "text_preview": "@Rian_2026 Good question! Just some informal thoughts... there's three \"moats\" to look at for $SIVE:\n\n- Capacity \n- Qualifications (especially for custom DFB lasers)\n- Technological\n\n1. For capacity, ",
-          "created_at": "2026-10-10T13:14:12Z",
-          "likes": 137,
-          "retweets": 8,
-          "replies": 4,
-          "views": 13351,
-          "bookmarks": 49
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2108916977616179207",
-          "text_preview": "@StanleyShih8 I think almost everything about my $AXTI thesis from 2025 was validated? \n\nFrom AXT's position in the InP substrate bottleneck... Being able to threaten the hyperscaler buildout (per Reu",
-          "created_at": "2026-10-10T13:46:03Z",
-          "likes": 69,
-          "retweets": 2,
-          "replies": 2,
-          "views": 13138,
-          "bookmarks": 17
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2109789664622322081",
-          "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
-          "created_at": "2026-10-12T23:33:48Z",
-          "likes": 436,
-          "retweets": 39,
-          "replies": 95,
-          "views": 94591,
-          "bookmarks": 159
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2109798495838425208",
-          "text_preview": "@wnwls1598 What oversupply? Even in the lower end ranges that they're focusing on, Chinese pluggable makers like Innolight are still bottlenecked for 70-100mW ranges from ECOC channel checks. \n\nCambri",
-          "created_at": "2026-10-13T00:08:54Z",
-          "likes": 41,
-          "retweets": 2,
-          "replies": 2,
-          "views": 7821,
-          "bookmarks": 5
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2109906912989028547",
-          "text_preview": "@SidkMena Samsung has LTAs covering 70% of memory capacity spanning until 2031. \n\n$LITE is completely sold out into 2029 and with customers starting to lock in orders for 2030. \n\nThere's the actual de",
-          "created_at": "2026-10-13T07:19:42Z",
-          "likes": 129,
-          "retweets": 10,
-          "replies": 4,
-          "views": 13629,
-          "bookmarks": 6
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2110621448272577019",
-          "text_preview": "@HenilPatel20864 Clearly a macro related drop after CPI numbers came out today and further US rate hike anticipation. Since $KOSPI, $SPY, and Nikkei ended up plummeting. \n\nThere's too many potential s",
-          "created_at": "2026-10-15T06:39:01Z",
-          "likes": 125,
-          "retweets": 4,
-          "replies": 3,
-          "views": 19902,
-          "bookmarks": 19
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2110835574458442200",
-          "text_preview": "@ishrak_khair Nobody said $SIVE was going to be the sole laser provider for Ayar for all generations. 2nd gen Supernova was 16x wavelength that they confirmed Sivers.\n\nAyar is expected to do multi-ven",
-          "created_at": "2026-10-15T20:49:53Z",
-          "likes": 104,
-          "retweets": 7,
-          "replies": 8,
-          "views": 10025,
-          "bookmarks": 18
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2112080246895976755",
-          "text_preview": "$LITE CEO interview on demand, counterparty + financing risk:  \n\n- \"CFO of $GOOGL came on and reported capex going up Y/Y, we expect hyperscalers for report an increase in capex in earnings. \n\nBased o",
-          "created_at": "2026-10-19T07:15:46Z",
-          "likes": 830,
-          "retweets": 66,
-          "replies": 73,
-          "views": 194966,
-          "bookmarks": 144
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2112087774845407493",
-          "text_preview": "@gogolp9527 I can't give advice on what others should do but from what I'm seeing from $AAOI revenue ramp, it looks something like this from disclosed capacity. \n\n-> $858M Q1 2027\n-> $1.29B Q2 2027\n->",
-          "created_at": "2026-10-19T07:45:40Z",
-          "likes": 156,
-          "retweets": 13,
-          "replies": 10,
-          "views": 16365,
-          "bookmarks": 24
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2112093252962705579",
-          "text_preview": "@qtdevlop Last time I've seen \"It's all over\" type posts was... 3 months ago during the situational awareness liquidation. \n\nAnd... 3 months ago before that... with Iran tensions + Oil + Helium + LNG ",
-          "created_at": "2026-10-19T08:07:26Z",
-          "likes": 102,
-          "retweets": 6,
-          "replies": 8,
-          "views": 12232,
-          "bookmarks": 12
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2112102623721505098",
-          "text_preview": "Last major $SIVE disclosure was 100M CW DFB laser capacity Q4 2027. And a new foundry partner (that makes 2 including Win Semi).\n\nExpected $JBL revenue coming in H1 2027 (with lasers for Jabil's 1.6T ",
-          "created_at": "2026-10-19T08:44:41Z",
-          "likes": 789,
-          "retweets": 42,
-          "replies": 62,
-          "views": 192689,
-          "bookmarks": 170
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2113329741654806551",
-          "text_preview": "@MarkTheLaird I feel like markets are seeing a lot of forced liquidations and panic selling right now.\n\nYou have peers like $LITE sold out completely into 2029, and are starting negotiations for 2030.",
-          "created_at": "2026-10-22T18:00:48Z",
-          "likes": 195,
-          "retweets": 7,
-          "replies": 16,
-          "views": 44384,
-          "bookmarks": 29
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2113950041207607453",
-          "text_preview": "Yes, I like $SIVE. It's a fun company to cover, since there's a lot of supply chain alpha here. \n\nBut the company completely Tall Poppy Syndromed itself last earnings. \n\nAnd it's clearly shown in the ",
-          "created_at": "2026-10-24T11:05:39Z",
-          "likes": 1261,
-          "retweets": 90,
-          "replies": 123,
-          "views": 231738,
-          "bookmarks": 550
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2113960886461444206",
-          "text_preview": "@JohnnyXAngelo I think it's always helpful to learn what's going on in the supply chain, even if you're not an investor in lasers or $SIVE. \n\nThere's a lot of dynamics + game theory that goes on in su",
-          "created_at": "2026-10-24T11:48:45Z",
-          "likes": 83,
-          "retweets": 2,
-          "replies": 4,
-          "views": 10851,
-          "bookmarks": 6
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2114030117416755494",
-          "text_preview": "I guess what I've seen from Chinese laser capacity expansion: \n\n1. Dongshan/Source Photonics (索尔思): 9M/month capacity -> 22M/month Q4 ->  300m/year in 2027 (mostly EML, but blended)\n\nClaims of 1B/year",
-          "created_at": "2026-10-24T16:23:51Z",
-          "likes": 451,
-          "retweets": 33,
-          "replies": 53,
-          "views": 135940,
-          "bookmarks": 184
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2114213351060554010",
-          "text_preview": "$NVDA Jensen Huang on photonics: adding scale-up to optical domain, “is going to be, well, 15x” to aggregate volume.\n\nRelating to $LITE, $COHR, and laser companies.. \n\n“I'm fairly certain the amount o",
-          "created_at": "2026-10-25T04:31:57Z",
-          "likes": 1125,
-          "retweets": 87,
-          "replies": 102,
-          "views": 230652,
-          "bookmarks": 268
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2114219806706860495",
-          "text_preview": "@sillyuf08 $AXTI still the chokepoint of the entire optical buildout + demand for InP substrates will grow a lot. \n\nThey have LTA supply agreements to $LITE / $COHR and probably ends up #1 vs. Sumitom",
-          "created_at": "2026-10-25T04:57:36Z",
-          "likes": 74,
-          "retweets": 1,
-          "replies": 7,
-          "views": 12612,
-          "bookmarks": 13
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2115060985396670793",
-          "text_preview": "@JohnnyXAngelo I'm seeing a pattern here with hyperscalers...\n\nThey act like VCs + Goldfish. \n\nJust requires one to go secure LTAs for memory or lasers with $LITE for the rest to pile in. Since they d",
-          "created_at": "2026-10-27T12:40:09Z",
-          "likes": 61,
-          "retweets": 2,
-          "replies": 5,
-          "views": 12540,
-          "bookmarks": 8
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2115624832947917083",
-          "text_preview": "Holy sht, $MRVL is in the final stages of a deal to acquire $LITE.\n\nAttempting to vertically integrate the most supply constrained chokepoints… with lasers.\n\nIs very big brain if they pull it off and ",
-          "created_at": "2026-10-29T02:00:41Z",
-          "likes": 2208,
-          "retweets": 99,
-          "replies": 185,
-          "views": 433949,
-          "bookmarks": 279
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2117228754489807320",
-          "text_preview": "@MarzoIndustries Considering $LITE (that is sold out into 2029) is going to get swallowed up by $MRVL next week. \n\nI see $AAOI / $SIVE / $COHR are going to be a lot more strategically valuable in the ",
-          "created_at": "2026-11-02T12:14:05Z",
-          "likes": 125,
-          "retweets": 5,
-          "replies": 6,
-          "views": 16314,
-          "bookmarks": 27
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2117229519178498541",
-          "text_preview": "$MRVL actually did it and bought $LITE, no way. https://t.co/bxuDpbaxSp https://t.co/GsTfqhJTkn",
-          "created_at": "2026-11-02T12:17:08Z",
-          "likes": 2001,
-          "retweets": 122,
-          "replies": 149,
-          "views": 345472,
-          "bookmarks": 232
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2117232605146034649",
-          "text_preview": "@JaeKim1089208 I actually thought $MRVL would buy $SIVE given smaller MC, but they went ahead and bought $LITE instead. \n\nSince it looked like Marvell was heading the Broadcom direction with vertical ",
-          "created_at": "2026-11-02T12:29:24Z",
-          "likes": 238,
-          "retweets": 7,
-          "replies": 10,
-          "views": 28963,
-          "bookmarks": 24
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2117233515104464961",
-          "text_preview": "@jacobsimon2002 Well.. that was before $MRVL crashed. The deal is 4.5x Marvell shares for every Lumentum share. \n\n4.5x * 196 = $882 (floating), so you're getting that for $LITE, which is still more th",
-          "created_at": "2026-11-02T12:33:00Z",
-          "likes": 158,
-          "retweets": 6,
-          "replies": 18,
-          "views": 31459,
-          "bookmarks": 20
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2117262767040463102",
-          "text_preview": "@Ericbaofu 中国其实早就有类似 $MRVL 收购 $LITE 的案例了，比如东山精密收购索尔思光电。\n\n不过国内监管环境不太一样，更多还是为了发展自主技术，减少对西方供应链的依赖。\n\n剑桥科技也是个例子，投资了不少国内激光器厂商，来保障供应和扩充产能。\n\n我觉得这次收购对中际旭创和新易盛的战略影响不会太大",
-          "created_at": "2026-11-02T14:29:15Z",
-          "likes": 60,
-          "retweets": 1,
-          "replies": 9,
-          "views": 16025,
-          "bookmarks": 9
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2117296667108278605",
-          "text_preview": "$LITE standalone would likely be up on earnings after their new $5B CPO/NPO announcement (separate from $NVDA).\n\nThe margins on that are likely 60%+… which shows how profitable laser players would be ",
-          "created_at": "2026-11-02T16:43:57Z",
-          "likes": 507,
-          "retweets": 21,
-          "replies": 51,
-          "views": 143744,
-          "bookmarks": 109
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2117437833820672397",
-          "text_preview": "People on X (now YC companies included) learned that it’s easier to doompost for impressions.\n\n$SPCX + Elon wouldn’t be heavily building in the Neocloud space if they didn’t see the ROI.\n\nSamsung woul",
-          "created_at": "2026-11-03T02:04:54Z",
-          "likes": 1382,
-          "retweets": 66,
-          "replies": 119,
-          "views": 204749,
-          "bookmarks": 215
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2117550199895896490",
-          "text_preview": "Counterpoint on $MRVL / $LITE acqusition:\n\n- \"Every buyer that competes with Marvell will want a second, independent laser source\".\n\nThey identify $SIVE / Scintil Photonics as new CW / ELS capacity, w",
-          "created_at": "2026-11-03T09:31:24Z",
-          "likes": 822,
-          "retweets": 44,
-          "replies": 66,
-          "views": 191122,
-          "bookmarks": 261
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2117556261378298059",
-          "text_preview": "@riverio1e $CIEN was another company that explicitly cited bottlenecks with lasers last month... \n\nWanlian Securities also flagged Ciena today as a candidate for supplier diversification following the",
-          "created_at": "2026-11-03T09:55:29Z",
-          "likes": 96,
-          "retweets": 8,
-          "replies": 5,
-          "views": 14056,
-          "bookmarks": 15
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2117664715811995717",
-          "text_preview": "$AAOI signs $194.4M/year contract with Yuunan Germanium. \n\nThis is for 2027 alone, with a 5 year contract. Given an implied total of ~$970M in InP substrates over 5 years (before price hikes)\n\nHmm jus",
-          "created_at": "2026-11-03T17:06:27Z",
-          "likes": 828,
-          "retweets": 41,
-          "replies": 45,
-          "views": 139508,
-          "bookmarks": 141
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2118035778253283768",
-          "text_preview": "[](https://x.com/aleabitoreddit) For companies like $SIVE / $AAOI, the demand imbalance for lasers are so severe That even a 20-30% overall demand reduction from a hypothetical DC slowdown would likel",
-          "created_at": "2026-11-04T17:40:55Z",
-          "likes": null,
-          "retweets": null,
-          "replies": null,
-          "views": null,
-          "bookmarks": null
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2118200689453314341",
-          "text_preview": "$COHR earnings transcript TLDR:\n\nQ: On $LITE + $MRVL merger.\n\nA. Customers will prefer an independent optical supplier without competitive conflicts (opportunity for other merchant laser suppliers)\n\nQ",
-          "created_at": "2026-11-05T04:36:13Z",
-          "likes": 864,
-          "retweets": 49,
-          "replies": 71,
-          "views": 242261,
-          "bookmarks": 212
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2118206374689853853",
-          "text_preview": "@ThePivotDad Yes $AAOI had a massive InP substrate purchase order earlier, and I don’t believe all of that is going toward transceiver lasers that Rosenblatt modeled.\n\nI believe have the similar 60%+ ",
-          "created_at": "2026-11-05T04:58:48Z",
-          "likes": 131,
-          "retweets": 2,
-          "replies": 7,
-          "views": 19114,
-          "bookmarks": 26
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2118569237128286343",
-          "text_preview": "$AAOI earnings:\n\n- $1B-$1.5B LTA disclosed with a hyperscaler customer\n\n- 2nd LTA coming soon, worth 5x+ more (implying $5B-$7.5B), in its final stages. \n\nThis LTA explicitly includes lasers, very mat",
-          "created_at": "2026-11-06T05:00:41Z",
-          "likes": 1175,
-          "retweets": 67,
-          "replies": 94,
-          "views": 221344,
-          "bookmarks": 320
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2118605467459199016",
-          "text_preview": "Everyone’s a long term investor for 2027, 2028, or 2029 onward\n\nUntil their portfolio experiences volatility months in. I still think:\n\n- $RKLB could end up the next $SPCX\n\n- $NBIS has the potential t",
-          "created_at": "2026-11-06T07:24:39Z",
-          "likes": 2865,
-          "retweets": 179,
-          "replies": 219,
-          "views": 414392,
-          "bookmarks": 1151
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2118954148398080283",
-          "text_preview": "@SiversSemicond @VickramVathulya @sallywf @eetimes I found the technical discussion helpful, but investor messaging to be way too conservative.\n\nIf you look at how $NVDA CEO describes CPO, Jensen stat",
-          "created_at": "2026-11-07T06:30:11Z",
-          "likes": 436,
-          "retweets": 16,
-          "replies": 45,
-          "views": 37916,
-          "bookmarks": 52
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2119056343462203480",
-          "text_preview": "@semivision_tw 市場暴跌後，我現在還勉強活著。\n\n我從來沒想過 $LITE 被 $MRVL 收購後，股價竟然還能暴跌 -51.53%。\n\n結果沒想到，連收購方 $MRVL 也一起崩了 -50.3%。",
-          "created_at": "2026-11-07T13:16:17Z",
-          "likes": 200,
-          "retweets": 5,
-          "replies": 23,
-          "views": 32078,
-          "bookmarks": 14
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2119363124147191823",
-          "text_preview": "[](https://x.com/aleabitoreddit) It think it's stupid that \"AI Bubble\" gets used over and over. In infra names you have: - 1-3x fwd P/E memory companies from Samsung to $ESMT. With HBM players now hav",
-          "created_at": "2026-11-08T09:35:19Z",
-          "likes": null,
-          "retweets": null,
-          "replies": null,
-          "views": null,
-          "bookmarks": null
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2119458038260318634",
-          "text_preview": "Various commentary from Qualcomm, Arm, to Meta executives this week during the AI selloff: \n\n$LITE CEO: \"You had a comment from the CEO of $IREN and I'd second that. There's a massive disconnect in wh",
-          "created_at": "2026-11-08T15:52:28Z",
-          "likes": 1358,
-          "retweets": 107,
-          "replies": 99,
-          "views": 293922,
-          "bookmarks": 383
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2119807048204595582",
-          "text_preview": "I did not expect everything in the AI trade from $LITE to $NBIS to rally today\n\nOff the “honeypot catalyst”? https://t.co/wGnMXBj9bH https://t.co/s28Ad2oIbd",
-          "created_at": "2026-11-09T14:59:19Z",
-          "likes": 981,
-          "retweets": 29,
-          "replies": 98,
-          "views": 199482,
-          "bookmarks": 76
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2120074819878449605",
-          "text_preview": "If you look at CW laser ASPs for AI data centers, the pricing differences are pretty substantial:\n\n70mW: ~$3–4\n100mW: ~$4–6 (Source Photonics channel checks).\n\nWith some premiums apparently going up t",
-          "created_at": "2026-11-10T08:43:20Z",
-          "likes": 655,
-          "retweets": 46,
-          "replies": 64,
-          "views": 186911,
-          "bookmarks": 185
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2121221289440665737",
-          "text_preview": "Following the $MRVL and $LITE acquisition announcement…\n\nSamsung Electronics has been doing vertical integration of their own in photonics to thermal:\n\n- New report from Bloomberg states that \nSamsung",
-          "created_at": "2026-11-13T12:39:00Z",
-          "likes": 526,
-          "retweets": 24,
-          "replies": 65,
-          "views": 170953,
-          "bookmarks": 84
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2121232045947134093",
-          "text_preview": "@MNurkhoiriH I personally love $AXTI here, even after I watched my position round trip $13 -> $140 -> $45.\n\n$100m->$500m in near term backlog driven by ordinary near term orders\n\nAnnualized P/E compre",
-          "created_at": "2026-11-13T13:21:44Z",
-          "likes": 80,
-          "retweets": 2,
-          "replies": 6,
-          "views": 10872,
-          "bookmarks": 19
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2121338681571328368",
-          "text_preview": "It's been overwhelmingly negative recently, but here's some perspective on how supply-constrained demand from $LITE to $MU looks amid possible AI capex slowdowns. \n\nAs one Korean executive on memory p",
-          "created_at": "2026-11-13T20:25:28Z",
-          "likes": 552,
-          "retweets": 27,
-          "replies": 36,
-          "views": 98404,
-          "bookmarks": 90
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2122428876748206564",
-          "text_preview": "Well, most of the time projections are noise and reactionary. \n\nLike right now, sky-high projections for $ANT $700-$800B ARR over next few years is stirring up hype that I'd argue gets revised down la",
-          "created_at": "2026-11-16T20:37:31+00:00",
-          "likes": 749,
-          "retweets": 40,
-          "replies": 70,
-          "views": 249597,
-          "bookmarks": 0
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2123588783753048553",
-          "text_preview": "True, I've looked at biotech, physical AI, cybersecurity, space, and others... But I still have conviction that optics is the most compelling opportunity. \n\nIf you look at Elon Musk $SPCX (Mesh acquis",
-          "created_at": "2026-11-20T01:26:35Z",
-          "likes": 1000,
-          "retweets": 60,
-          "replies": 111,
-          "views": 223582,
-          "bookmarks": 451
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2125618020639007231",
-          "text_preview": "@Sofigoodboy I'm aware about $SIVE + $GFS and Shankaran Janardhanan photonics SVP interview:\n\n- \"Sivers is a strong example of that approach. By making its laser arrays available through our pluggable",
-          "created_at": "2026-11-25T15:50:02Z",
-          "likes": 259,
-          "retweets": 21,
-          "replies": 7,
-          "views": 26913,
-          "bookmarks": 33
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2125738646477455841",
-          "text_preview": "Wow, $LITE's journey is incredible: \n\n&gt; Feb:  EML sold out through 2027  \n&gt; March: $NVDA $2B+ agreement + capacity lockup\n&gt; April: Expected 2028 capacity to be sold out soon\n&gt; June: Lument",
-          "created_at": "2026-11-25T23:49:22Z",
-          "likes": 117,
-          "retweets": 5,
-          "replies": 15,
-          "views": 35802,
-          "bookmarks": 15
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2126189347481538755",
-          "text_preview": "Industry channel check with Yuanjie Semiconductor: \n\n- The company is currently not supplying Eoptolink because its own CW laser capacity is insufficient to meet its demand. (positive for merchant las",
-          "created_at": "2026-11-27T05:40:17Z",
-          "likes": 424,
-          "retweets": 24,
-          "replies": 50,
-          "views": 277071,
-          "bookmarks": 100
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2126429899141636315",
-          "text_preview": "In terms of laser industry dynamics: \n\n- $LITE: \"Take or pay. There's a very strong commitment from the customer side, and in some cases, there's a prepay element as well\". Hyperscalers were explicitl",
-          "created_at": "2026-11-27T21:36:09Z",
-          "likes": 243,
-          "retweets": 19,
-          "replies": 32,
-          "views": 70533,
-          "bookmarks": 76
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2126907956880941430",
-          "text_preview": "Ahead of $SIVE earnings in 2 days, I'll voice my concerns, changes to my original thesis, and what they still have moving forward:\n\nMy original thesis was around CPO; with US NASDAQ for faster capital",
-          "created_at": "2026-11-29T05:15:47Z",
-          "likes": 1061,
-          "retweets": 56,
-          "replies": 123,
-          "views": 281324,
-          "bookmarks": 396
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2126951575252025726",
-          "text_preview": "@Solivagant7777 I don't consider $AXTI a lottery if they're 40% of the InP supply chain and are critical to $LITE / $COHR + optics. \n\nPeople just look at chart volatility and automatically assume it's",
-          "created_at": "2026-11-29T08:09:07Z",
-          "likes": 128,
-          "retweets": 5,
-          "replies": 11,
-          "views": 22877,
-          "bookmarks": 25
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2127481022694736237",
-          "text_preview": "$SIVE earnings:\n\n- \"Between Glasgow and our partners, we can support $1.5 to $2 billion of annual revenue\"\n\nUnholy economic disclosures, this is what I wanted to see. Thank you Sivers management for a",
-          "created_at": "2026-11-30T19:12:57Z",
-          "likes": 1074,
-          "retweets": 87,
-          "replies": 68,
-          "views": 243166,
-          "bookmarks": 210
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2127487043622281599",
-          "text_preview": "@throw_away_9264 CPO (from $NVDA push) is strategically more valuable over the long run:\n\n- 400mW reportedly go for $45-$50+ and are much higher margin vs. $3-7 for (70mW/100mW)\n- Harder to do, so les",
-          "created_at": "2026-11-30T19:36:52Z",
-          "likes": 81,
-          "retweets": 2,
-          "replies": 2,
-          "views": 9958,
-          "bookmarks": 9
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2127766265729294597",
-          "text_preview": "$NVDA unloaded an unholy amount of news today too:\n\n- Announces multi-year collaboration with $CBRS\n\n- Announces orbital computing platform with SpaceX\n\n- Names Aigen, Agility, Boston Dynamics, Rovex ",
-          "created_at": "2026-12-01T14:06:24+00:00",
-          "likes": 934,
-          "retweets": 75,
-          "replies": 50,
-          "views": 355870,
-          "bookmarks": 0
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2128008107796451554",
-          "text_preview": "Had a similar observation following the market downturn!\n\nI've had growing numbers of hedge funds, VCs, and institutions reach out to me recently, despite growing retail pessimism around AI following ",
-          "created_at": "2026-12-02T06:07:24+00:00",
-          "likes": 1912,
-          "retweets": 54,
-          "replies": 136,
-          "views": 339379,
-          "bookmarks": 0
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2128064270047035672",
-          "text_preview": "Little late on $MRVL note but industry read through:\n\n- Assumes hyperscaler capex growth moderates to approximately 15–20% from 2028 onward\n\nThis is probably going to get interpreted negatively by eve",
-          "created_at": "2026-12-02T09:50:34+00:00",
-          "likes": 824,
-          "retweets": 44,
-          "replies": 73,
-          "views": 262498,
-          "bookmarks": 0
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2128703735862059305",
-          "text_preview": "OpenAI causing more fear in the AI market from ARR numbers aside... \n\nCambridge seems to be panic buying lower range CW laser capacity coming online for 2027-2028; reminiscent of the $NVDA cornering E",
-          "created_at": "2026-12-04T04:11:34+00:00",
-          "likes": 542,
-          "retweets": 37,
-          "replies": 35,
-          "views": 433330,
-          "bookmarks": 0
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2128829756334621065",
-          "text_preview": "Just as I mentioned Cambridge (Chinese optical module maker) buying up merchant CW laser capacity... \n\nCIG also announced an expanded agreement with Casela today, a Chinese private laser supplier (who",
-          "created_at": "2026-12-04T12:32:20+00:00",
-          "likes": 457,
-          "retweets": 38,
-          "replies": 52,
-          "views": 287572,
-          "bookmarks": 0
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bearish",
-          "post_id": "2129570968603656671",
-          "text_preview": "Citing industry dynamics from $LITE, $COHR, and others:\n\nDigitimes - “Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027.\n\nWith supply unlikely to ease sig",
-          "created_at": "2026-12-06T13:37:39+00:00",
-          "likes": 577,
-          "retweets": 41,
-          "replies": 70,
-          "views": 214603,
-          "bookmarks": 0
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "neutral",
-          "post_id": "2130454177151373720",
-          "text_preview": "Fun to see my idea get validated months later!\n\nChina’s Nonferrous Metals Industry now names high purity red phosphorus\n\nAs the principal constraint over their InP supply chain ($AXTI and others).\n\nI ",
-          "created_at": "2026-12-09T00:07:12+00:00",
-          "likes": 593,
-          "retweets": 27,
-          "replies": 47,
-          "views": 208734,
-          "bookmarks": 0
-        },
-        {
-          "ticker": "LITE",
-          "company": "Lumentum",
-          "stance": "bullish",
-          "post_id": "2130597445302366566",
-          "text_preview": "This is just speculation, but I’m guessing hyperscalers are going to secure a lot more lower range lasers.\n\nGiven a lot of overlapping demand cycles over next few years.\n\nA newer example I’m seeing is",
-          "created_at": "2026-12-09T09:36:30+00:00",
-          "likes": 516,
-          "retweets": 24,
-          "replies": 41,
-          "views": 188714,
-          "bookmarks": 0
-        }
-      ]
-    },
     "NVDA": {
       "ticker": "NVDA",
       "company": "NVIDIA",
-      "total_mentions": 97,
+      "total_mentions": 96,
       "bullish": 22,
-      "bearish": 17,
+      "bearish": 16,
       "neutral": 58,
       "posts": [
-        {
-          "ticker": "NVDA",
-          "company": "NVIDIA",
-          "stance": "bearish",
-          "post_id": "2102763548715753927",
-          "text_preview": "So update from $LITE + Win Semi ( $SIVE ) foundry:  \n\nLumentum in a meeting with Stifel at ECOC 2026 stated:\n\n- $NVDA Spectrum-6 CPO UHP demands increased materially. \n- NPO as larger than CPO, with m",
-          "created_at": "2026-09-23T14:14:32Z",
-          "likes": 891,
-          "retweets": 63,
-          "replies": 73,
-          "views": 298336,
-          "bookmarks": 170
-        },
         {
           "ticker": "NVDA",
           "company": "NVIDIA",
@@ -7838,40 +6840,1032 @@
         }
       ]
     },
+    "LITE": {
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "total_mentions": 69,
+      "bullish": 22,
+      "bearish": 15,
+      "neutral": 32,
+      "posts": [
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2103156967053394241",
+          "text_preview": "@ANoelGC I mean $LITE / $COHR did have $NVDA funding $2B for their buildout. \n\nBut Lumentum seems primarily self-funded from operating cash flow. So I'd expect $AAOI to follow suit once they start ram",
+          "created_at": "2026-09-24T16:17:50Z",
+          "likes": 105,
+          "retweets": 0,
+          "replies": 4,
+          "views": 33473,
+          "bookmarks": 9
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2104698369591706069",
+          "text_preview": "Everyone is asking \"Where is Serenity\" or \"Who is Serenity\". But nobody is asking...\n\n\"How is Serenity\"?  \n\nI do read things from $AMD $8.2B acquisition of World Labs... but feeling pretty sick right ",
+          "created_at": "2026-09-28T22:22:49Z",
+          "likes": 1692,
+          "retweets": 44,
+          "replies": 237,
+          "views": 457207,
+          "bookmarks": 239
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2105709782854435274",
+          "text_preview": "\"Potential FCC rules on optical transceivers more likely to come at 3.2T\" - $LITE, $AAOI, $COHR, $SIVE.\n\nMorgan Stanley met with Washington officials:\n\n- Restrictions would likely start at 3.2T module",
+          "created_at": "2026-10-01T17:21:49Z",
+          "likes": 1490,
+          "retweets": 110,
+          "replies": 115,
+          "views": 480947,
+          "bookmarks": 456
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2105943565918703696",
+          "text_preview": "$LITE CEO: \"Next year with the advent of CPO and NPO in 2027, our estimates are that we'll be undershipping demand...\n\nBy 70%. Literally 70%. So we can only supply 30%. \n\nAnd this has caught us by sup",
+          "created_at": "2026-10-02T08:50:47Z",
+          "likes": 1936,
+          "retweets": 149,
+          "replies": 139,
+          "views": 513268,
+          "bookmarks": 427
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2107143846027268373",
+          "text_preview": "$AAOI is... finally... done...\n\nWith their $600m ATM program, turns out it's ~$105.36 average. \n\nI do think AOI outperforms $LITE, as long as they stop filing these ATM programs. \n\nJust due to their s",
+          "created_at": "2026-10-05T16:20:16Z",
+          "likes": 2359,
+          "retweets": 140,
+          "replies": 179,
+          "views": 621899,
+          "bookmarks": 421
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2108412203514925165",
+          "text_preview": "Woooow... $LITE CEO went out on Bloomberg today and stated:\n\nLumentum is \"effectively sold out through nearly 2029\".\n\nFrom our perspective, \"Completely Sold Out, there's no end in sight\".  With demand",
+          "created_at": "2026-10-09T04:20:16Z",
+          "likes": 2113,
+          "retweets": 193,
+          "replies": 112,
+          "views": 353764,
+          "bookmarks": 473
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2108416144428421459",
+          "text_preview": "@wosa42 Markets often miss second order implications until it shows up in direct statements. \n\n- If $LITE is completely sold out... (largely due to $NVDA bottlenecking everyone else, eg. securing Gree",
+          "created_at": "2026-10-09T04:35:55Z",
+          "likes": 336,
+          "retweets": 30,
+          "replies": 8,
+          "views": 57039,
+          "bookmarks": 75
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2108900808956039390",
+          "text_preview": "@HimarsoClock Someone did ask “How is Serenity” this time around! So I’m happy.\n\nI’m just personally excited about $LITE selling out into 2029 and implications for optical peers like $AAOI.\n\nNot advic",
+          "created_at": "2026-10-10T12:41:48Z",
+          "likes": 147,
+          "retweets": 4,
+          "replies": 9,
+          "views": 17983,
+          "bookmarks": 21
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2108908962397786280",
+          "text_preview": "@Rian_2026 Good question! Just some informal thoughts... there's three \"moats\" to look at for $SIVE:\n\n- Capacity \n- Qualifications (especially for custom DFB lasers)\n- Technological\n\n1. For capacity, ",
+          "created_at": "2026-10-10T13:14:12Z",
+          "likes": 137,
+          "retweets": 8,
+          "replies": 4,
+          "views": 13351,
+          "bookmarks": 49
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2108916977616179207",
+          "text_preview": "@StanleyShih8 I think almost everything about my $AXTI thesis from 2025 was validated? \n\nFrom AXT's position in the InP substrate bottleneck... Being able to threaten the hyperscaler buildout (per Reu",
+          "created_at": "2026-10-10T13:46:03Z",
+          "likes": 69,
+          "retweets": 2,
+          "replies": 2,
+          "views": 13138,
+          "bookmarks": 17
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2109789664622322081",
+          "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
+          "created_at": "2026-10-12T23:33:48Z",
+          "likes": 436,
+          "retweets": 39,
+          "replies": 95,
+          "views": 94591,
+          "bookmarks": 159
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2109798495838425208",
+          "text_preview": "@wnwls1598 What oversupply? Even in the lower end ranges that they're focusing on, Chinese pluggable makers like Innolight are still bottlenecked for 70-100mW ranges from ECOC channel checks. \n\nCambri",
+          "created_at": "2026-10-13T00:08:54Z",
+          "likes": 41,
+          "retweets": 2,
+          "replies": 2,
+          "views": 7821,
+          "bookmarks": 5
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2109906912989028547",
+          "text_preview": "@SidkMena Samsung has LTAs covering 70% of memory capacity spanning until 2031. \n\n$LITE is completely sold out into 2029 and with customers starting to lock in orders for 2030. \n\nThere's the actual de",
+          "created_at": "2026-10-13T07:19:42Z",
+          "likes": 129,
+          "retweets": 10,
+          "replies": 4,
+          "views": 13629,
+          "bookmarks": 6
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2110621448272577019",
+          "text_preview": "@HenilPatel20864 Clearly a macro related drop after CPI numbers came out today and further US rate hike anticipation. Since $KOSPI, $SPY, and Nikkei ended up plummeting. \n\nThere's too many potential s",
+          "created_at": "2026-10-15T06:39:01Z",
+          "likes": 125,
+          "retweets": 4,
+          "replies": 3,
+          "views": 19902,
+          "bookmarks": 19
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2110835574458442200",
+          "text_preview": "@ishrak_khair Nobody said $SIVE was going to be the sole laser provider for Ayar for all generations. 2nd gen Supernova was 16x wavelength that they confirmed Sivers.\n\nAyar is expected to do multi-ven",
+          "created_at": "2026-10-15T20:49:53Z",
+          "likes": 104,
+          "retweets": 7,
+          "replies": 8,
+          "views": 10025,
+          "bookmarks": 18
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2112080246895976755",
+          "text_preview": "$LITE CEO interview on demand, counterparty + financing risk:  \n\n- \"CFO of $GOOGL came on and reported capex going up Y/Y, we expect hyperscalers for report an increase in capex in earnings. \n\nBased o",
+          "created_at": "2026-10-19T07:15:46Z",
+          "likes": 830,
+          "retweets": 66,
+          "replies": 73,
+          "views": 194966,
+          "bookmarks": 144
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2112087774845407493",
+          "text_preview": "@gogolp9527 I can't give advice on what others should do but from what I'm seeing from $AAOI revenue ramp, it looks something like this from disclosed capacity. \n\n-> $858M Q1 2027\n-> $1.29B Q2 2027\n->",
+          "created_at": "2026-10-19T07:45:40Z",
+          "likes": 156,
+          "retweets": 13,
+          "replies": 10,
+          "views": 16365,
+          "bookmarks": 24
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2112093252962705579",
+          "text_preview": "@qtdevlop Last time I've seen \"It's all over\" type posts was... 3 months ago during the situational awareness liquidation. \n\nAnd... 3 months ago before that... with Iran tensions + Oil + Helium + LNG ",
+          "created_at": "2026-10-19T08:07:26Z",
+          "likes": 102,
+          "retweets": 6,
+          "replies": 8,
+          "views": 12232,
+          "bookmarks": 12
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2112102623721505098",
+          "text_preview": "Last major $SIVE disclosure was 100M CW DFB laser capacity Q4 2027. And a new foundry partner (that makes 2 including Win Semi).\n\nExpected $JBL revenue coming in H1 2027 (with lasers for Jabil's 1.6T ",
+          "created_at": "2026-10-19T08:44:41Z",
+          "likes": 789,
+          "retweets": 42,
+          "replies": 62,
+          "views": 192689,
+          "bookmarks": 170
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2113329741654806551",
+          "text_preview": "@MarkTheLaird I feel like markets are seeing a lot of forced liquidations and panic selling right now.\n\nYou have peers like $LITE sold out completely into 2029, and are starting negotiations for 2030.",
+          "created_at": "2026-10-22T18:00:48Z",
+          "likes": 195,
+          "retweets": 7,
+          "replies": 16,
+          "views": 44384,
+          "bookmarks": 29
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2113950041207607453",
+          "text_preview": "Yes, I like $SIVE. It's a fun company to cover, since there's a lot of supply chain alpha here. \n\nBut the company completely Tall Poppy Syndromed itself last earnings. \n\nAnd it's clearly shown in the ",
+          "created_at": "2026-10-24T11:05:39Z",
+          "likes": 1261,
+          "retweets": 90,
+          "replies": 123,
+          "views": 231738,
+          "bookmarks": 550
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2113960886461444206",
+          "text_preview": "@JohnnyXAngelo I think it's always helpful to learn what's going on in the supply chain, even if you're not an investor in lasers or $SIVE. \n\nThere's a lot of dynamics + game theory that goes on in su",
+          "created_at": "2026-10-24T11:48:45Z",
+          "likes": 83,
+          "retweets": 2,
+          "replies": 4,
+          "views": 10851,
+          "bookmarks": 6
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2114030117416755494",
+          "text_preview": "I guess what I've seen from Chinese laser capacity expansion: \n\n1. Dongshan/Source Photonics (索尔思): 9M/month capacity -> 22M/month Q4 ->  300m/year in 2027 (mostly EML, but blended)\n\nClaims of 1B/year",
+          "created_at": "2026-10-24T16:23:51Z",
+          "likes": 451,
+          "retweets": 33,
+          "replies": 53,
+          "views": 135940,
+          "bookmarks": 184
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2114213351060554010",
+          "text_preview": "$NVDA Jensen Huang on photonics: adding scale-up to optical domain, “is going to be, well, 15x” to aggregate volume.\n\nRelating to $LITE, $COHR, and laser companies.. \n\n“I'm fairly certain the amount o",
+          "created_at": "2026-10-25T04:31:57Z",
+          "likes": 1125,
+          "retweets": 87,
+          "replies": 102,
+          "views": 230652,
+          "bookmarks": 268
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2114219806706860495",
+          "text_preview": "@sillyuf08 $AXTI still the chokepoint of the entire optical buildout + demand for InP substrates will grow a lot. \n\nThey have LTA supply agreements to $LITE / $COHR and probably ends up #1 vs. Sumitom",
+          "created_at": "2026-10-25T04:57:36Z",
+          "likes": 74,
+          "retweets": 1,
+          "replies": 7,
+          "views": 12612,
+          "bookmarks": 13
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2115060985396670793",
+          "text_preview": "@JohnnyXAngelo I'm seeing a pattern here with hyperscalers...\n\nThey act like VCs + Goldfish. \n\nJust requires one to go secure LTAs for memory or lasers with $LITE for the rest to pile in. Since they d",
+          "created_at": "2026-10-27T12:40:09Z",
+          "likes": 61,
+          "retweets": 2,
+          "replies": 5,
+          "views": 12540,
+          "bookmarks": 8
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2115624832947917083",
+          "text_preview": "Holy sht, $MRVL is in the final stages of a deal to acquire $LITE.\n\nAttempting to vertically integrate the most supply constrained chokepoints… with lasers.\n\nIs very big brain if they pull it off and ",
+          "created_at": "2026-10-29T02:00:41Z",
+          "likes": 2208,
+          "retweets": 99,
+          "replies": 185,
+          "views": 433949,
+          "bookmarks": 279
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2117228754489807320",
+          "text_preview": "@MarzoIndustries Considering $LITE (that is sold out into 2029) is going to get swallowed up by $MRVL next week. \n\nI see $AAOI / $SIVE / $COHR are going to be a lot more strategically valuable in the ",
+          "created_at": "2026-11-02T12:14:05Z",
+          "likes": 125,
+          "retweets": 5,
+          "replies": 6,
+          "views": 16314,
+          "bookmarks": 27
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2117229519178498541",
+          "text_preview": "$MRVL actually did it and bought $LITE, no way. https://t.co/bxuDpbaxSp https://t.co/GsTfqhJTkn",
+          "created_at": "2026-11-02T12:17:08Z",
+          "likes": 2001,
+          "retweets": 122,
+          "replies": 149,
+          "views": 345472,
+          "bookmarks": 232
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2117232605146034649",
+          "text_preview": "@JaeKim1089208 I actually thought $MRVL would buy $SIVE given smaller MC, but they went ahead and bought $LITE instead. \n\nSince it looked like Marvell was heading the Broadcom direction with vertical ",
+          "created_at": "2026-11-02T12:29:24Z",
+          "likes": 238,
+          "retweets": 7,
+          "replies": 10,
+          "views": 28963,
+          "bookmarks": 24
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2117233515104464961",
+          "text_preview": "@jacobsimon2002 Well.. that was before $MRVL crashed. The deal is 4.5x Marvell shares for every Lumentum share. \n\n4.5x * 196 = $882 (floating), so you're getting that for $LITE, which is still more th",
+          "created_at": "2026-11-02T12:33:00Z",
+          "likes": 158,
+          "retweets": 6,
+          "replies": 18,
+          "views": 31459,
+          "bookmarks": 20
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2117262767040463102",
+          "text_preview": "@Ericbaofu 中国其实早就有类似 $MRVL 收购 $LITE 的案例了，比如东山精密收购索尔思光电。\n\n不过国内监管环境不太一样，更多还是为了发展自主技术，减少对西方供应链的依赖。\n\n剑桥科技也是个例子，投资了不少国内激光器厂商，来保障供应和扩充产能。\n\n我觉得这次收购对中际旭创和新易盛的战略影响不会太大",
+          "created_at": "2026-11-02T14:29:15Z",
+          "likes": 60,
+          "retweets": 1,
+          "replies": 9,
+          "views": 16025,
+          "bookmarks": 9
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2117296667108278605",
+          "text_preview": "$LITE standalone would likely be up on earnings after their new $5B CPO/NPO announcement (separate from $NVDA).\n\nThe margins on that are likely 60%+… which shows how profitable laser players would be ",
+          "created_at": "2026-11-02T16:43:57Z",
+          "likes": 507,
+          "retweets": 21,
+          "replies": 51,
+          "views": 143744,
+          "bookmarks": 109
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2117437833820672397",
+          "text_preview": "People on X (now YC companies included) learned that it’s easier to doompost for impressions.\n\n$SPCX + Elon wouldn’t be heavily building in the Neocloud space if they didn’t see the ROI.\n\nSamsung woul",
+          "created_at": "2026-11-03T02:04:54Z",
+          "likes": 1382,
+          "retweets": 66,
+          "replies": 119,
+          "views": 204749,
+          "bookmarks": 215
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2117550199895896490",
+          "text_preview": "Counterpoint on $MRVL / $LITE acqusition:\n\n- \"Every buyer that competes with Marvell will want a second, independent laser source\".\n\nThey identify $SIVE / Scintil Photonics as new CW / ELS capacity, w",
+          "created_at": "2026-11-03T09:31:24Z",
+          "likes": 822,
+          "retweets": 44,
+          "replies": 66,
+          "views": 191122,
+          "bookmarks": 261
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2117556261378298059",
+          "text_preview": "@riverio1e $CIEN was another company that explicitly cited bottlenecks with lasers last month... \n\nWanlian Securities also flagged Ciena today as a candidate for supplier diversification following the",
+          "created_at": "2026-11-03T09:55:29Z",
+          "likes": 96,
+          "retweets": 8,
+          "replies": 5,
+          "views": 14056,
+          "bookmarks": 15
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2117664715811995717",
+          "text_preview": "$AAOI signs $194.4M/year contract with Yuunan Germanium. \n\nThis is for 2027 alone, with a 5 year contract. Given an implied total of ~$970M in InP substrates over 5 years (before price hikes)\n\nHmm jus",
+          "created_at": "2026-11-03T17:06:27Z",
+          "likes": 828,
+          "retweets": 41,
+          "replies": 45,
+          "views": 139508,
+          "bookmarks": 141
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2118035778253283768",
+          "text_preview": "[](https://x.com/aleabitoreddit) For companies like $SIVE / $AAOI, the demand imbalance for lasers are so severe That even a 20-30% overall demand reduction from a hypothetical DC slowdown would likel",
+          "created_at": "2026-11-04T17:40:55Z",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "views": null,
+          "bookmarks": null
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2118200689453314341",
+          "text_preview": "$COHR earnings transcript TLDR:\n\nQ: On $LITE + $MRVL merger.\n\nA. Customers will prefer an independent optical supplier without competitive conflicts (opportunity for other merchant laser suppliers)\n\nQ",
+          "created_at": "2026-11-05T04:36:13Z",
+          "likes": 864,
+          "retweets": 49,
+          "replies": 71,
+          "views": 242261,
+          "bookmarks": 212
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2118206374689853853",
+          "text_preview": "@ThePivotDad Yes $AAOI had a massive InP substrate purchase order earlier, and I don’t believe all of that is going toward transceiver lasers that Rosenblatt modeled.\n\nI believe have the similar 60%+ ",
+          "created_at": "2026-11-05T04:58:48Z",
+          "likes": 131,
+          "retweets": 2,
+          "replies": 7,
+          "views": 19114,
+          "bookmarks": 26
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2118569237128286343",
+          "text_preview": "$AAOI earnings:\n\n- $1B-$1.5B LTA disclosed with a hyperscaler customer\n\n- 2nd LTA coming soon, worth 5x+ more (implying $5B-$7.5B), in its final stages. \n\nThis LTA explicitly includes lasers, very mat",
+          "created_at": "2026-11-06T05:00:41Z",
+          "likes": 1175,
+          "retweets": 67,
+          "replies": 94,
+          "views": 221344,
+          "bookmarks": 320
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2118605467459199016",
+          "text_preview": "Everyone’s a long term investor for 2027, 2028, or 2029 onward\n\nUntil their portfolio experiences volatility months in. I still think:\n\n- $RKLB could end up the next $SPCX\n\n- $NBIS has the potential t",
+          "created_at": "2026-11-06T07:24:39Z",
+          "likes": 2865,
+          "retweets": 179,
+          "replies": 219,
+          "views": 414392,
+          "bookmarks": 1151
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2118954148398080283",
+          "text_preview": "@SiversSemicond @VickramVathulya @sallywf @eetimes I found the technical discussion helpful, but investor messaging to be way too conservative.\n\nIf you look at how $NVDA CEO describes CPO, Jensen stat",
+          "created_at": "2026-11-07T06:30:11Z",
+          "likes": 436,
+          "retweets": 16,
+          "replies": 45,
+          "views": 37916,
+          "bookmarks": 52
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2119056343462203480",
+          "text_preview": "@semivision_tw 市場暴跌後，我現在還勉強活著。\n\n我從來沒想過 $LITE 被 $MRVL 收購後，股價竟然還能暴跌 -51.53%。\n\n結果沒想到，連收購方 $MRVL 也一起崩了 -50.3%。",
+          "created_at": "2026-11-07T13:16:17Z",
+          "likes": 200,
+          "retweets": 5,
+          "replies": 23,
+          "views": 32078,
+          "bookmarks": 14
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2119363124147191823",
+          "text_preview": "[](https://x.com/aleabitoreddit) It think it's stupid that \"AI Bubble\" gets used over and over. In infra names you have: - 1-3x fwd P/E memory companies from Samsung to $ESMT. With HBM players now hav",
+          "created_at": "2026-11-08T09:35:19Z",
+          "likes": null,
+          "retweets": null,
+          "replies": null,
+          "views": null,
+          "bookmarks": null
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2119458038260318634",
+          "text_preview": "Various commentary from Qualcomm, Arm, to Meta executives this week during the AI selloff: \n\n$LITE CEO: \"You had a comment from the CEO of $IREN and I'd second that. There's a massive disconnect in wh",
+          "created_at": "2026-11-08T15:52:28Z",
+          "likes": 1358,
+          "retweets": 107,
+          "replies": 99,
+          "views": 293922,
+          "bookmarks": 383
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2119807048204595582",
+          "text_preview": "I did not expect everything in the AI trade from $LITE to $NBIS to rally today\n\nOff the “honeypot catalyst”? https://t.co/wGnMXBj9bH https://t.co/s28Ad2oIbd",
+          "created_at": "2026-11-09T14:59:19Z",
+          "likes": 981,
+          "retweets": 29,
+          "replies": 98,
+          "views": 199482,
+          "bookmarks": 76
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2120074819878449605",
+          "text_preview": "If you look at CW laser ASPs for AI data centers, the pricing differences are pretty substantial:\n\n70mW: ~$3–4\n100mW: ~$4–6 (Source Photonics channel checks).\n\nWith some premiums apparently going up t",
+          "created_at": "2026-11-10T08:43:20Z",
+          "likes": 655,
+          "retweets": 46,
+          "replies": 64,
+          "views": 186911,
+          "bookmarks": 185
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2121221289440665737",
+          "text_preview": "Following the $MRVL and $LITE acquisition announcement…\n\nSamsung Electronics has been doing vertical integration of their own in photonics to thermal:\n\n- New report from Bloomberg states that \nSamsung",
+          "created_at": "2026-11-13T12:39:00Z",
+          "likes": 526,
+          "retweets": 24,
+          "replies": 65,
+          "views": 170953,
+          "bookmarks": 84
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2121232045947134093",
+          "text_preview": "@MNurkhoiriH I personally love $AXTI here, even after I watched my position round trip $13 -> $140 -> $45.\n\n$100m->$500m in near term backlog driven by ordinary near term orders\n\nAnnualized P/E compre",
+          "created_at": "2026-11-13T13:21:44Z",
+          "likes": 80,
+          "retweets": 2,
+          "replies": 6,
+          "views": 10872,
+          "bookmarks": 19
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2121338681571328368",
+          "text_preview": "It's been overwhelmingly negative recently, but here's some perspective on how supply-constrained demand from $LITE to $MU looks amid possible AI capex slowdowns. \n\nAs one Korean executive on memory p",
+          "created_at": "2026-11-13T20:25:28Z",
+          "likes": 552,
+          "retweets": 27,
+          "replies": 36,
+          "views": 98404,
+          "bookmarks": 90
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2122428876748206564",
+          "text_preview": "Well, most of the time projections are noise and reactionary. \n\nLike right now, sky-high projections for $ANT $700-$800B ARR over next few years is stirring up hype that I'd argue gets revised down la",
+          "created_at": "2026-11-16T20:37:31+00:00",
+          "likes": 749,
+          "retweets": 40,
+          "replies": 70,
+          "views": 249597,
+          "bookmarks": 0
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2123588783753048553",
+          "text_preview": "True, I've looked at biotech, physical AI, cybersecurity, space, and others... But I still have conviction that optics is the most compelling opportunity. \n\nIf you look at Elon Musk $SPCX (Mesh acquis",
+          "created_at": "2026-11-20T01:26:35Z",
+          "likes": 1000,
+          "retweets": 60,
+          "replies": 111,
+          "views": 223582,
+          "bookmarks": 451
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2125618020639007231",
+          "text_preview": "@Sofigoodboy I'm aware about $SIVE + $GFS and Shankaran Janardhanan photonics SVP interview:\n\n- \"Sivers is a strong example of that approach. By making its laser arrays available through our pluggable",
+          "created_at": "2026-11-25T15:50:02Z",
+          "likes": 259,
+          "retweets": 21,
+          "replies": 7,
+          "views": 26913,
+          "bookmarks": 33
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2125738646477455841",
+          "text_preview": "Wow, $LITE's journey is incredible: \n\n&gt; Feb:  EML sold out through 2027  \n&gt; March: $NVDA $2B+ agreement + capacity lockup\n&gt; April: Expected 2028 capacity to be sold out soon\n&gt; June: Lument",
+          "created_at": "2026-11-25T23:49:22Z",
+          "likes": 117,
+          "retweets": 5,
+          "replies": 15,
+          "views": 35802,
+          "bookmarks": 15
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2126189347481538755",
+          "text_preview": "Industry channel check with Yuanjie Semiconductor: \n\n- The company is currently not supplying Eoptolink because its own CW laser capacity is insufficient to meet its demand. (positive for merchant las",
+          "created_at": "2026-11-27T05:40:17Z",
+          "likes": 424,
+          "retweets": 24,
+          "replies": 50,
+          "views": 277071,
+          "bookmarks": 100
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2126429899141636315",
+          "text_preview": "In terms of laser industry dynamics: \n\n- $LITE: \"Take or pay. There's a very strong commitment from the customer side, and in some cases, there's a prepay element as well\". Hyperscalers were explicitl",
+          "created_at": "2026-11-27T21:36:09Z",
+          "likes": 243,
+          "retweets": 19,
+          "replies": 32,
+          "views": 70533,
+          "bookmarks": 76
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2126907956880941430",
+          "text_preview": "Ahead of $SIVE earnings in 2 days, I'll voice my concerns, changes to my original thesis, and what they still have moving forward:\n\nMy original thesis was around CPO; with US NASDAQ for faster capital",
+          "created_at": "2026-11-29T05:15:47Z",
+          "likes": 1061,
+          "retweets": 56,
+          "replies": 123,
+          "views": 281324,
+          "bookmarks": 396
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2126951575252025726",
+          "text_preview": "@Solivagant7777 I don't consider $AXTI a lottery if they're 40% of the InP supply chain and are critical to $LITE / $COHR + optics. \n\nPeople just look at chart volatility and automatically assume it's",
+          "created_at": "2026-11-29T08:09:07Z",
+          "likes": 128,
+          "retweets": 5,
+          "replies": 11,
+          "views": 22877,
+          "bookmarks": 25
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2127481022694736237",
+          "text_preview": "$SIVE earnings:\n\n- \"Between Glasgow and our partners, we can support $1.5 to $2 billion of annual revenue\"\n\nUnholy economic disclosures, this is what I wanted to see. Thank you Sivers management for a",
+          "created_at": "2026-11-30T19:12:57Z",
+          "likes": 1074,
+          "retweets": 87,
+          "replies": 68,
+          "views": 243166,
+          "bookmarks": 210
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2127487043622281599",
+          "text_preview": "@throw_away_9264 CPO (from $NVDA push) is strategically more valuable over the long run:\n\n- 400mW reportedly go for $45-$50+ and are much higher margin vs. $3-7 for (70mW/100mW)\n- Harder to do, so les",
+          "created_at": "2026-11-30T19:36:52Z",
+          "likes": 81,
+          "retweets": 2,
+          "replies": 2,
+          "views": 9958,
+          "bookmarks": 9
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2127766265729294597",
+          "text_preview": "$NVDA unloaded an unholy amount of news today too:\n\n- Announces multi-year collaboration with $CBRS\n\n- Announces orbital computing platform with SpaceX\n\n- Names Aigen, Agility, Boston Dynamics, Rovex ",
+          "created_at": "2026-12-01T14:06:24+00:00",
+          "likes": 934,
+          "retweets": 75,
+          "replies": 50,
+          "views": 355870,
+          "bookmarks": 0
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2128008107796451554",
+          "text_preview": "Had a similar observation following the market downturn!\n\nI've had growing numbers of hedge funds, VCs, and institutions reach out to me recently, despite growing retail pessimism around AI following ",
+          "created_at": "2026-12-02T06:07:24+00:00",
+          "likes": 1912,
+          "retweets": 54,
+          "replies": 136,
+          "views": 339379,
+          "bookmarks": 0
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2128064270047035672",
+          "text_preview": "Little late on $MRVL note but industry read through:\n\n- Assumes hyperscaler capex growth moderates to approximately 15–20% from 2028 onward\n\nThis is probably going to get interpreted negatively by eve",
+          "created_at": "2026-12-02T09:50:34+00:00",
+          "likes": 824,
+          "retweets": 44,
+          "replies": 73,
+          "views": 262498,
+          "bookmarks": 0
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2128703735862059305",
+          "text_preview": "OpenAI causing more fear in the AI market from ARR numbers aside... \n\nCambridge seems to be panic buying lower range CW laser capacity coming online for 2027-2028; reminiscent of the $NVDA cornering E",
+          "created_at": "2026-12-04T04:11:34+00:00",
+          "likes": 542,
+          "retweets": 37,
+          "replies": 35,
+          "views": 433330,
+          "bookmarks": 0
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2128829756334621065",
+          "text_preview": "Just as I mentioned Cambridge (Chinese optical module maker) buying up merchant CW laser capacity... \n\nCIG also announced an expanded agreement with Casela today, a Chinese private laser supplier (who",
+          "created_at": "2026-12-04T12:32:20+00:00",
+          "likes": 457,
+          "retweets": 38,
+          "replies": 52,
+          "views": 287572,
+          "bookmarks": 0
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bearish",
+          "post_id": "2129570968603656671",
+          "text_preview": "Citing industry dynamics from $LITE, $COHR, and others:\n\nDigitimes - “Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027.\n\nWith supply unlikely to ease sig",
+          "created_at": "2026-12-06T13:37:39+00:00",
+          "likes": 577,
+          "retweets": 41,
+          "replies": 70,
+          "views": 214603,
+          "bookmarks": 0
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "neutral",
+          "post_id": "2130454177151373720",
+          "text_preview": "Fun to see my idea get validated months later!\n\nChina’s Nonferrous Metals Industry now names high purity red phosphorus\n\nAs the principal constraint over their InP supply chain ($AXTI and others).\n\nI ",
+          "created_at": "2026-12-09T00:07:12+00:00",
+          "likes": 593,
+          "retweets": 27,
+          "replies": 47,
+          "views": 208734,
+          "bookmarks": 0
+        },
+        {
+          "ticker": "LITE",
+          "company": "Lumentum",
+          "stance": "bullish",
+          "post_id": "2130597445302366566",
+          "text_preview": "This is just speculation, but I’m guessing hyperscalers are going to secure a lot more lower range lasers.\n\nGiven a lot of overlapping demand cycles over next few years.\n\nA newer example I’m seeing is",
+          "created_at": "2026-12-09T09:36:30+00:00",
+          "likes": 516,
+          "retweets": 24,
+          "replies": 41,
+          "views": 188714,
+          "bookmarks": 0
+        }
+      ]
+    },
+    "QQQ": {
+      "ticker": "QQQ",
+      "company": "NASDAQ 100 ETF",
+      "total_mentions": 1,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
+      "posts": [
+        {
+          "ticker": "QQQ",
+          "company": "NASDAQ 100 ETF",
+          "stance": "neutral",
+          "post_id": "2103161145934963178",
+          "text_preview": "If you're curious about the random $SPY / $QQQ candle: \n\nJust now, “US and Iran discuss phased deal to reopen Hormuz and end US blockade\" - Reuters\n\n- \"A deal before the midterms could benefit Trump, ",
+          "created_at": "2026-09-24T16:34:26Z",
+          "likes": 620,
+          "retweets": 26,
+          "replies": 48,
+          "views": 259573,
+          "bookmarks": 45
+        }
+      ]
+    },
+    "SPY": {
+      "ticker": "SPY",
+      "company": "S&P 500 ETF",
+      "total_mentions": 6,
+      "bullish": 1,
+      "bearish": 1,
+      "neutral": 4,
+      "posts": [
+        {
+          "ticker": "SPY",
+          "company": "S&P 500 ETF",
+          "stance": "neutral",
+          "post_id": "2103161145934963178",
+          "text_preview": "If you're curious about the random $SPY / $QQQ candle: \n\nJust now, “US and Iran discuss phased deal to reopen Hormuz and end US blockade\" - Reuters\n\n- \"A deal before the midterms could benefit Trump, ",
+          "created_at": "2026-09-24T16:34:26Z",
+          "likes": 620,
+          "retweets": 26,
+          "replies": 48,
+          "views": 259573,
+          "bookmarks": 45
+        },
+        {
+          "ticker": "SPY",
+          "company": "S&P 500 ETF",
+          "stance": "neutral",
+          "post_id": "2103490181525631382",
+          "text_preview": "People really need to stop thinking about 5% yields over 10 years or 30 years.\n\nEven the inflation of my $SUBWAY sandwich has gone up like 12% a year.\n\nToday it was like $20 after tax, when it used to",
+          "created_at": "2026-09-25T14:21:54Z",
+          "likes": 1446,
+          "retweets": 42,
+          "replies": 231,
+          "views": 539376,
+          "bookmarks": 91
+        },
+        {
+          "ticker": "SPY",
+          "company": "S&P 500 ETF",
+          "stance": "bullish",
+          "post_id": "2110621448272577019",
+          "text_preview": "@HenilPatel20864 Clearly a macro related drop after CPI numbers came out today and further US rate hike anticipation. Since $KOSPI, $SPY, and Nikkei ended up plummeting. \n\nThere's too many potential s",
+          "created_at": "2026-10-15T06:39:01Z",
+          "likes": 125,
+          "retweets": 4,
+          "replies": 3,
+          "views": 19902,
+          "bookmarks": 19
+        },
+        {
+          "ticker": "SPY",
+          "company": "S&P 500 ETF",
+          "stance": "neutral",
+          "post_id": "2120792625477468583",
+          "text_preview": "\"Chinese AI firms rush to secure $NVDA chip capacity as spy scandal stirs fear of US curbs\"\n\nWow, Jensen really took one for the team just to generate more GPU and Neocloud demand https://t.co/Y1rDNXx",
+          "created_at": "2026-11-12T08:15:38+00:00",
+          "likes": 1020,
+          "retweets": 45,
+          "replies": 82,
+          "views": 281394,
+          "bookmarks": 0
+        },
+        {
+          "ticker": "SPY",
+          "company": "S&P 500 ETF",
+          "stance": "bearish",
+          "post_id": "2121300436011590104",
+          "text_preview": "Be Jensen:\n\n> Asian American Dishwasher at Dennys\n> Founded $NVDA and pioneered GPU computing\n> Took an extraordinary gamble in CUDA, despite the company close to bankruptcy risk. \n> Bet paid off heav",
+          "created_at": "2026-11-13T17:53:30Z",
+          "likes": 2767,
+          "retweets": 180,
+          "replies": 165,
+          "views": 175407,
+          "bookmarks": 235
+        },
+        {
+          "ticker": "SPY",
+          "company": "S&P 500 ETF",
+          "stance": "neutral",
+          "post_id": "2130112049921589381",
+          "text_preview": "In light of the recent $BTC fears (I'm a fan of $CRCL today)... new report today stated that:  \n\n- \"It could not be determined how severe the newly discovered weakness in ellipic curve cryptography is",
+          "created_at": "2026-12-08T01:27:42+00:00",
+          "likes": 588,
+          "retweets": 48,
+          "replies": 68,
+          "views": 231307,
+          "bookmarks": 0
+        }
+      ]
+    },
     "MU": {
       "ticker": "MU",
       "company": "Micron",
-      "total_mentions": 27,
+      "total_mentions": 25,
       "bullish": 4,
       "bearish": 8,
-      "neutral": 15,
+      "neutral": 13,
       "posts": [
-        {
-          "ticker": "MU",
-          "company": "Micron",
-          "stance": "neutral",
-          "post_id": "2102790422007550083",
-          "text_preview": "I’ve actually entered positions in many tiny Korean companies recently…\n\nThat actively supply memory, test, machines, etc. to $MU, $SKHY, Samsung, and others like $SMTC + US companies.\n\nIt’s pretty in",
-          "created_at": "2026-09-23T16:01:19Z",
-          "likes": 1080,
-          "retweets": 49,
-          "replies": 88,
-          "views": 494143,
-          "bookmarks": 372
-        },
-        {
-          "ticker": "MU",
-          "company": "Micron",
-          "stance": "neutral",
-          "post_id": "2102793298561970218",
-          "text_preview": "@degenlurker_ It’s mainly thesis tracking mode now since I layed out most of my ideas H1 from $INTC, $ARM to $MU. Or $SIVE to $AAOI or $AXTI or $NBIS\n\nOnly two recent ones were $ESMT for legacy memory",
-          "created_at": "2026-09-23T16:12:45Z",
-          "likes": 159,
-          "retweets": 10,
-          "replies": 5,
-          "views": 42377,
-          "bookmarks": 63
-        },
         {
           "ticker": "MU",
           "company": "Micron",
@@ -8199,231 +8193,6 @@
         }
       ]
     },
-    "INTC": {
-      "ticker": "INTC",
-      "company": "Intel",
-      "total_mentions": 8,
-      "bullish": 2,
-      "bearish": 2,
-      "neutral": 4,
-      "posts": [
-        {
-          "ticker": "INTC",
-          "company": "Intel",
-          "stance": "neutral",
-          "post_id": "2102793298561970218",
-          "text_preview": "@degenlurker_ It’s mainly thesis tracking mode now since I layed out most of my ideas H1 from $INTC, $ARM to $MU. Or $SIVE to $AAOI or $AXTI or $NBIS\n\nOnly two recent ones were $ESMT for legacy memory",
-          "created_at": "2026-09-23T16:12:45Z",
-          "likes": 159,
-          "retweets": 10,
-          "replies": 5,
-          "views": 42377,
-          "bookmarks": 63
-        },
-        {
-          "ticker": "INTC",
-          "company": "Intel",
-          "stance": "neutral",
-          "post_id": "2103233602721132744",
-          "text_preview": "@blkslymn Nope for $AKAM. But if you look at what’s needed probably CPUs/Memory #1.\n\nSo your $ARM / $INTC / $AMD thematically (AMD probably higher beta to this company in specific). Then your Samsung ",
-          "created_at": "2026-09-24T21:22:21Z",
-          "likes": 68,
-          "retweets": 0,
-          "replies": 6,
-          "views": 26470,
-          "bookmarks": 15
-        },
-        {
-          "ticker": "INTC",
-          "company": "Intel",
-          "stance": "neutral",
-          "post_id": "2109789664622322081",
-          "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
-          "created_at": "2026-10-12T23:33:48Z",
-          "likes": 436,
-          "retweets": 39,
-          "replies": 95,
-          "views": 94591,
-          "bookmarks": 159
-        },
-        {
-          "ticker": "INTC",
-          "company": "Intel",
-          "stance": "neutral",
-          "post_id": "2109900353349300590",
-          "text_preview": "So spent some more time to look at more DBS conference material: \n\n- \"Two semiconductor giants, $AVGO and $INTC, both stated that breakthroughs in AI will keep demand for chip investment elevated for ",
-          "created_at": "2026-10-13T06:53:38Z",
-          "likes": 1226,
-          "retweets": 116,
-          "replies": 94,
-          "views": 288996,
-          "bookmarks": 319
-        },
-        {
-          "ticker": "INTC",
-          "company": "Intel",
-          "stance": "bearish",
-          "post_id": "2117220957622255727",
-          "text_preview": "We've finally made it to November... holy crap October was brutal. \n\nPer Morgan Stanley data, the recent hedge fund de-grossing was the highest in the past 10 years. \n\nExceeding the:  \n- 2016 Chinese ",
-          "created_at": "2026-11-02T11:43:07Z",
-          "likes": 1456,
-          "retweets": 97,
-          "replies": 134,
-          "views": 259230,
-          "bookmarks": 368
-        },
-        {
-          "ticker": "INTC",
-          "company": "Intel",
-          "stance": "bullish",
-          "post_id": "2118049698733064433",
-          "text_preview": "New SEC filing discloses $INTC CEO buying $9.71M worth of Intel shares at $64.7 under his family trust. \n\nPretty large vote of confidence after the 49.9% drop this month.\n\nReminds me of the time the f",
-          "created_at": "2026-11-04T18:36:14Z",
-          "likes": 1683,
-          "retweets": 111,
-          "replies": 116,
-          "views": 317940,
-          "bookmarks": 272
-        },
-        {
-          "ticker": "INTC",
-          "company": "Intel",
-          "stance": "bullish",
-          "post_id": "2118605467459199016",
-          "text_preview": "Everyone’s a long term investor for 2027, 2028, or 2029 onward\n\nUntil their portfolio experiences volatility months in. I still think:\n\n- $RKLB could end up the next $SPCX\n\n- $NBIS has the potential t",
-          "created_at": "2026-11-06T07:24:39Z",
-          "likes": 2865,
-          "retweets": 179,
-          "replies": 219,
-          "views": 414392,
-          "bookmarks": 1151
-        },
-        {
-          "ticker": "INTC",
-          "company": "Intel",
-          "stance": "bearish",
-          "post_id": "2130085192387940411",
-          "text_preview": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (",
-          "created_at": "2026-12-07T23:40:59+00:00",
-          "likes": 779,
-          "retweets": 68,
-          "replies": 69,
-          "views": 229584,
-          "bookmarks": 0
-        }
-      ]
-    },
-    "QQQ": {
-      "ticker": "QQQ",
-      "company": "NASDAQ 100 ETF",
-      "total_mentions": 1,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "posts": [
-        {
-          "ticker": "QQQ",
-          "company": "NASDAQ 100 ETF",
-          "stance": "neutral",
-          "post_id": "2103161145934963178",
-          "text_preview": "If you're curious about the random $SPY / $QQQ candle: \n\nJust now, “US and Iran discuss phased deal to reopen Hormuz and end US blockade\" - Reuters\n\n- \"A deal before the midterms could benefit Trump, ",
-          "created_at": "2026-09-24T16:34:26Z",
-          "likes": 620,
-          "retweets": 26,
-          "replies": 48,
-          "views": 259573,
-          "bookmarks": 45
-        }
-      ]
-    },
-    "SPY": {
-      "ticker": "SPY",
-      "company": "S&P 500 ETF",
-      "total_mentions": 6,
-      "bullish": 1,
-      "bearish": 1,
-      "neutral": 4,
-      "posts": [
-        {
-          "ticker": "SPY",
-          "company": "S&P 500 ETF",
-          "stance": "neutral",
-          "post_id": "2103161145934963178",
-          "text_preview": "If you're curious about the random $SPY / $QQQ candle: \n\nJust now, “US and Iran discuss phased deal to reopen Hormuz and end US blockade\" - Reuters\n\n- \"A deal before the midterms could benefit Trump, ",
-          "created_at": "2026-09-24T16:34:26Z",
-          "likes": 620,
-          "retweets": 26,
-          "replies": 48,
-          "views": 259573,
-          "bookmarks": 45
-        },
-        {
-          "ticker": "SPY",
-          "company": "S&P 500 ETF",
-          "stance": "neutral",
-          "post_id": "2103490181525631382",
-          "text_preview": "People really need to stop thinking about 5% yields over 10 years or 30 years.\n\nEven the inflation of my $SUBWAY sandwich has gone up like 12% a year.\n\nToday it was like $20 after tax, when it used to",
-          "created_at": "2026-09-25T14:21:54Z",
-          "likes": 1446,
-          "retweets": 42,
-          "replies": 231,
-          "views": 539376,
-          "bookmarks": 91
-        },
-        {
-          "ticker": "SPY",
-          "company": "S&P 500 ETF",
-          "stance": "bullish",
-          "post_id": "2110621448272577019",
-          "text_preview": "@HenilPatel20864 Clearly a macro related drop after CPI numbers came out today and further US rate hike anticipation. Since $KOSPI, $SPY, and Nikkei ended up plummeting. \n\nThere's too many potential s",
-          "created_at": "2026-10-15T06:39:01Z",
-          "likes": 125,
-          "retweets": 4,
-          "replies": 3,
-          "views": 19902,
-          "bookmarks": 19
-        },
-        {
-          "ticker": "SPY",
-          "company": "S&P 500 ETF",
-          "stance": "neutral",
-          "post_id": "2120792625477468583",
-          "text_preview": "\"Chinese AI firms rush to secure $NVDA chip capacity as spy scandal stirs fear of US curbs\"\n\nWow, Jensen really took one for the team just to generate more GPU and Neocloud demand https://t.co/Y1rDNXx",
-          "created_at": "2026-11-12T08:15:38+00:00",
-          "likes": 1020,
-          "retweets": 45,
-          "replies": 82,
-          "views": 281394,
-          "bookmarks": 0
-        },
-        {
-          "ticker": "SPY",
-          "company": "S&P 500 ETF",
-          "stance": "bearish",
-          "post_id": "2121300436011590104",
-          "text_preview": "Be Jensen:\n\n> Asian American Dishwasher at Dennys\n> Founded $NVDA and pioneered GPU computing\n> Took an extraordinary gamble in CUDA, despite the company close to bankruptcy risk. \n> Bet paid off heav",
-          "created_at": "2026-11-13T17:53:30Z",
-          "likes": 2767,
-          "retweets": 180,
-          "replies": 165,
-          "views": 175407,
-          "bookmarks": 235
-        },
-        {
-          "ticker": "SPY",
-          "company": "S&P 500 ETF",
-          "stance": "neutral",
-          "post_id": "2130112049921589381",
-          "text_preview": "In light of the recent $BTC fears (I'm a fan of $CRCL today)... new report today stated that:  \n\n- \"It could not be determined how severe the newly discovered weakness in ellipic curve cryptography is",
-          "created_at": "2026-12-08T01:27:42+00:00",
-          "likes": 588,
-          "retweets": 48,
-          "replies": 68,
-          "views": 231307,
-          "bookmarks": 0
-        }
-      ]
-    },
     "AMD": {
       "ticker": "AMD",
       "company": "AMD",
@@ -8669,6 +8438,107 @@
         {
           "ticker": "AMD",
           "company": "AMD",
+          "stance": "bearish",
+          "post_id": "2130085192387940411",
+          "text_preview": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (",
+          "created_at": "2026-12-07T23:40:59+00:00",
+          "likes": 779,
+          "retweets": 68,
+          "replies": 69,
+          "views": 229584,
+          "bookmarks": 0
+        }
+      ]
+    },
+    "INTC": {
+      "ticker": "INTC",
+      "company": "Intel",
+      "total_mentions": 7,
+      "bullish": 2,
+      "bearish": 2,
+      "neutral": 3,
+      "posts": [
+        {
+          "ticker": "INTC",
+          "company": "Intel",
+          "stance": "neutral",
+          "post_id": "2103233602721132744",
+          "text_preview": "@blkslymn Nope for $AKAM. But if you look at what’s needed probably CPUs/Memory #1.\n\nSo your $ARM / $INTC / $AMD thematically (AMD probably higher beta to this company in specific). Then your Samsung ",
+          "created_at": "2026-09-24T21:22:21Z",
+          "likes": 68,
+          "retweets": 0,
+          "replies": 6,
+          "views": 26470,
+          "bookmarks": 15
+        },
+        {
+          "ticker": "INTC",
+          "company": "Intel",
+          "stance": "neutral",
+          "post_id": "2109789664622322081",
+          "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
+          "created_at": "2026-10-12T23:33:48Z",
+          "likes": 436,
+          "retweets": 39,
+          "replies": 95,
+          "views": 94591,
+          "bookmarks": 159
+        },
+        {
+          "ticker": "INTC",
+          "company": "Intel",
+          "stance": "neutral",
+          "post_id": "2109900353349300590",
+          "text_preview": "So spent some more time to look at more DBS conference material: \n\n- \"Two semiconductor giants, $AVGO and $INTC, both stated that breakthroughs in AI will keep demand for chip investment elevated for ",
+          "created_at": "2026-10-13T06:53:38Z",
+          "likes": 1226,
+          "retweets": 116,
+          "replies": 94,
+          "views": 288996,
+          "bookmarks": 319
+        },
+        {
+          "ticker": "INTC",
+          "company": "Intel",
+          "stance": "bearish",
+          "post_id": "2117220957622255727",
+          "text_preview": "We've finally made it to November... holy crap October was brutal. \n\nPer Morgan Stanley data, the recent hedge fund de-grossing was the highest in the past 10 years. \n\nExceeding the:  \n- 2016 Chinese ",
+          "created_at": "2026-11-02T11:43:07Z",
+          "likes": 1456,
+          "retweets": 97,
+          "replies": 134,
+          "views": 259230,
+          "bookmarks": 368
+        },
+        {
+          "ticker": "INTC",
+          "company": "Intel",
+          "stance": "bullish",
+          "post_id": "2118049698733064433",
+          "text_preview": "New SEC filing discloses $INTC CEO buying $9.71M worth of Intel shares at $64.7 under his family trust. \n\nPretty large vote of confidence after the 49.9% drop this month.\n\nReminds me of the time the f",
+          "created_at": "2026-11-04T18:36:14Z",
+          "likes": 1683,
+          "retweets": 111,
+          "replies": 116,
+          "views": 317940,
+          "bookmarks": 272
+        },
+        {
+          "ticker": "INTC",
+          "company": "Intel",
+          "stance": "bullish",
+          "post_id": "2118605467459199016",
+          "text_preview": "Everyone’s a long term investor for 2027, 2028, or 2029 onward\n\nUntil their portfolio experiences volatility months in. I still think:\n\n- $RKLB could end up the next $SPCX\n\n- $NBIS has the potential t",
+          "created_at": "2026-11-06T07:24:39Z",
+          "likes": 2865,
+          "retweets": 179,
+          "replies": 219,
+          "views": 414392,
+          "bookmarks": 1151
+        },
+        {
+          "ticker": "INTC",
+          "company": "Intel",
           "stance": "bearish",
           "post_id": "2130085192387940411",
           "text_preview": "Just to add random color: \n\n- DRAM ($MU / $SKHY): Samsung: Q4 2026 DRAM contract prices by approximately 20% QoQ (ET News). \n\nHBM and server DRAM -> largest increases, DDR4 slight decline reportedly (",
@@ -9104,42 +8974,6 @@
         }
       ]
     },
-    "QCOM": {
-      "ticker": "QCOM",
-      "company": "Qualcomm",
-      "total_mentions": 2,
-      "bullish": 0,
-      "bearish": 1,
-      "neutral": 1,
-      "posts": [
-        {
-          "ticker": "QCOM",
-          "company": "Qualcomm",
-          "stance": "neutral",
-          "post_id": "2105151002760679706",
-          "text_preview": "Bro, $AMZN semi ETF portfolio is probably going to end up more compelling than what $NVDA owns... \n\nToday Amazon signed a $49.8M private placement into PCB maker Gold Circuit Electronics (2368). So no",
-          "created_at": "2026-09-30T04:21:25Z",
-          "likes": 1671,
-          "retweets": 146,
-          "replies": 103,
-          "views": 467729,
-          "bookmarks": 778
-        },
-        {
-          "ticker": "QCOM",
-          "company": "Qualcomm",
-          "stance": "bearish",
-          "post_id": "2119458038260318634",
-          "text_preview": "Various commentary from Qualcomm, Arm, to Meta executives this week during the AI selloff: \n\n$LITE CEO: \"You had a comment from the CEO of $IREN and I'd second that. There's a massive disconnect in wh",
-          "created_at": "2026-11-08T15:52:28Z",
-          "likes": 1358,
-          "retweets": 107,
-          "replies": 99,
-          "views": 293922,
-          "bookmarks": 383
-        }
-      ]
-    },
     "AMZN": {
       "ticker": "AMZN",
       "company": "Amazon",
@@ -9469,6 +9303,42 @@
           "replies": 103,
           "views": 467729,
           "bookmarks": 778
+        }
+      ]
+    },
+    "QCOM": {
+      "ticker": "QCOM",
+      "company": "Qualcomm",
+      "total_mentions": 2,
+      "bullish": 0,
+      "bearish": 1,
+      "neutral": 1,
+      "posts": [
+        {
+          "ticker": "QCOM",
+          "company": "Qualcomm",
+          "stance": "neutral",
+          "post_id": "2105151002760679706",
+          "text_preview": "Bro, $AMZN semi ETF portfolio is probably going to end up more compelling than what $NVDA owns... \n\nToday Amazon signed a $49.8M private placement into PCB maker Gold Circuit Electronics (2368). So no",
+          "created_at": "2026-09-30T04:21:25Z",
+          "likes": 1671,
+          "retweets": 146,
+          "replies": 103,
+          "views": 467729,
+          "bookmarks": 778
+        },
+        {
+          "ticker": "QCOM",
+          "company": "Qualcomm",
+          "stance": "bearish",
+          "post_id": "2119458038260318634",
+          "text_preview": "Various commentary from Qualcomm, Arm, to Meta executives this week during the AI selloff: \n\n$LITE CEO: \"You had a comment from the CEO of $IREN and I'd second that. There's a massive disconnect in wh",
+          "created_at": "2026-11-08T15:52:28Z",
+          "likes": 1358,
+          "retweets": 107,
+          "replies": 99,
+          "views": 293922,
+          "bookmarks": 383
         }
       ]
     },
@@ -10764,29 +10634,6 @@
         }
       ]
     },
-    "PLTR": {
-      "ticker": "PLTR",
-      "company": "Palantir",
-      "total_mentions": 1,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "posts": [
-        {
-          "ticker": "PLTR",
-          "company": "Palantir",
-          "stance": "neutral",
-          "post_id": "2109789664622322081",
-          "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
-          "created_at": "2026-10-12T23:33:48Z",
-          "likes": 436,
-          "retweets": 39,
-          "replies": 95,
-          "views": 94591,
-          "bookmarks": 159
-        }
-      ]
-    },
     "CRWD": {
       "ticker": "CRWD",
       "company": "CrowdStrike",
@@ -10859,6 +10706,29 @@
           "replies": 36,
           "views": 73586,
           "bookmarks": 51
+        }
+      ]
+    },
+    "PLTR": {
+      "ticker": "PLTR",
+      "company": "Palantir",
+      "total_mentions": 1,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
+      "posts": [
+        {
+          "ticker": "PLTR",
+          "company": "Palantir",
+          "stance": "neutral",
+          "post_id": "2109789664622322081",
+          "text_preview": "Sure... Random train of thoughts on markets now, optics like $LITE / memory + $IREN / Anthropic. \n\nOn Memory: \n\n- Demand visibility on $MU / Samsung / SK Hynix extend into 2030-2031. \n\nSamsung has LTA",
+          "created_at": "2026-10-12T23:33:48Z",
+          "likes": 436,
+          "retweets": 39,
+          "replies": 95,
+          "views": 94591,
+          "bookmarks": 159
         }
       ]
     },
@@ -11425,6 +11295,29 @@
         }
       ]
     },
+    "U": {
+      "ticker": "U",
+      "company": "Unity Software",
+      "total_mentions": 1,
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 1,
+      "posts": [
+        {
+          "ticker": "U",
+          "company": "Unity Software",
+          "stance": "neutral",
+          "post_id": "2120866647930187882",
+          "text_preview": "Regarding $NBIS earnings results:\n\nTo show you how fast they're growing... from Q2 to Q3: \n\nRevenue: $582.3M -> $980.8M (+68% QoQ)\nAdjusted EBITDA: $236.2M -> $465.8M (+97% QoQ)\nAI cloud adj. EBITDA m",
+          "created_at": "2026-11-12T13:09:47Z",
+          "likes": 1924,
+          "retweets": 129,
+          "replies": 124,
+          "views": 309864,
+          "bookmarks": 436
+        }
+      ]
+    },
     "UBER": {
       "ticker": "UBER",
       "company": "Uber",
@@ -11458,29 +11351,6 @@
           "replies": 57,
           "views": 134472,
           "bookmarks": 153
-        }
-      ]
-    },
-    "U": {
-      "ticker": "U",
-      "company": "Unity Software",
-      "total_mentions": 1,
-      "bullish": 0,
-      "bearish": 0,
-      "neutral": 1,
-      "posts": [
-        {
-          "ticker": "U",
-          "company": "Unity Software",
-          "stance": "neutral",
-          "post_id": "2120866647930187882",
-          "text_preview": "Regarding $NBIS earnings results:\n\nTo show you how fast they're growing... from Q2 to Q3: \n\nRevenue: $582.3M -> $980.8M (+68% QoQ)\nAdjusted EBITDA: $236.2M -> $465.8M (+97% QoQ)\nAI cloud adj. EBITDA m",
-          "created_at": "2026-11-12T13:09:47Z",
-          "likes": 1924,
-          "retweets": 129,
-          "replies": 124,
-          "views": 309864,
-          "bookmarks": 436
         }
       ]
     },

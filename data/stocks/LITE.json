@@ -1,24 +1,11 @@
 {
   "ticker": "LITE",
   "company": "Lumentum",
-  "total_mentions": 70,
+  "total_mentions": 69,
   "bullish": 22,
-  "bearish": 16,
+  "bearish": 15,
   "neutral": 32,
   "posts": [
-    {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "stance": "bearish",
-      "post_id": "2102763548715753927",
-      "text_preview": "So update from $LITE + Win Semi ( $SIVE ) foundry:  \n\nLumentum in a meeting with Stifel at ECOC 2026 stated:\n\n- $NVDA Spectrum-6 CPO UHP demands increased materially. \n- NPO as larger than CPO, with m",
-      "created_at": "2026-09-23T14:14:32Z",
-      "likes": 891,
-      "retweets": 63,
-      "replies": 73,
-      "views": 298336,
-      "bookmarks": 170
-    },
     {
       "ticker": "LITE",
       "company": "Lumentum",
