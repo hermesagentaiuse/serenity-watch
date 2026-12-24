@@ -1,24 +1,11 @@
 {
   "ticker": "LITE",
   "company": "Lumentum",
-  "total_mentions": 69,
+  "total_mentions": 68,
   "bullish": 22,
   "bearish": 15,
-  "neutral": 32,
+  "neutral": 31,
   "posts": [
-    {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "stance": "neutral",
-      "post_id": "2103156967053394241",
-      "text_preview": "@ANoelGC I mean $LITE / $COHR did have $NVDA funding $2B for their buildout. \n\nBut Lumentum seems primarily self-funded from operating cash flow. So I'd expect $AAOI to follow suit once they start ram",
-      "created_at": "2026-09-24T16:17:50Z",
-      "likes": 105,
-      "retweets": 0,
-      "replies": 4,
-      "views": 33473,
-      "bookmarks": 9
-    },
     {
       "ticker": "LITE",
       "company": "Lumentum",

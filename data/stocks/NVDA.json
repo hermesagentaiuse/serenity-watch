@@ -1,37 +1,11 @@
 {
   "ticker": "NVDA",
   "company": "NVIDIA",
-  "total_mentions": 96,
+  "total_mentions": 94,
   "bullish": 22,
   "bearish": 16,
-  "neutral": 58,
+  "neutral": 56,
   "posts": [
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "stance": "neutral",
-      "post_id": "2103151990146801812",
-      "text_preview": "$AAOI has finished a $500m ATM In April.. $600m ATM in June. Then filed another $600m in August. \n\nIt's out of my control if management wants to abuse this trash repeated ATM structure. Instead follow",
-      "created_at": "2026-09-24T15:58:03Z",
-      "likes": 1682,
-      "retweets": 74,
-      "replies": 120,
-      "views": 1308865,
-      "bookmarks": 321
-    },
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "stance": "neutral",
-      "post_id": "2103156967053394241",
-      "text_preview": "@ANoelGC I mean $LITE / $COHR did have $NVDA funding $2B for their buildout. \n\nBut Lumentum seems primarily self-funded from operating cash flow. So I'd expect $AAOI to follow suit once they start ram",
-      "created_at": "2026-09-24T16:17:50Z",
-      "likes": 105,
-      "retweets": 0,
-      "replies": 4,
-      "views": 33473,
-      "bookmarks": 9
-    },
     {
       "ticker": "NVDA",
       "company": "NVIDIA",

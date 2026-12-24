@@ -1,24 +1,11 @@
 {
   "ticker": "INTC",
   "company": "Intel",
-  "total_mentions": 7,
+  "total_mentions": 6,
   "bullish": 2,
   "bearish": 2,
-  "neutral": 3,
+  "neutral": 2,
   "posts": [
-    {
-      "ticker": "INTC",
-      "company": "Intel",
-      "stance": "neutral",
-      "post_id": "2103233602721132744",
-      "text_preview": "@blkslymn Nope for $AKAM. But if you look at what’s needed probably CPUs/Memory #1.\n\nSo your $ARM / $INTC / $AMD thematically (AMD probably higher beta to this company in specific). Then your Samsung ",
-      "created_at": "2026-09-24T21:22:21Z",
-      "likes": 68,
-      "retweets": 0,
-      "replies": 6,
-      "views": 26470,
-      "bookmarks": 15
-    },
     {
       "ticker": "INTC",
       "company": "Intel",

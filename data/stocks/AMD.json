@@ -1,37 +1,11 @@
 {
   "ticker": "AMD",
   "company": "AMD",
-  "total_mentions": 19,
+  "total_mentions": 17,
   "bullish": 6,
   "bearish": 6,
-  "neutral": 7,
+  "neutral": 5,
   "posts": [
-    {
-      "ticker": "AMD",
-      "company": "AMD",
-      "stance": "neutral",
-      "post_id": "2103232350348001701",
-      "text_preview": "$AKAM signs $11.6B compute deal with Anthropic for accelerated CPU workloads demands over 7 years.\n\n$AMD to $MU should be happy to hear this… \n\nAkamai ests. ~$5.5B of capex to service the $11.6B commi",
-      "created_at": "2026-09-24T21:17:23Z",
-      "likes": 816,
-      "retweets": 37,
-      "replies": 66,
-      "views": 310248,
-      "bookmarks": 131
-    },
-    {
-      "ticker": "AMD",
-      "company": "AMD",
-      "stance": "neutral",
-      "post_id": "2103233602721132744",
-      "text_preview": "@blkslymn Nope for $AKAM. But if you look at what’s needed probably CPUs/Memory #1.\n\nSo your $ARM / $INTC / $AMD thematically (AMD probably higher beta to this company in specific). Then your Samsung ",
-      "created_at": "2026-09-24T21:22:21Z",
-      "likes": 68,
-      "retweets": 0,
-      "replies": 6,
-      "views": 26470,
-      "bookmarks": 15
-    },
     {
       "ticker": "AMD",
       "company": "AMD",
