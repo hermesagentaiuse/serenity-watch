@@ -1,24 +1,11 @@
 {
   "ticker": "LITE",
   "company": "Lumentum",
-  "total_mentions": 68,
+  "total_mentions": 67,
   "bullish": 22,
   "bearish": 15,
-  "neutral": 31,
+  "neutral": 30,
   "posts": [
-    {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "stance": "neutral",
-      "post_id": "2104698369591706069",
-      "text_preview": "Everyone is asking \"Where is Serenity\" or \"Who is Serenity\". But nobody is asking...\n\n\"How is Serenity\"?  \n\nI do read things from $AMD $8.2B acquisition of World Labs... but feeling pretty sick right ",
-      "created_at": "2026-09-28T22:22:49Z",
-      "likes": 1692,
-      "retweets": 44,
-      "replies": 237,
-      "views": 457207,
-      "bookmarks": 239
-    },
     {
       "ticker": "LITE",
       "company": "Lumentum",

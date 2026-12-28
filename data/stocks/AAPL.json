@@ -1,24 +1,11 @@
 {
   "ticker": "AAPL",
   "company": "Apple",
-  "total_mentions": 9,
+  "total_mentions": 8,
   "bullish": 1,
   "bearish": 2,
-  "neutral": 6,
+  "neutral": 5,
   "posts": [
-    {
-      "ticker": "AAPL",
-      "company": "Apple",
-      "stance": "neutral",
-      "post_id": "2104698369591706069",
-      "text_preview": "Everyone is asking \"Where is Serenity\" or \"Who is Serenity\". But nobody is asking...\n\n\"How is Serenity\"?  \n\nI do read things from $AMD $8.2B acquisition of World Labs... but feeling pretty sick right ",
-      "created_at": "2026-09-28T22:22:49Z",
-      "likes": 1692,
-      "retweets": 44,
-      "replies": 237,
-      "views": 457207,
-      "bookmarks": 239
-    },
     {
       "ticker": "AAPL",
       "company": "Apple",
