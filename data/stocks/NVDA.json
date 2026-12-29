@@ -1,24 +1,11 @@
 {
   "ticker": "NVDA",
   "company": "NVIDIA",
-  "total_mentions": 93,
+  "total_mentions": 92,
   "bullish": 22,
   "bearish": 16,
-  "neutral": 55,
+  "neutral": 54,
   "posts": [
-    {
-      "ticker": "NVDA",
-      "company": "NVIDIA",
-      "stance": "neutral",
-      "post_id": "2105151002760679706",
-      "text_preview": "Bro, $AMZN semi ETF portfolio is probably going to end up more compelling than what $NVDA owns... \n\nToday Amazon signed a $49.8M private placement into PCB maker Gold Circuit Electronics (2368). So no",
-      "created_at": "2026-09-30T04:21:25Z",
-      "likes": 1671,
-      "retweets": 146,
-      "replies": 103,
-      "views": 467729,
-      "bookmarks": 778
-    },
     {
       "ticker": "NVDA",
       "company": "NVIDIA",
