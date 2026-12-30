@@ -1,24 +1,11 @@
 {
   "ticker": "MU",
   "company": "Micron",
-  "total_mentions": 23,
+  "total_mentions": 22,
   "bullish": 4,
-  "bearish": 8,
+  "bearish": 7,
   "neutral": 11,
   "posts": [
-    {
-      "ticker": "MU",
-      "company": "Micron",
-      "stance": "bearish",
-      "post_id": "2105397070681248021",
-      "text_preview": "$GOOGL Gemini 4 Argon benchmarks got released.\n\nAgainst GPT-6 Astra + Anthropic Fable 5.1 / Opus 5.5.\n\nStill coughing nonstop, so will comment on $MU / $JBL  earnings later. \n\nI've always thought Goog",
-      "created_at": "2026-09-30T20:39:12Z",
-      "likes": 1244,
-      "retweets": 56,
-      "replies": 143,
-      "views": 399226,
-      "bookmarks": 106
-    },
     {
       "ticker": "MU",
       "company": "Micron",
