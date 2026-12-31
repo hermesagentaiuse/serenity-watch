@@ -1,37 +1,11 @@
 {
   "ticker": "LITE",
   "company": "Lumentum",
-  "total_mentions": 67,
+  "total_mentions": 65,
   "bullish": 22,
-  "bearish": 15,
-  "neutral": 30,
+  "bearish": 14,
+  "neutral": 29,
   "posts": [
-    {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "stance": "bearish",
-      "post_id": "2105709782854435274",
-      "text_preview": "\"Potential FCC rules on optical transceivers more likely to come at 3.2T\" - $LITE, $AAOI, $COHR, $SIVE.\n\nMorgan Stanley met with Washington officials:\n\n- Restrictions would likely start at 3.2T module",
-      "created_at": "2026-10-01T17:21:49Z",
-      "likes": 1490,
-      "retweets": 110,
-      "replies": 115,
-      "views": 480947,
-      "bookmarks": 456
-    },
-    {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "stance": "neutral",
-      "post_id": "2105943565918703696",
-      "text_preview": "$LITE CEO: \"Next year with the advent of CPO and NPO in 2027, our estimates are that we'll be undershipping demand...\n\nBy 70%. Literally 70%. So we can only supply 30%. \n\nAnd this has caught us by sup",
-      "created_at": "2026-10-02T08:50:47Z",
-      "likes": 1936,
-      "retweets": 149,
-      "replies": 139,
-      "views": 513268,
-      "bookmarks": 427
-    },
     {
       "ticker": "LITE",
       "company": "Lumentum",
